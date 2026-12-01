@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 10:09",
+ "generated_at": "2026-12-01 16:59",
  "tf": "4h",
  "rows": [
   {
@@ -70,9 +70,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 114.41,
-    "diff_pct": -0.05,
-    "warn": false
+    "close2": 119.0,
+    "diff_pct": -3.91,
+    "warn": true
    }
   },
   {
@@ -143,9 +143,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 339.61,
-    "diff_pct": -0.03,
-    "warn": false
+    "close2": 347.261,
+    "diff_pct": -2.23,
+    "warn": true
    }
   },
   {
@@ -156,8 +156,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 152.37,
    "in_buy": true,
-   "buy_low": 144.4296,
-   "buy_high": 153.1704,
+   "buy_low": 144.4452,
+   "buy_high": 153.1548,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 3,
@@ -168,11 +168,11 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 167.1296,
-   "sell_high": 175.8704,
+   "sell_low": 167.1452,
+   "sell_high": 175.8548,
    "sell_conf": 0,
-   "atr_pct": 5.74,
-   "rel_vol": 0.33,
+   "atr_pct": 5.72,
+   "rel_vol": 0.35,
    "dist_atr": 0.0,
    "score": 6.0,
    "bars": 525,
@@ -216,9 +216,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 152.55,
-    "diff_pct": -0.12,
-    "warn": false
+    "close2": 158.2107,
+    "diff_pct": -3.69,
+    "warn": true
    }
   },
   {
@@ -289,8 +289,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 110.428,
-    "diff_pct": -0.03,
+    "close2": 111.98,
+    "diff_pct": -1.42,
     "warn": false
    }
   },
@@ -362,9 +362,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 187.53,
-    "diff_pct": -0.0,
-    "warn": false
+    "close2": 193.5,
+    "diff_pct": -3.09,
+    "warn": true
    }
   },
   {
@@ -375,8 +375,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 193.35,
    "in_buy": true,
-   "buy_low": 179.9177,
-   "buy_high": 194.4683,
+   "buy_low": 179.9165,
+   "buy_high": 194.4696,
    "buy_src": "sr",
    "buy_touch": 2,
    "conf": 4,
@@ -387,8 +387,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 210.5697,
-   "sell_high": 225.1203,
+   "sell_low": 210.5685,
+   "sell_high": 225.1215,
    "sell_conf": 0,
    "atr_pct": 7.53,
    "rel_vol": 1.25,
@@ -435,9 +435,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 193.58,
-    "diff_pct": -0.12,
-    "warn": false
+    "close2": 204.9732,
+    "diff_pct": -5.67,
+    "warn": true
    }
   },
   {
@@ -508,9 +508,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 239.7,
-    "diff_pct": -0.03,
-    "warn": false
+    "close2": 244.55,
+    "diff_pct": -2.01,
+    "warn": true
    }
   },
   {
@@ -581,8 +581,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 1079.73,
-    "diff_pct": -0.04,
+    "close2": 1074.7372,
+    "diff_pct": 0.42,
     "warn": false
    }
   },
@@ -654,83 +654,79 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 609.74,
-    "diff_pct": 0.07,
+    "close2": 605.4273,
+    "diff_pct": 0.78,
     "warn": false
    }
   },
   {
-   "symbol": "STX",
-   "bar_closed_at": "2026-11-30T18:30:00+00:00",
-   "data_fresh": false,
-   "data_issue": "Beklenen son kapalı mum eksik",
+   "symbol": "BZ=F",
+   "bar_closed_at": "2026-12-01T13:00:00+00:00",
+   "data_fresh": true,
+   "data_issue": null,
    "bar_policy": "sessions-v2-2026-09-09",
-   "close": 554.855,
-   "in_buy": true,
-   "buy_low": 534.8572,
-   "buy_high": 559.2101,
+   "close": 90.04,
+   "in_buy": false,
+   "buy_low": 88.3738,
+   "buy_high": 89.8215,
    "buy_src": "sr",
    "buy_touch": 1,
-   "conf": 3,
+   "conf": 4,
    "conf_flags": {
     "yesil": true,
     "yukari": true,
-    "hacim": false,
+    "hacim": true,
     "rsi": true
    },
-   "in_sell": false,
-   "sell_low": 562.8787,
-   "sell_high": 587.2316,
-   "sell_conf": 1,
-   "atr_pct": 6.61,
-   "rel_vol": 0.92,
-   "dist_atr": 0.0,
+   "in_sell": true,
+   "sell_low": 89.9768,
+   "sell_high": 91.4245,
+   "sell_conf": 0,
+   "atr_pct": 1.72,
+   "rel_vol": 1.21,
+   "dist_atr": 0.14,
    "score": 5.0,
-   "bars": 523,
-   "status": "BEKLE",
-   "status_text": "Güncel kapalı mum doğrulanamadı.",
-   "next": "Veri yenilenene kadar teknik karar bekler.",
+   "bars": 1083,
+   "status": "TEPEDE",
+   "status_text": "Satış bölgesinde — zayıflama teyidi henüz yok.",
+   "next": "Tepe bölgesinde ama düşüş kanıtı yok — elindeyse kâr koruma planla, yoksa uzak dur.",
    "co": {
-    "pe": 29.6,
-    "margin": 31.9,
-    "de": 77.4,
-    "growth": 61.0,
-    "target": 987.3,
-    "rec": "strong_buy",
-    "earn_days": 56,
+    "pe": null,
+    "margin": null,
+    "de": null,
+    "growth": null,
+    "target": null,
+    "rec": null,
+    "earn_days": null,
     "news": [
      {
-      "t": "Seagate (STX) Is Giving Investors Another Reason to Cheer",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-giving-investors-another-022333123.html"
+      "t": "Gas prices likely to drop below $4 a gallon in the next week if oil prices keep declining, analyst says",
+      "u": "https://finance.yahoo.com/markets/article/gasoline-could-fall-below-4-in-the-next-week-as-oil-prices-drop-says-analyst-171201913.html"
      },
      {
-      "t": "Seagate Technology Sees Widening Storage Gap, Plans Bigger Buybacks",
-      "u": "https://www.marketbeat.com/instant-alerts/event-seagate-technology-sees-widening-storage-gap-plans-bigger-buybacks-2026-11-30/?utm_source=yahoofinance&utm_medium=yahoofinance"
+      "t": "Stocks rebound as oil prices sink, Anthropic releases Q3 financials: AlphaCheck",
+      "u": "https://finance.yahoo.com/markets/article/stocks-rebound-as-oil-prices-ease-anthropic-releases-3rd-quarter-financials-alphacheck-150044554.html"
      },
      {
-      "t": "Seagate Technology Holdings (STX) is Officially the #19 Stock Among Hedge Funds",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/seagate-technology-holdings-stx-officially-224835173.html"
+      "t": "Stock market today: Dow, S&P 500, Nasdaq rise as Fed holds rates steady, Big Tech earnings loom",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-fed-holds-rates-steady-in-split-vote-185837696.html"
      }
     ],
     "flabel": "Güncel oranlar",
-    "sector": "Technology",
-    "forward_pe": 8.6,
+    "sector": null,
+    "forward_pe": null,
     "pe_basis": "trailing",
     "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
     "market_context": {
      "version": "market-v1",
-     "benchmark": "SPY",
+     "benchmark": null,
      "state": "unknown",
      "reason": "Birleşik değerlendirme günlük taramada üretilir",
      "role": "context"
     }
    },
    "rejim_up": null,
-   "verify": {
-    "close2": 563.59,
-    "diff_pct": -1.55,
-    "warn": false
-   }
+   "verify": null
   },
   {
    "symbol": "DIOD",
@@ -829,7 +825,7 @@
    "sell_high": 222.41,
    "sell_conf": 1,
    "atr_pct": 0.37,
-   "rel_vol": 1.71,
+   "rel_vol": 1.73,
    "dist_atr": 0.99,
    "score": 5.0,
    "bars": 523,
@@ -946,9 +942,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 59.87,
-    "diff_pct": 0.07,
-    "warn": false
+    "close2": 62.48,
+    "diff_pct": -4.11,
+    "warn": true
    }
   },
   {
@@ -959,8 +955,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 137.96,
    "in_buy": false,
-   "buy_low": 127.3613,
-   "buy_high": 133.4187,
+   "buy_low": 127.3571,
+   "buy_high": 133.4229,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 3,
@@ -971,14 +967,14 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 145.7132,
-   "sell_high": 151.7705,
+   "sell_low": 145.7048,
+   "sell_high": 151.7706,
    "sell_conf": 0,
-   "atr_pct": 4.39,
+   "atr_pct": 4.4,
    "rel_vol": 0.5,
    "dist_atr": 0.75,
    "score": 4.0,
-   "bars": 227,
+   "bars": 233,
    "status": "YAKIN",
    "status_text": "Alım bölgesine 0.75 ATR kaldı — alarmını kur.",
    "next": "Fiyat 0.75 ATR daha inerse alım bölgesine girer — TradingView'da bölge tabanına alarm kur.",
@@ -1019,8 +1015,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 137.92,
-    "diff_pct": 0.03,
+    "close2": 138.78,
+    "diff_pct": -0.59,
     "warn": false
    }
   },
@@ -1032,8 +1028,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 324.22,
    "in_buy": true,
-   "buy_low": 312.8705,
-   "buy_high": 326.95,
+   "buy_low": 312.8683,
+   "buy_high": 326.9521,
    "buy_src": "sr",
    "buy_touch": 2,
    "conf": 1,
@@ -1044,8 +1040,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 344.9602,
-   "sell_high": 359.0398,
+   "sell_low": 344.9581,
+   "sell_high": 359.0419,
    "sell_conf": 2,
    "atr_pct": 4.34,
    "rel_vol": 0.6,
@@ -1092,9 +1088,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 324.3,
-    "diff_pct": -0.02,
-    "warn": false
+    "close2": 331.4644,
+    "diff_pct": -2.19,
+    "warn": true
    }
   },
   {
@@ -1105,8 +1101,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 365.07,
    "in_buy": true,
-   "buy_low": 352.7778,
-   "buy_high": 368.3221,
+   "buy_low": 352.6639,
+   "buy_high": 368.4361,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -1117,10 +1113,10 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 373.7679,
-   "sell_high": 389.3122,
+   "sell_low": 379.0139,
+   "sell_high": 394.7861,
    "sell_conf": 3,
-   "atr_pct": 4.26,
+   "atr_pct": 4.32,
    "rel_vol": 0.5,
    "dist_atr": 0.0,
    "score": 4.0,
@@ -1165,9 +1161,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 365.01,
-    "diff_pct": 0.02,
-    "warn": false
+    "close2": 373.4712,
+    "diff_pct": -2.25,
+    "warn": true
    }
   },
   {
@@ -1178,7 +1174,7 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 258.3,
    "in_buy": false,
-   "buy_low": 252.4941,
+   "buy_low": 252.494,
    "buy_high": 257.8884,
    "buy_src": "sr",
    "buy_touch": 3,
@@ -1191,7 +1187,7 @@
    },
    "in_sell": false,
    "sell_low": 258.609,
-   "sell_high": 264.0033,
+   "sell_high": 264.0034,
    "sell_conf": 1,
    "atr_pct": 2.79,
    "rel_vol": 0.63,
@@ -1238,8 +1234,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 258.74,
-    "diff_pct": -0.17,
+    "close2": 255.462,
+    "diff_pct": 1.11,
     "warn": false
    }
   },
@@ -1311,8 +1307,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 61.58,
-    "diff_pct": -0.08,
+    "close2": 61.44,
+    "diff_pct": 0.15,
     "warn": false
    }
   },
@@ -1384,9 +1380,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 235.24,
-    "diff_pct": -0.09,
-    "warn": false
+    "close2": 228.0001,
+    "diff_pct": 3.09,
+    "warn": true
    }
   },
   {
@@ -1457,135 +1453,10 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 20.06,
-    "diff_pct": -0.15,
-    "warn": false
+    "close2": 20.63,
+    "diff_pct": -2.91,
+    "warn": true
    }
-  },
-  {
-   "symbol": "USDTRY=X",
-   "bar_closed_at": "2026-12-01T04:00:00+00:00",
-   "data_fresh": true,
-   "data_issue": null,
-   "bar_policy": "sessions-v2-2026-09-09",
-   "close": 50.8243,
-   "in_buy": false,
-   "buy_low": 50.6364,
-   "buy_high": 50.7496,
-   "buy_src": "pullback",
-   "buy_touch": 0,
-   "conf": 2,
-   "conf_flags": {
-    "yesil": true,
-    "yukari": true,
-    "hacim": false,
-    "rsi": false
-   },
-   "in_sell": true,
-   "sell_low": 50.8155,
-   "sell_high": 50.9225,
-   "sell_conf": 2,
-   "atr_pct": 0.21,
-   "rel_vol": null,
-   "dist_atr": 0.7,
-   "score": 4.0,
-   "bars": 1533,
-   "status": "AZALT",
-   "status_text": "Satış bölgesinde + zayıflama — pozisyon varsa kâr al / azalt.",
-   "next": "Elinde bu hisse varsa kâr al / pozisyon azalt. Yeni alım için yanlış yer.",
-   "co": {
-    "pe": null,
-    "margin": null,
-    "de": null,
-    "growth": null,
-    "target": null,
-    "rec": null,
-    "earn_days": null,
-    "news": [],
-    "flabel": "Güncel oranlar",
-    "sector": null,
-    "forward_pe": null,
-    "pe_basis": "trailing",
-    "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
-    "market_context": {
-     "version": "market-v1",
-     "benchmark": null,
-     "state": "unknown",
-     "reason": "Birleşik değerlendirme günlük taramada üretilir",
-     "role": "context"
-    }
-   },
-   "rejim_up": null,
-   "verify": null
-  },
-  {
-   "symbol": "BZ=F",
-   "bar_closed_at": "2026-11-30T21:00:00+00:00",
-   "data_fresh": false,
-   "data_issue": "Beklenen son kapalı mum eksik",
-   "bar_policy": "sessions-v2-2026-09-09",
-   "close": 88.16,
-   "in_buy": true,
-   "buy_low": 86.8044,
-   "buy_high": 88.3956,
-   "buy_src": "sr",
-   "buy_touch": 1,
-   "conf": 1,
-   "conf_flags": {
-    "yesil": false,
-    "yukari": false,
-    "hacim": true,
-    "rsi": false
-   },
-   "in_sell": false,
-   "sell_low": 89.8527,
-   "sell_high": 91.4439,
-   "sell_conf": 3,
-   "atr_pct": 1.8,
-   "rel_vol": 1.5,
-   "dist_atr": 0.0,
-   "score": 4.0,
-   "bars": 1080,
-   "status": "BEKLE",
-   "status_text": "Güncel kapalı mum doğrulanamadı.",
-   "next": "Veri yenilenene kadar teknik karar bekler.",
-   "co": {
-    "pe": null,
-    "margin": null,
-    "de": null,
-    "growth": null,
-    "target": null,
-    "rec": null,
-    "earn_days": null,
-    "news": [
-     {
-      "t": "Gas prices likely to drop below $4 a gallon in the next week if oil prices keep declining, analyst says",
-      "u": "https://finance.yahoo.com/markets/article/gasoline-could-fall-below-4-in-the-next-week-as-oil-prices-drop-says-analyst-171201913.html"
-     },
-     {
-      "t": "Stocks rebound as oil prices sink, Anthropic releases Q3 financials: AlphaCheck",
-      "u": "https://finance.yahoo.com/markets/article/stocks-rebound-as-oil-prices-ease-anthropic-releases-3rd-quarter-financials-alphacheck-150044554.html"
-     },
-     {
-      "t": "Stock market today: Dow, S&P 500, Nasdaq rise as Fed holds rates steady, Big Tech earnings loom",
-      "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-fed-holds-rates-steady-in-split-vote-185837696.html"
-     }
-    ],
-    "flabel": "Güncel oranlar",
-    "sector": null,
-    "forward_pe": null,
-    "pe_basis": "trailing",
-    "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
-    "market_context": {
-     "version": "market-v1",
-     "benchmark": null,
-     "state": "unknown",
-     "reason": "Birleşik değerlendirme günlük taramada üretilir",
-     "role": "context"
-    }
-   },
-   "rejim_up": null,
-   "verify": null
   },
   {
    "symbol": "KLAC",
@@ -1655,9 +1526,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 145.97,
-    "diff_pct": -0.16,
-    "warn": false
+    "close2": 149.68,
+    "diff_pct": -2.63,
+    "warn": true
    }
   },
   {
@@ -1741,8 +1612,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 182.83,
    "in_buy": true,
-   "buy_low": 179.361,
-   "buy_high": 182.9072,
+   "buy_low": 179.3607,
+   "buy_high": 182.9075,
    "buy_src": "sr",
    "buy_touch": 3,
    "conf": 1,
@@ -1753,8 +1624,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 184.727,
-   "sell_high": 188.2731,
+   "sell_low": 184.7266,
+   "sell_high": 188.2734,
    "sell_conf": 3,
    "atr_pct": 1.94,
    "rel_vol": 0.73,
@@ -1801,8 +1672,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 182.88,
-    "diff_pct": -0.03,
+    "close2": 185.2,
+    "diff_pct": -1.28,
     "warn": false
    }
   },
@@ -1830,7 +1701,7 @@
    "sell_high": 1220.8185,
    "sell_conf": 0,
    "atr_pct": 4.36,
-   "rel_vol": 0.71,
+   "rel_vol": 0.75,
    "dist_atr": 0.31,
    "score": 4.0,
    "bars": 525,
@@ -1874,9 +1745,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 1151.91,
-    "diff_pct": 0.01,
-    "warn": false
+    "close2": 1185.05,
+    "diff_pct": -2.79,
+    "warn": true
    }
   },
   {
@@ -1947,8 +1818,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 105.49,
-    "diff_pct": 0.05,
+    "close2": 107.2,
+    "diff_pct": -1.55,
     "warn": false
    }
   },
@@ -2020,8 +1891,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 168.39,
-    "diff_pct": 0.01,
+    "close2": 171.0688,
+    "diff_pct": -1.55,
     "warn": false
    }
   },
@@ -2093,8 +1964,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 517.73,
-    "diff_pct": -0.02,
+    "close2": 515.15,
+    "diff_pct": 0.48,
     "warn": false
    }
   },
@@ -2166,9 +2037,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 23.78,
-    "diff_pct": -0.04,
-    "warn": false
+    "close2": 24.5892,
+    "diff_pct": -3.33,
+    "warn": true
    }
   },
   {
@@ -2179,8 +2050,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 294.78,
    "in_buy": false,
-   "buy_low": 272.8219,
-   "buy_high": 281.0181,
+   "buy_low": 272.8211,
+   "buy_high": 281.0189,
    "buy_src": "sr",
    "buy_touch": 2,
    "conf": 3,
@@ -2191,11 +2062,11 @@
     "rsi": true
    },
    "in_sell": true,
-   "sell_low": 292.0349,
-   "sell_high": 300.2311,
+   "sell_low": 292.0341,
+   "sell_high": 300.2319,
    "sell_conf": 0,
    "atr_pct": 2.78,
-   "rel_vol": 0.92,
+   "rel_vol": 0.89,
    "dist_atr": 1.68,
    "score": 3.0,
    "bars": 525,
@@ -2239,8 +2110,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 295.16,
-    "diff_pct": -0.13,
+    "close2": 294.96,
+    "diff_pct": -0.06,
     "warn": false
    }
   },
@@ -2312,8 +2183,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 1394.23,
-    "diff_pct": -0.0,
+    "close2": 1391.5325,
+    "diff_pct": 0.19,
     "warn": false
    }
   },
@@ -2386,8 +2257,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 224.13,
-    "diff_pct": 0.0,
+    "close2": 223.92,
+    "diff_pct": 0.1,
     "warn": false
    }
   },
@@ -2411,8 +2282,8 @@
     "rsi": true
    },
    "in_sell": true,
-   "sell_low": 410.1689,
-   "sell_high": 424.5271,
+   "sell_low": 410.1684,
+   "sell_high": 424.5275,
    "sell_conf": 1,
    "atr_pct": 3.47,
    "rel_vol": 0.83,
@@ -2459,8 +2330,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 413.73,
-    "diff_pct": -0.06,
+    "close2": 415.7,
+    "diff_pct": -0.54,
     "warn": false
    }
   },
@@ -2532,8 +2403,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 161.46,
-    "diff_pct": -0.01,
+    "close2": 164.1,
+    "diff_pct": -1.61,
     "warn": false
    }
   },
@@ -2605,8 +2476,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 558.59,
-    "diff_pct": -0.02,
+    "close2": 556.85,
+    "diff_pct": 0.29,
     "warn": false
    }
   },
@@ -2618,8 +2489,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 32.445,
    "in_buy": true,
-   "buy_low": 31.8073,
-   "buy_high": 32.5255,
+   "buy_low": 31.8082,
+   "buy_high": 32.5245,
    "buy_src": "sr",
    "buy_touch": 2,
    "conf": 1,
@@ -2630,8 +2501,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 32.7509,
-   "sell_high": 33.4691,
+   "sell_low": 32.7519,
+   "sell_high": 33.4681,
    "sell_conf": 2,
    "atr_pct": 2.21,
    "rel_vol": 0.97,
@@ -2679,8 +2550,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 32.445,
-    "diff_pct": 0.0,
+    "close2": 32.99,
+    "diff_pct": -1.65,
     "warn": false
    }
   },
@@ -2752,8 +2623,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 198.76,
-    "diff_pct": 0.08,
+    "close2": 198.89,
+    "diff_pct": 0.02,
     "warn": false
    }
   },
@@ -2826,10 +2697,148 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 212.99,
-    "diff_pct": 0.01,
-    "warn": false
+    "close2": 220.79,
+    "diff_pct": -3.52,
+    "warn": true
    }
+  },
+  {
+   "symbol": "GC=F",
+   "bar_closed_at": "2026-12-01T11:00:00+00:00",
+   "data_fresh": true,
+   "data_issue": null,
+   "bar_policy": "sessions-v2-2026-09-09",
+   "close": 3679.3999,
+   "in_buy": false,
+   "buy_low": 3477.4124,
+   "buy_high": 3528.3875,
+   "buy_src": "sr",
+   "buy_touch": 1,
+   "conf": 3,
+   "conf_flags": {
+    "yesil": true,
+    "yukari": true,
+    "hacim": false,
+    "rsi": true
+   },
+   "in_sell": true,
+   "sell_low": 3665.5124,
+   "sell_high": 3716.4876,
+   "sell_conf": 0,
+   "atr_pct": 1.39,
+   "rel_vol": 0.44,
+   "dist_atr": 2.96,
+   "score": 3.0,
+   "bars": 1091,
+   "status": "TEPEDE",
+   "status_text": "Satış bölgesinde — zayıflama teyidi henüz yok.",
+   "next": "Tepe bölgesinde ama düşüş kanıtı yok — elindeyse kâr koruma planla, yoksa uzak dur.",
+   "co": {
+    "pe": null,
+    "margin": null,
+    "de": null,
+    "growth": null,
+    "target": null,
+    "rec": null,
+    "earn_days": null,
+    "news": [
+     {
+      "t": "Gold Slips on Stronger Dollar, Hawkish Fed Expectations",
+      "u": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?siteid=yhoof2&yptr=yahoo"
+     },
+     {
+      "t": "Basic Materials Roundup: Market Talk",
+      "u": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2095c935?siteid=yhoof2&yptr=yahoo"
+     },
+     {
+      "t": "Gold Is One of the Worst-Performing Major Assets of 2026. One CNBC Trader Says Now Is the Time to Buy It",
+      "u": "https://247wallst.com/investing/2026/11/30/gold-is-one-of-the-worst-performing-major-assets-of-2026-one-cnbc-trader-says-now-is-the-time-to-buy-it/"
+     }
+    ],
+    "flabel": "Güncel oranlar",
+    "sector": null,
+    "forward_pe": null,
+    "pe_basis": "trailing",
+    "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
+    "market_context": {
+     "version": "market-v1",
+     "benchmark": null,
+     "state": "unknown",
+     "reason": "Birleşik değerlendirme günlük taramada üretilir",
+     "role": "context"
+    }
+   },
+   "rejim_up": null,
+   "verify": null
+  },
+  {
+   "symbol": "SI=F",
+   "bar_closed_at": "2026-12-01T11:00:00+00:00",
+   "data_fresh": true,
+   "data_issue": null,
+   "bar_policy": "sessions-v2-2026-09-09",
+   "close": 44.275,
+   "in_buy": false,
+   "buy_low": 40.132,
+   "buy_high": 41.308,
+   "buy_src": "sr",
+   "buy_touch": 1,
+   "conf": 3,
+   "conf_flags": {
+    "yesil": true,
+    "yukari": true,
+    "hacim": false,
+    "rsi": true
+   },
+   "in_sell": false,
+   "sell_low": 44.642,
+   "sell_high": 45.818,
+   "sell_conf": 0,
+   "atr_pct": 2.66,
+   "rel_vol": 0.47,
+   "dist_atr": 2.52,
+   "score": 3.0,
+   "bars": 1088,
+   "status": "BEKLE",
+   "status_text": "İki bölge arasında — net avantaj yok.",
+   "next": "İki bölge arasında — ne alım ne satış avantajı var. Bu hissede bugün yapılacak işlem yok.",
+   "co": {
+    "pe": null,
+    "margin": null,
+    "de": null,
+    "growth": null,
+    "target": null,
+    "rec": null,
+    "earn_days": null,
+    "news": [
+     {
+      "t": "Selkirk Copper Mines And 2 Canadian Founder Led Stocks To Watch",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/selkirk-copper-mines-2-canadian-042201990.html"
+     },
+     {
+      "t": "BC-Gold-Silver",
+      "u": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200014812.html"
+     },
+     {
+      "t": "Gold Futures Fall for Third Straight Month in November",
+      "u": "https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6?siteid=yhoof2&yptr=yahoo"
+     }
+    ],
+    "flabel": "Güncel oranlar",
+    "sector": null,
+    "forward_pe": null,
+    "pe_basis": "trailing",
+    "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
+    "market_context": {
+     "version": "market-v1",
+     "benchmark": null,
+     "state": "unknown",
+     "reason": "Birleşik değerlendirme günlük taramada üretilir",
+     "role": "context"
+    }
+   },
+   "rejim_up": null,
+   "verify": null
   },
   {
    "symbol": "REMX",
@@ -2899,9 +2908,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 45.9,
-    "diff_pct": 0.07,
-    "warn": false
+    "close2": 47.83,
+    "diff_pct": -3.97,
+    "warn": true
    }
   },
   {
@@ -2959,8 +2968,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 55.07,
-    "diff_pct": 0.1,
+    "close2": 56.2,
+    "diff_pct": -1.91,
     "warn": false
    }
   },
@@ -3032,9 +3041,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 321.63,
-    "diff_pct": 0.09,
-    "warn": false
+    "close2": 328.59,
+    "diff_pct": -2.03,
+    "warn": true
    }
   },
   {
@@ -3061,7 +3070,7 @@
    "sell_high": 33.3607,
    "sell_conf": 2,
    "atr_pct": 6.4,
-   "rel_vol": 0.46,
+   "rel_vol": 0.45,
    "dist_atr": 0.0,
    "score": 3.0,
    "bars": 526,
@@ -3105,8 +3114,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 26.26,
-    "diff_pct": 0.06,
+    "close2": 26.81,
+    "diff_pct": -2.0,
     "warn": false
    }
   },
@@ -3116,10 +3125,10 @@
    "data_fresh": true,
    "data_issue": null,
    "bar_policy": "sessions-v2-2026-09-09",
-   "close": 170.76,
+   "close": 170.74,
    "in_buy": false,
-   "buy_low": 166.3995,
-   "buy_high": 170.2549,
+   "buy_low": 166.4007,
+   "buy_high": 170.255,
    "buy_src": "sr",
    "buy_touch": 3,
    "conf": 2,
@@ -3130,8 +3139,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 170.96,
-   "sell_high": 174.8154,
+   "sell_low": 170.9598,
+   "sell_high": 174.8141,
    "sell_conf": 2,
    "atr_pct": 4.13,
    "rel_vol": 1.09,
@@ -3178,8 +3187,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 170.73,
-    "diff_pct": 0.02,
+    "close2": 172.4911,
+    "diff_pct": -1.02,
     "warn": false
    }
   },
@@ -3191,8 +3200,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 116.41,
    "in_buy": true,
-   "buy_low": 115.5262,
-   "buy_high": 116.4938,
+   "buy_low": 115.5264,
+   "buy_high": 116.4936,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 0,
@@ -3203,8 +3212,8 @@
     "rsi": false
    },
    "in_sell": false,
-   "sell_low": 117.7362,
-   "sell_high": 118.7038,
+   "sell_low": 117.7364,
+   "sell_high": 118.7036,
    "sell_conf": 3,
    "atr_pct": 0.83,
    "rel_vol": 0.84,
@@ -3280,7 +3289,7 @@
    "sell_high": 25.4957,
    "sell_conf": 0,
    "atr_pct": 8.07,
-   "rel_vol": 0.65,
+   "rel_vol": 0.57,
    "dist_atr": 0.12,
    "score": 3.0,
    "bars": 525,
@@ -3324,9 +3333,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 19.68,
-    "diff_pct": 0.15,
-    "warn": false
+    "close2": 20.48,
+    "diff_pct": -3.76,
+    "warn": true
    }
   },
   {
@@ -3397,8 +3406,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 162.63,
-    "diff_pct": -0.04,
+    "close2": 161.05,
+    "diff_pct": 0.94,
     "warn": false
    }
   },
@@ -3410,8 +3419,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 408.78,
    "in_buy": false,
-   "buy_low": 378.143,
-   "buy_high": 395.857,
+   "buy_low": 378.1423,
+   "buy_high": 395.8577,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 2,
@@ -3422,8 +3431,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 411.477,
-   "sell_high": 429.191,
+   "sell_low": 411.4761,
+   "sell_high": 429.1915,
    "sell_conf": 2,
    "atr_pct": 4.33,
    "rel_vol": 1.44,
@@ -3470,8 +3479,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 408.9,
-    "diff_pct": -0.03,
+    "close2": 412.25,
+    "diff_pct": -0.84,
     "warn": false
    }
   },
@@ -3483,8 +3492,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 118.685,
    "in_buy": false,
-   "buy_low": 115.2393,
-   "buy_high": 117.8157,
+   "buy_low": 115.239,
+   "buy_high": 117.816,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 2,
@@ -3495,8 +3504,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 120.9478,
-   "sell_high": 123.5242,
+   "sell_low": 120.9475,
+   "sell_high": 123.5245,
    "sell_conf": 1,
    "atr_pct": 2.17,
    "rel_vol": 0.84,
@@ -3543,8 +3552,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 118.68,
-    "diff_pct": 0.0,
+    "close2": 119.1,
+    "diff_pct": -0.35,
     "warn": false
    }
   },
@@ -3616,8 +3625,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 572.08,
-    "diff_pct": 0.0,
+    "close2": 583.39,
+    "diff_pct": -1.94,
     "warn": false
    }
   },
@@ -3689,8 +3698,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 30.7,
-    "diff_pct": -0.05,
+    "close2": 31.26,
+    "diff_pct": -1.84,
     "warn": false
    }
   },
@@ -3762,8 +3771,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 130.03,
-    "diff_pct": -0.07,
+    "close2": 129.16,
+    "diff_pct": 0.6,
     "warn": false
    }
   },
@@ -3835,8 +3844,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 60.79,
-    "diff_pct": 0.0,
+    "close2": 60.975,
+    "diff_pct": -0.3,
     "warn": false
    }
   },
@@ -3846,10 +3855,10 @@
    "data_fresh": true,
    "data_issue": null,
    "bar_policy": "sessions-v2-2026-09-09",
-   "close": 732.055,
+   "close": 732.08,
    "in_buy": false,
-   "buy_low": 718.5942,
-   "buy_high": 730.2159,
+   "buy_low": 718.5959,
+   "buy_high": 730.2142,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -3860,11 +3869,11 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 745.0538,
-   "sell_high": 756.6755,
+   "sell_low": 745.0555,
+   "sell_high": 756.6738,
    "sell_conf": 3,
    "atr_pct": 1.59,
-   "rel_vol": 0.73,
+   "rel_vol": 0.75,
    "dist_atr": 0.16,
    "score": 2.0,
    "bars": 524,
@@ -3908,42 +3917,42 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 731.66,
-    "diff_pct": 0.05,
+    "close2": 735.84,
+    "diff_pct": -0.51,
     "warn": false
    }
   },
   {
-   "symbol": "SI=F",
-   "bar_closed_at": "2026-12-01T03:00:00+00:00",
+   "symbol": "USDTRY=X",
+   "bar_closed_at": "2026-12-01T12:00:00+00:00",
    "data_fresh": true,
    "data_issue": null,
    "bar_policy": "sessions-v2-2026-09-09",
-   "close": 43.375,
+   "close": 50.8069,
    "in_buy": false,
-   "buy_low": 40.1024,
-   "buy_high": 41.3376,
-   "buy_src": "sr",
-   "buy_touch": 1,
-   "conf": 2,
+   "buy_low": 50.6518,
+   "buy_high": 50.7642,
+   "buy_src": "pullback",
+   "buy_touch": 0,
+   "conf": 0,
    "conf_flags": {
-    "yesil": true,
-    "yukari": true,
+    "yesil": false,
+    "yukari": false,
     "hacim": false,
     "rsi": false
    },
    "in_sell": false,
-   "sell_low": 43.5024,
-   "sell_high": 44.7376,
-   "sell_conf": 1,
-   "atr_pct": 2.85,
-   "rel_vol": 0.5,
-   "dist_atr": 1.65,
+   "sell_low": 50.8242,
+   "sell_high": 50.9332,
+   "sell_conf": 3,
+   "atr_pct": 0.21,
+   "rel_vol": null,
+   "dist_atr": 0.39,
    "score": 2.0,
-   "bars": 1086,
-   "status": "BEKLE",
-   "status_text": "İki bölge arasında — net avantaj yok.",
-   "next": "İki bölge arasında — ne alım ne satış avantajı var. Bu hissede bugün yapılacak işlem yok.",
+   "bars": 1535,
+   "status": "YAKIN",
+   "status_text": "Alım bölgesine 0.39 ATR kaldı — alarmını kur.",
+   "next": "Fiyat 0.39 ATR daha inerse alım bölgesine girer — TradingView'da bölge tabanına alarm kur.",
    "co": {
     "pe": null,
     "margin": null,
@@ -3952,20 +3961,7 @@
     "target": null,
     "rec": null,
     "earn_days": null,
-    "news": [
-     {
-      "t": "Selkirk Copper Mines And 2 Canadian Founder Led Stocks To Watch",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/selkirk-copper-mines-2-canadian-042201990.html"
-     },
-     {
-      "t": "BC-Gold-Silver",
-      "u": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200014812.html"
-     },
-     {
-      "t": "Gold Futures Fall for Third Straight Month in November",
-      "u": "https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6?siteid=yhoof2&yptr=yahoo"
-     }
-    ],
+    "news": [],
     "flabel": "Güncel oranlar",
     "sector": null,
     "forward_pe": null,
@@ -4050,9 +4046,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 59.395,
-    "diff_pct": -0.01,
-    "warn": false
+    "close2": 61.2,
+    "diff_pct": -2.96,
+    "warn": true
    }
   },
   {
@@ -4123,8 +4119,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 350.87,
-    "diff_pct": -0.02,
+    "close2": 356.0,
+    "diff_pct": -1.46,
     "warn": false
    }
   },
@@ -4136,8 +4132,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 331.26,
    "in_buy": false,
-   "buy_low": 307.5384,
-   "buy_high": 326.3616,
+   "buy_low": 307.5397,
+   "buy_high": 326.3604,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -4148,8 +4144,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 358.1184,
-   "sell_high": 376.9416,
+   "sell_low": 358.1196,
+   "sell_high": 376.9403,
    "sell_conf": 2,
    "atr_pct": 5.68,
    "rel_vol": 0.69,
@@ -4196,9 +4192,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 331.63,
-    "diff_pct": -0.11,
-    "warn": false
+    "close2": 339.09,
+    "diff_pct": -2.31,
+    "warn": true
    }
   },
   {
@@ -4209,8 +4205,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 1315.79,
    "in_buy": false,
-   "buy_low": 1224.4815,
-   "buy_high": 1271.7543,
+   "buy_low": 1224.465,
+   "buy_high": 1271.7425,
    "buy_src": "dip",
    "buy_touch": 0,
    "conf": 1,
@@ -4221,8 +4217,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 1539.8235,
-   "sell_high": 1587.0964,
+   "sell_low": 1539.8212,
+   "sell_high": 1587.0987,
    "sell_conf": 2,
    "atr_pct": 3.59,
    "rel_vol": 0.75,
@@ -4269,8 +4265,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 1316.13,
-    "diff_pct": -0.03,
+    "close2": 1327.59,
+    "diff_pct": -0.89,
     "warn": false
    }
   },
@@ -4342,8 +4338,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 47.96,
-    "diff_pct": 0.14,
+    "close2": 48.75,
+    "diff_pct": -1.49,
     "warn": false
    }
   },
@@ -4355,8 +4351,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 197.98,
    "in_buy": false,
-   "buy_low": 178.4101,
-   "buy_high": 190.0699,
+   "buy_low": 178.4094,
+   "buy_high": 190.0706,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -4367,8 +4363,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 216.1251,
-   "sell_high": 227.7849,
+   "sell_low": 216.1244,
+   "sell_high": 227.7856,
    "sell_conf": 2,
    "atr_pct": 5.89,
    "rel_vol": 0.79,
@@ -4415,9 +4411,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 198.08,
-    "diff_pct": -0.05,
-    "warn": false
+    "close2": 203.1603,
+    "diff_pct": -2.55,
+    "warn": true
    }
   },
   {
@@ -4426,10 +4422,10 @@
    "data_fresh": true,
    "data_issue": null,
    "bar_policy": "sessions-v2-2026-09-09",
-   "close": 89.77,
+   "close": 89.73,
    "in_buy": false,
-   "buy_low": 64.7181,
-   "buy_high": 73.0015,
+   "buy_low": 64.7176,
+   "buy_high": 73.0019,
    "buy_src": "dip",
    "buy_touch": 0,
    "conf": 3,
@@ -4440,8 +4436,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 101.7033,
-   "sell_high": 109.9867,
+   "sell_low": 101.7029,
+   "sell_high": 109.9871,
    "sell_conf": 1,
    "atr_pct": 9.23,
    "rel_vol": 0.97,
@@ -4488,9 +4484,82 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 89.83,
-    "diff_pct": -0.07,
+    "close2": 89.77,
+    "diff_pct": -0.04,
     "warn": false
+   }
+  },
+  {
+   "symbol": "STX",
+   "bar_closed_at": "2026-11-30T21:00:00+00:00",
+   "data_fresh": true,
+   "data_issue": null,
+   "bar_policy": "sessions-v2-2026-09-09",
+   "close": 563.54,
+   "in_buy": false,
+   "buy_low": null,
+   "buy_high": null,
+   "buy_src": "none",
+   "buy_touch": 0,
+   "conf": 3,
+   "conf_flags": {
+    "yesil": true,
+    "yukari": true,
+    "hacim": false,
+    "rsi": true
+   },
+   "in_sell": true,
+   "sell_low": 551.4119,
+   "sell_high": 586.3657,
+   "sell_conf": 0,
+   "atr_pct": 6.2,
+   "rel_vol": 0.47,
+   "dist_atr": null,
+   "score": 2.0,
+   "bars": 524,
+   "status": "TEPEDE",
+   "status_text": "Satış bölgesinde — zayıflama teyidi henüz yok.",
+   "next": "Tepe bölgesinde ama düşüş kanıtı yok — elindeyse kâr koruma planla, yoksa uzak dur.",
+   "co": {
+    "pe": 29.6,
+    "margin": 31.9,
+    "de": 77.4,
+    "growth": 61.0,
+    "target": 987.3,
+    "rec": "strong_buy",
+    "earn_days": 56,
+    "news": [
+     {
+      "t": "Seagate (STX) Is Giving Investors Another Reason to Cheer",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-giving-investors-another-022333123.html"
+     },
+     {
+      "t": "Seagate Technology Sees Widening Storage Gap, Plans Bigger Buybacks",
+      "u": "https://www.marketbeat.com/instant-alerts/event-seagate-technology-sees-widening-storage-gap-plans-bigger-buybacks-2026-11-30/?utm_source=yahoofinance&utm_medium=yahoofinance"
+     },
+     {
+      "t": "Seagate Technology Holdings (STX) is Officially the #19 Stock Among Hedge Funds",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/seagate-technology-holdings-stx-officially-224835173.html"
+     }
+    ],
+    "flabel": "Güncel oranlar",
+    "sector": "Technology",
+    "forward_pe": 8.6,
+    "pe_basis": "trailing",
+    "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
+    "market_context": {
+     "version": "market-v1",
+     "benchmark": "SPY",
+     "state": "unknown",
+     "reason": "Birleşik değerlendirme günlük taramada üretilir",
+     "role": "context"
+    }
+   },
+   "rejim_up": null,
+   "verify": {
+    "close2": 577.6725,
+    "diff_pct": -2.45,
+    "warn": true
    }
   },
   {
@@ -4561,8 +4630,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 284.44,
-    "diff_pct": -0.09,
+    "close2": 288.62,
+    "diff_pct": -1.53,
     "warn": false
    }
   },
@@ -4572,10 +4641,10 @@
    "data_fresh": true,
    "data_issue": null,
    "bar_policy": "sessions-v2-2026-09-09",
-   "close": 29.14,
+   "close": 29.15,
    "in_buy": false,
-   "buy_low": 25.1676,
-   "buy_high": 26.7324,
+   "buy_low": 25.1679,
+   "buy_high": 26.7321,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 2,
@@ -4586,12 +4655,12 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 29.2726,
-   "sell_high": 30.8374,
+   "sell_low": 29.2729,
+   "sell_high": 30.8371,
    "sell_conf": 2,
    "atr_pct": 5.37,
    "rel_vol": 1.0,
-   "dist_atr": 1.54,
+   "dist_atr": 1.55,
    "score": 2.0,
    "bars": 525,
    "status": "BEKLE",
@@ -4635,7 +4704,7 @@
    "rejim_up": null,
    "verify": {
     "close2": 29.16,
-    "diff_pct": -0.07,
+    "diff_pct": -0.03,
     "warn": false
    }
   },
@@ -4663,7 +4732,7 @@
    "sell_high": 29.227,
    "sell_conf": 3,
    "atr_pct": 6.75,
-   "rel_vol": 1.23,
+   "rel_vol": 1.26,
    "dist_atr": 0.53,
    "score": 2.0,
    "bars": 525,
@@ -4720,8 +4789,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 99.49,
    "in_buy": false,
-   "buy_low": 74.1571,
-   "buy_high": 81.5251,
+   "buy_low": 74.1562,
+   "buy_high": 81.526,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 3,
@@ -4732,14 +4801,14 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 116.916,
-   "sell_high": 124.284,
+   "sell_low": 116.9151,
+   "sell_high": 124.2849,
    "sell_conf": 1,
    "atr_pct": 7.41,
    "rel_vol": 0.44,
    "dist_atr": 2.44,
    "score": 2.0,
-   "bars": 266,
+   "bars": 273,
    "status": "BEKLE",
    "status_text": "İki bölge arasında — net avantaj yok.",
    "next": "İki bölge arasında — ne alım ne satış avantajı var. Bu hissede bugün yapılacak işlem yok.",
@@ -4780,9 +4849,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 99.56,
-    "diff_pct": -0.07,
-    "warn": false
+    "close2": 117.84,
+    "diff_pct": -15.57,
+    "warn": true
    }
   },
   {
@@ -4793,8 +4862,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 116.59,
    "in_buy": false,
-   "buy_low": 108.4323,
-   "buy_high": 111.5877,
+   "buy_low": 108.434,
+   "buy_high": 111.586,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 2,
@@ -4805,10 +4874,10 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 119.2473,
-   "sell_high": 122.4027,
+   "sell_low": 119.249,
+   "sell_high": 122.401,
    "sell_conf": 2,
-   "atr_pct": 2.71,
+   "atr_pct": 2.7,
    "rel_vol": 1.12,
    "dist_atr": 1.59,
    "score": 2.0,
@@ -4995,9 +5064,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 1.66,
-    "diff_pct": -1.2,
-    "warn": false
+    "close2": 1.7,
+    "diff_pct": -3.53,
+    "warn": true
    }
   },
   {
@@ -5008,8 +5077,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 61.91,
    "in_buy": false,
-   "buy_low": 57.9004,
-   "buy_high": 60.7196,
+   "buy_low": 57.9007,
+   "buy_high": 60.7193,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -5020,8 +5089,8 @@
     "rsi": true
    },
    "in_sell": true,
-   "sell_low": 61.0154,
-   "sell_high": 63.8346,
+   "sell_low": 61.0157,
+   "sell_high": 63.8343,
    "sell_conf": 3,
    "atr_pct": 4.55,
    "rel_vol": 0.85,
@@ -5068,8 +5137,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 61.94,
-    "diff_pct": -0.05,
+    "close2": 62.97,
+    "diff_pct": -1.68,
     "warn": false
    }
   },
@@ -5081,8 +5150,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 1314.38,
    "in_buy": false,
-   "buy_low": 1230.8326,
-   "buy_high": 1296.2896,
+   "buy_low": 1230.8331,
+   "buy_high": 1296.2897,
    "buy_src": "sr",
    "buy_touch": 2,
    "conf": 1,
@@ -5093,8 +5162,8 @@
     "rsi": true
    },
    "in_sell": true,
-   "sell_low": 1303.7263,
-   "sell_high": 1369.1833,
+   "sell_low": 1303.7262,
+   "sell_high": 1369.1827,
    "sell_conf": 2,
    "atr_pct": 5.66,
    "rel_vol": 0.58,
@@ -5141,9 +5210,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 1315.85,
-    "diff_pct": -0.11,
-    "warn": false
+    "close2": 1344.99,
+    "diff_pct": -2.28,
+    "warn": true
    }
   },
   {
@@ -5214,9 +5283,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 14.07,
-    "diff_pct": 0.14,
-    "warn": false
+    "close2": 15.17,
+    "diff_pct": -7.12,
+    "warn": true
    }
   },
   {
@@ -5300,8 +5369,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 68.24,
    "in_buy": false,
-   "buy_low": 64.1669,
-   "buy_high": 67.4331,
+   "buy_low": 64.1666,
+   "buy_high": 67.4334,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -5312,8 +5381,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 68.4469,
-   "sell_high": 71.7131,
+   "sell_low": 68.4466,
+   "sell_high": 71.7134,
    "sell_conf": 2,
    "atr_pct": 4.79,
    "rel_vol": 0.68,
@@ -5360,9 +5429,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 68.29,
-    "diff_pct": -0.07,
-    "warn": false
+    "close2": 69.75,
+    "diff_pct": -2.16,
+    "warn": true
    }
   },
   {
@@ -5433,9 +5502,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 41.94,
-    "diff_pct": -0.1,
-    "warn": false
+    "close2": 43.3496,
+    "diff_pct": -3.34,
+    "warn": true
    }
   },
   {
@@ -5446,8 +5515,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 166.63,
    "in_buy": false,
-   "buy_low": 157.1203,
-   "buy_high": 165.2197,
+   "buy_low": 157.1065,
+   "buy_high": 165.2335,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -5458,10 +5527,10 @@
     "rsi": true
    },
    "in_sell": true,
-   "sell_low": 165.8353,
-   "sell_high": 173.9346,
+   "sell_low": 165.8215,
+   "sell_high": 173.9485,
    "sell_conf": 2,
-   "atr_pct": 4.86,
+   "atr_pct": 4.88,
    "rel_vol": 0.71,
    "dist_atr": 0.17,
    "score": 2.0,
@@ -5535,7 +5604,7 @@
    "sell_high": 45.5036,
    "sell_conf": 2,
    "atr_pct": 5.04,
-   "rel_vol": 0.81,
+   "rel_vol": 0.82,
    "dist_atr": 0.04,
    "score": 2.0,
    "bars": 526,
@@ -5781,8 +5850,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 79.25,
-    "diff_pct": -0.03,
+    "close2": 80.1,
+    "diff_pct": -1.09,
     "warn": false
    }
   },
@@ -5854,9 +5923,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 108.62,
-    "diff_pct": -0.02,
-    "warn": false
+    "close2": 111.4,
+    "diff_pct": -2.51,
+    "warn": true
    }
   },
   {
@@ -5927,9 +5996,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 287.4,
-    "diff_pct": -0.05,
-    "warn": false
+    "close2": 293.4,
+    "diff_pct": -2.09,
+    "warn": true
    }
   },
   {
@@ -5940,8 +6009,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 245.16,
    "in_buy": false,
-   "buy_low": 237.883,
-   "buy_high": 242.817,
+   "buy_low": 237.8834,
+   "buy_high": 242.8166,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -5952,17 +6021,17 @@
     "rsi": false
    },
    "in_sell": false,
-   "sell_low": 248.1597,
-   "sell_high": 253.0938,
+   "sell_low": 248.1601,
+   "sell_high": 253.0933,
    "sell_conf": 3,
    "atr_pct": 2.01,
    "rel_vol": 1.13,
-   "dist_atr": 0.47,
+   "dist_atr": 0.48,
    "score": 2.0,
    "bars": 526,
    "status": "YAKIN",
-   "status_text": "Alım bölgesine 0.47 ATR kaldı — alarmını kur.",
-   "next": "Fiyat 0.47 ATR daha inerse alım bölgesine girer — TradingView'da bölge tabanına alarm kur.",
+   "status_text": "Alım bölgesine 0.48 ATR kaldı — alarmını kur.",
+   "next": "Fiyat 0.48 ATR daha inerse alım bölgesine girer — TradingView'da bölge tabanına alarm kur.",
    "co": {
     "pe": 20.9,
     "margin": 16.0,
@@ -6000,8 +6069,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 245.24,
-    "diff_pct": -0.03,
+    "close2": 244.02,
+    "diff_pct": 0.47,
     "warn": false
    }
   },
@@ -6011,7 +6080,7 @@
    "data_fresh": true,
    "data_issue": null,
    "bar_policy": "sessions-v2-2026-09-09",
-   "close": 291.23,
+   "close": 291.29,
    "in_buy": false,
    "buy_low": 260.7429,
    "buy_high": 271.9671,
@@ -6073,8 +6142,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 291.45,
-    "diff_pct": -0.08,
+    "close2": 292.2,
+    "diff_pct": -0.31,
     "warn": false
    }
   },
@@ -6146,8 +6215,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 487.2,
-    "diff_pct": -0.22,
+    "close2": 484.9188,
+    "diff_pct": 0.25,
     "warn": false
    }
   },
@@ -6219,8 +6288,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 12.29,
-    "diff_pct": 0.04,
+    "close2": 12.36,
+    "diff_pct": -0.53,
     "warn": false
    }
   },
@@ -6292,8 +6361,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 633.47,
-    "diff_pct": -0.15,
+    "close2": 636.0,
+    "diff_pct": -0.54,
     "warn": false
    }
   },
@@ -6305,8 +6374,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 574.01,
    "in_buy": false,
-   "buy_low": 562.5714,
-   "buy_high": 568.6286,
+   "buy_low": 562.5716,
+   "buy_high": 568.6284,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 0,
@@ -6317,8 +6386,8 @@
     "rsi": false
    },
    "in_sell": false,
-   "sell_low": 583.2714,
-   "sell_high": 589.3286,
+   "sell_low": 583.2716,
+   "sell_high": 589.3284,
    "sell_conf": 4,
    "atr_pct": 1.06,
    "rel_vol": 0.89,
@@ -6434,8 +6503,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 322.07,
-    "diff_pct": 0.03,
+    "close2": 325.2,
+    "diff_pct": -0.93,
     "warn": false
    }
   },
@@ -6507,8 +6576,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 428.15,
-    "diff_pct": 0.17,
+    "close2": 428.975,
+    "diff_pct": -0.03,
     "warn": false
    }
   },
@@ -6520,8 +6589,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 59.12,
    "in_buy": false,
-   "buy_low": 50.4013,
-   "buy_high": 53.7187,
+   "buy_low": 50.4011,
+   "buy_high": 53.7189,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -6532,8 +6601,8 @@
     "rsi": true
    },
    "in_sell": true,
-   "sell_low": 58.1013,
-   "sell_high": 61.4187,
+   "sell_low": 58.1011,
+   "sell_high": 61.4189,
    "sell_conf": 3,
    "atr_pct": 5.61,
    "rel_vol": 0.55,
@@ -6580,8 +6649,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 59.2,
-    "diff_pct": -0.14,
+    "close2": 60.295,
+    "diff_pct": -1.95,
     "warn": false
    }
   },
@@ -6605,10 +6674,10 @@
     "rsi": true
    },
    "in_sell": true,
-   "sell_low": 399.0599,
-   "sell_high": 414.7001,
+   "sell_low": 399.0474,
+   "sell_high": 414.7127,
    "sell_conf": 2,
-   "atr_pct": 3.87,
+   "atr_pct": 3.88,
    "rel_vol": 0.72,
    "dist_atr": null,
    "score": 1.0,
@@ -6653,9 +6722,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 403.96,
-    "diff_pct": -0.05,
-    "warn": false
+    "close2": 390.9225,
+    "diff_pct": 3.28,
+    "warn": true
    }
   },
   {
@@ -6666,8 +6735,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 427.13,
    "in_buy": false,
-   "buy_low": 383.1219,
-   "buy_high": 412.2339,
+   "buy_low": 383.1223,
+   "buy_high": 412.2336,
    "buy_src": "sr",
    "buy_touch": 2,
    "conf": 1,
@@ -6678,8 +6747,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 476.564,
-   "sell_high": 505.676,
+   "sell_low": 476.5643,
+   "sell_high": 505.6756,
    "sell_conf": 2,
    "atr_pct": 6.82,
    "rel_vol": 0.34,
@@ -6726,9 +6795,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 427.78,
-    "diff_pct": -0.15,
-    "warn": false
+    "close2": 439.311,
+    "diff_pct": -2.77,
+    "warn": true
    }
   },
   {
@@ -6755,7 +6824,7 @@
    "sell_high": 34.5295,
    "sell_conf": 2,
    "atr_pct": 1.76,
-   "rel_vol": 0.98,
+   "rel_vol": 0.99,
    "dist_atr": 4.18,
    "score": 1.0,
    "bars": 439,
@@ -6786,8 +6855,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 33.91,
-    "diff_pct": 0.41,
+    "close2": 34.0,
+    "diff_pct": 0.15,
     "warn": false
    }
   },
@@ -6815,7 +6884,7 @@
    "sell_high": 52.2238,
    "sell_conf": 2,
    "atr_pct": 1.57,
-   "rel_vol": 0.96,
+   "rel_vol": 0.95,
    "dist_atr": 1.46,
    "score": 1.0,
    "bars": 520,
@@ -6846,9 +6915,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 49.29,
-    "diff_pct": -0.1,
-    "warn": false
+    "close2": 46.25,
+    "diff_pct": 6.46,
+    "warn": true
    }
   },
   {
@@ -6919,9 +6988,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 48.33,
-    "diff_pct": 0.0,
-    "warn": false
+    "close2": 50.8,
+    "diff_pct": -4.86,
+    "warn": true
    }
   },
   {
@@ -6932,8 +7001,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 137.48,
    "in_buy": false,
-   "buy_low": 125.6479,
-   "buy_high": 128.5924,
+   "buy_low": 125.6481,
+   "buy_high": 128.5922,
    "buy_src": "sr",
    "buy_touch": 2,
    "conf": 1,
@@ -6944,8 +7013,8 @@
     "rsi": false
    },
    "in_sell": false,
-   "sell_low": 139.9461,
-   "sell_high": 142.8906,
+   "sell_low": 139.9463,
+   "sell_high": 142.8904,
    "sell_conf": 3,
    "atr_pct": 2.14,
    "rel_vol": 1.21,
@@ -6992,9 +7061,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 137.45,
-    "diff_pct": 0.02,
-    "warn": false
+    "close2": 140.99,
+    "diff_pct": -2.49,
+    "warn": true
    }
   },
   {
@@ -7005,8 +7074,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 466.33,
    "in_buy": false,
-   "buy_low": 442.7635,
-   "buy_high": 451.3165,
+   "buy_low": 442.7633,
+   "buy_high": 451.3167,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -7017,8 +7086,8 @@
     "rsi": false
    },
    "in_sell": false,
-   "sell_low": 470.1235,
-   "sell_high": 478.6765,
+   "sell_low": 470.1233,
+   "sell_high": 478.6767,
    "sell_conf": 4,
    "atr_pct": 1.83,
    "rel_vol": 1.11,
@@ -7065,8 +7134,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 466.52,
-    "diff_pct": -0.04,
+    "close2": 465.98,
+    "diff_pct": 0.08,
     "warn": false
    }
   },
@@ -7078,8 +7147,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 87.99,
    "in_buy": false,
-   "buy_low": 79.7605,
-   "buy_high": 82.1595,
+   "buy_low": 79.7611,
+   "buy_high": 82.1589,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -7090,8 +7159,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 110.1061,
-   "sell_high": 112.5051,
+   "sell_low": 110.1066,
+   "sell_high": 112.5045,
    "sell_conf": 2,
    "atr_pct": 2.73,
    "rel_vol": 0.43,
@@ -7138,8 +7207,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 88.0,
-    "diff_pct": -0.01,
+    "close2": 88.7561,
+    "diff_pct": -0.86,
     "warn": false
    }
   },
@@ -7211,8 +7280,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 64.54,
-    "diff_pct": -0.03,
+    "close2": 65.1,
+    "diff_pct": -0.89,
     "warn": false
    }
   },
@@ -7224,8 +7293,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 144.9,
    "in_buy": false,
-   "buy_low": 127.6894,
-   "buy_high": 137.5707,
+   "buy_low": 127.6891,
+   "buy_high": 137.5709,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -7236,8 +7305,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 149.574,
-   "sell_high": 159.4553,
+   "sell_low": 149.5737,
+   "sell_high": 159.4555,
    "sell_conf": 2,
    "atr_pct": 6.82,
    "rel_vol": 0.8,
@@ -7284,9 +7353,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 144.93,
-    "diff_pct": -0.02,
-    "warn": false
+    "close2": 149.84,
+    "diff_pct": -3.3,
+    "warn": true
    }
   },
   {
@@ -7297,8 +7366,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 690.58,
    "in_buy": false,
-   "buy_low": 628.1197,
-   "buy_high": 675.5313,
+   "buy_low": 628.1223,
+   "buy_high": 675.5287,
    "buy_src": "sr",
    "buy_touch": 2,
    "conf": 1,
@@ -7309,10 +7378,10 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 736.2942,
-   "sell_high": 783.7058,
+   "sell_low": 736.2968,
+   "sell_high": 783.7032,
    "sell_conf": 3,
-   "atr_pct": 6.87,
+   "atr_pct": 6.86,
    "rel_vol": 0.52,
    "dist_atr": 0.32,
    "score": 1.0,
@@ -7357,8 +7426,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 690.46,
-    "diff_pct": 0.02,
+    "close2": 698.67,
+    "diff_pct": -1.16,
     "warn": false
    }
   },
@@ -7430,9 +7499,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 219.25,
-    "diff_pct": -0.06,
-    "warn": false
+    "close2": 226.0134,
+    "diff_pct": -3.05,
+    "warn": true
    }
   },
   {
@@ -7441,10 +7510,10 @@
    "data_fresh": true,
    "data_issue": null,
    "bar_policy": "sessions-v2-2026-09-09",
-   "close": 36.45,
+   "close": 36.43,
    "in_buy": false,
-   "buy_low": 32.7067,
-   "buy_high": 36.2294,
+   "buy_low": 32.7022,
+   "buy_high": 36.2249,
    "buy_src": "dip",
    "buy_touch": 0,
    "conf": 1,
@@ -7458,7 +7527,7 @@
    "sell_low": 60.4887,
    "sell_high": 64.0113,
    "sell_conf": 2,
-   "atr_pct": 9.66,
+   "atr_pct": 9.67,
    "rel_vol": 0.77,
    "dist_atr": 0.06,
    "score": 1.0,
@@ -7503,8 +7572,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 36.46,
-    "diff_pct": -0.03,
+    "close2": 37.0074,
+    "diff_pct": -1.56,
     "warn": false
    }
   },
@@ -7516,8 +7585,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 24.81,
    "in_buy": false,
-   "buy_low": 21.9441,
-   "buy_high": 23.5159,
+   "buy_low": 21.9446,
+   "buy_high": 23.5154,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -7528,10 +7597,10 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 26.7924,
-   "sell_high": 28.3641,
+   "sell_low": 26.7928,
+   "sell_high": 28.3637,
    "sell_conf": 3,
-   "atr_pct": 6.34,
+   "atr_pct": 6.33,
    "rel_vol": 0.94,
    "dist_atr": 0.82,
    "score": 1.0,
@@ -7589,8 +7658,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 120.27,
    "in_buy": false,
-   "buy_low": 106.0146,
-   "buy_high": 115.6754,
+   "buy_low": 106.0152,
+   "buy_high": 115.6748,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -7601,8 +7670,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 126.3196,
-   "sell_high": 135.9804,
+   "sell_low": 126.3202,
+   "sell_high": 135.9798,
    "sell_conf": 2,
    "atr_pct": 8.03,
    "rel_vol": 0.67,
@@ -7649,9 +7718,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 120.43,
-    "diff_pct": -0.13,
-    "warn": false
+    "close2": 124.6565,
+    "diff_pct": -3.52,
+    "warn": true
    }
   },
   {
@@ -7662,8 +7731,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 147.84,
    "in_buy": false,
-   "buy_low": 133.6159,
-   "buy_high": 139.8041,
+   "buy_low": 133.6161,
+   "buy_high": 139.804,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -7674,8 +7743,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 184.7559,
-   "sell_high": 190.9441,
+   "sell_low": 184.7561,
+   "sell_high": 190.944,
    "sell_conf": 2,
    "atr_pct": 4.19,
    "rel_vol": 0.84,
@@ -7722,9 +7791,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 147.97,
-    "diff_pct": -0.09,
-    "warn": false
+    "close2": 153.6,
+    "diff_pct": -3.75,
+    "warn": true
    }
   },
   {
@@ -7795,9 +7864,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 11.34,
-    "diff_pct": -0.09,
-    "warn": false
+    "close2": 11.6,
+    "diff_pct": -2.33,
+    "warn": true
    }
   },
   {
@@ -7868,9 +7937,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 223.85,
-    "diff_pct": -0.17,
-    "warn": false
+    "close2": 229.0,
+    "diff_pct": -2.41,
+    "warn": true
    }
   },
   {
@@ -7881,8 +7950,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 47.13,
    "in_buy": false,
-   "buy_low": 42.0662,
-   "buy_high": 46.1758,
+   "buy_low": 42.0637,
+   "buy_high": 46.1783,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -7893,10 +7962,10 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 61.1752,
-   "sell_high": 65.2848,
+   "sell_low": 61.1727,
+   "sell_high": 65.2873,
    "sell_conf": 2,
-   "atr_pct": 8.72,
+   "atr_pct": 8.73,
    "rel_vol": 0.61,
    "dist_atr": 0.23,
    "score": 1.0,
@@ -7941,9 +8010,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 47.17,
-    "diff_pct": -0.08,
-    "warn": false
+    "close2": 49.86,
+    "diff_pct": -5.48,
+    "warn": true
    }
   },
   {
@@ -7954,8 +8023,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 257.48,
    "in_buy": false,
-   "buy_low": 237.1037,
-   "buy_high": 247.1763,
+   "buy_low": 237.1043,
+   "buy_high": 247.1757,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -7966,8 +8035,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 267.866,
-   "sell_high": 277.9386,
+   "sell_low": 267.8666,
+   "sell_high": 277.938,
    "sell_conf": 3,
    "atr_pct": 3.91,
    "rel_vol": 0.84,
@@ -8014,8 +8083,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 257.75,
-    "diff_pct": -0.1,
+    "close2": 259.9,
+    "diff_pct": -0.93,
     "warn": false
    }
   },
@@ -8087,9 +8156,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 76.15,
-    "diff_pct": -0.08,
-    "warn": false
+    "close2": 78.61,
+    "diff_pct": -3.21,
+    "warn": true
    }
   },
   {
@@ -8100,8 +8169,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 440.91,
    "in_buy": false,
-   "buy_low": 319.9979,
-   "buy_high": 350.0221,
+   "buy_low": 319.985,
+   "buy_high": 350.035,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 2,
@@ -8112,12 +8181,12 @@
     "rsi": true
    },
    "in_sell": true,
-   "sell_low": 434.8279,
-   "sell_high": 464.8521,
+   "sell_low": 434.815,
+   "sell_high": 464.865,
    "sell_conf": 2,
-   "atr_pct": 6.81,
+   "atr_pct": 6.82,
    "rel_vol": 1.23,
-   "dist_atr": 3.03,
+   "dist_atr": 3.02,
    "score": 1.0,
    "bars": 524,
    "status": "AZALT",
@@ -8160,9 +8229,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 440.95,
-    "diff_pct": -0.01,
-    "warn": false
+    "close2": 458.5,
+    "diff_pct": -3.84,
+    "warn": true
    }
   },
   {
@@ -8173,8 +8242,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 102.62,
    "in_buy": false,
-   "buy_low": 88.7612,
-   "buy_high": 96.8988,
+   "buy_low": 88.7615,
+   "buy_high": 96.8985,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -8185,8 +8254,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 107.6012,
-   "sell_high": 115.7388,
+   "sell_low": 107.6015,
+   "sell_high": 115.7385,
    "sell_conf": 2,
    "atr_pct": 7.93,
    "rel_vol": 0.77,
@@ -8233,9 +8302,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 102.66,
-    "diff_pct": -0.04,
-    "warn": false
+    "close2": 106.8,
+    "diff_pct": -3.91,
+    "warn": true
    }
   },
   {
@@ -8306,8 +8375,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 40.805,
-    "diff_pct": 0.01,
+    "close2": 41.54,
+    "diff_pct": -1.76,
     "warn": false
    }
   },
@@ -8379,8 +8448,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 38.8,
-    "diff_pct": 0.0,
+    "close2": 39.4001,
+    "diff_pct": -1.52,
     "warn": false
    }
   },
@@ -8452,8 +8521,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 82.39,
-    "diff_pct": 0.05,
+    "close2": 83.37,
+    "diff_pct": -1.12,
     "warn": false
    }
   },
@@ -8525,9 +8594,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 46.77,
-    "diff_pct": -0.04,
-    "warn": false
+    "close2": 47.98,
+    "diff_pct": -2.56,
+    "warn": true
    }
   },
   {
@@ -8538,8 +8607,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 276.32,
    "in_buy": false,
-   "buy_low": 217.2688,
-   "buy_high": 233.8712,
+   "buy_low": 217.2704,
+   "buy_high": 233.8696,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 2,
@@ -8550,8 +8619,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 278.6883,
-   "sell_high": 295.2907,
+   "sell_low": 278.6899,
+   "sell_high": 295.2891,
    "sell_conf": 1,
    "atr_pct": 6.01,
    "rel_vol": 0.54,
@@ -8598,9 +8667,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 276.25,
-    "diff_pct": 0.03,
-    "warn": false
+    "close2": 285.43,
+    "diff_pct": -3.19,
+    "warn": true
    }
   },
   {
@@ -8671,8 +8740,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 328.21,
-    "diff_pct": 0.04,
+    "close2": 335.0,
+    "diff_pct": -1.99,
     "warn": false
    }
   },
@@ -8684,8 +8753,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 50.7,
    "in_buy": false,
-   "buy_low": 42.5046,
-   "buy_high": 44.4675,
+   "buy_low": 42.5057,
+   "buy_high": 44.4683,
    "buy_src": "dip",
    "buy_touch": 0,
    "conf": 1,
@@ -8696,8 +8765,8 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 62.3886,
-   "sell_high": 64.3514,
+   "sell_low": 62.3887,
+   "sell_high": 64.3513,
    "sell_conf": 2,
    "atr_pct": 3.87,
    "rel_vol": 0.56,
@@ -8744,8 +8813,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 50.71,
-    "diff_pct": -0.02,
+    "close2": 51.61,
+    "diff_pct": -1.76,
     "warn": false
    }
   },
@@ -8757,8 +8826,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 550.38,
    "in_buy": false,
-   "buy_low": 486.177,
-   "buy_high": 527.2018,
+   "buy_low": 486.1969,
+   "buy_high": 527.1819,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
@@ -8769,17 +8838,17 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 567.1776,
-   "sell_high": 608.2024,
+   "sell_low": 565.9425,
+   "sell_high": 606.9275,
    "sell_conf": 2,
    "atr_pct": 7.45,
    "rel_vol": 0.6,
-   "dist_atr": 0.56,
+   "dist_atr": 0.57,
    "score": 1.0,
    "bars": 527,
    "status": "YAKIN",
-   "status_text": "Alım bölgesine 0.56 ATR kaldı — alarmını kur.",
-   "next": "Fiyat 0.56 ATR daha inerse alım bölgesine girer — TradingView'da bölge tabanına alarm kur.",
+   "status_text": "Alım bölgesine 0.57 ATR kaldı — alarmını kur.",
+   "next": "Fiyat 0.57 ATR daha inerse alım bölgesine girer — TradingView'da bölge tabanına alarm kur.",
    "co": {
     "pe": null,
     "margin": -175.8,
@@ -8817,9 +8886,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 550.74,
-    "diff_pct": -0.07,
-    "warn": false
+    "close2": 573.15,
+    "diff_pct": -3.97,
+    "warn": true
    }
   },
   {
@@ -8830,8 +8899,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 46.51,
    "in_buy": false,
-   "buy_low": 43.9543,
-   "buy_high": 45.0403,
+   "buy_low": 43.9544,
+   "buy_high": 45.0401,
    "buy_src": "sr",
    "buy_touch": 3,
    "conf": 1,
@@ -8842,10 +8911,10 @@
     "rsi": true
    },
    "in_sell": false,
-   "sell_low": 46.7366,
-   "sell_high": 47.8227,
+   "sell_low": 46.7367,
+   "sell_high": 47.8225,
    "sell_conf": 2,
-   "atr_pct": 2.34,
+   "atr_pct": 2.33,
    "rel_vol": 0.96,
    "dist_atr": 1.35,
    "score": 1.0,
@@ -8890,8 +8959,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 46.51,
-    "diff_pct": 0.0,
+    "close2": 46.28,
+    "diff_pct": 0.5,
     "warn": false
    }
   },
@@ -8901,7 +8970,7 @@
    "data_fresh": true,
    "data_issue": null,
    "bar_policy": "sessions-v2-2026-09-09",
-   "close": 95.23,
+   "close": 95.33,
    "in_buy": false,
    "buy_low": 84.7932,
    "buy_high": 94.5268,
@@ -8918,14 +8987,14 @@
    "sell_low": 110.3132,
    "sell_high": 120.0468,
    "sell_conf": 2,
-   "atr_pct": 10.22,
+   "atr_pct": 10.21,
    "rel_vol": 0.34,
-   "dist_atr": 0.07,
+   "dist_atr": 0.08,
    "score": 1.0,
    "bars": 525,
    "status": "YAKIN",
-   "status_text": "Alım bölgesine 0.07 ATR kaldı — alarmını kur.",
-   "next": "Fiyat 0.07 ATR daha inerse alım bölgesine girer — TradingView'da bölge tabanına alarm kur.",
+   "status_text": "Alım bölgesine 0.08 ATR kaldı — alarmını kur.",
+   "next": "Fiyat 0.08 ATR daha inerse alım bölgesine girer — TradingView'da bölge tabanına alarm kur.",
    "co": {
     "pe": null,
     "margin": 5.7,
@@ -8963,9 +9032,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 95.33,
-    "diff_pct": -0.1,
-    "warn": false
+    "close2": 98.41,
+    "diff_pct": -3.13,
+    "warn": true
    }
   },
   {
@@ -9037,8 +9106,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 54.27,
-    "diff_pct": -0.07,
+    "close2": 55.2,
+    "diff_pct": -1.76,
     "warn": false
    }
   },
@@ -9110,8 +9179,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 354.0,
-    "diff_pct": -0.46,
+    "close2": 352.2982,
+    "diff_pct": 0.02,
     "warn": false
    }
   },
@@ -9123,8 +9192,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 8.895,
    "in_buy": false,
-   "buy_low": 6.6928,
-   "buy_high": 7.311,
+   "buy_low": 6.6925,
+   "buy_high": 7.3107,
    "buy_src": "dip",
    "buy_touch": 0,
    "conf": 1,
@@ -9183,9 +9252,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 8.91,
-    "diff_pct": -0.17,
-    "warn": false
+    "close2": 9.23,
+    "diff_pct": -3.63,
+    "warn": true
    }
   },
   {
@@ -9210,7 +9279,7 @@
    "in_sell": false,
    "sell_low": 13.3099,
    "sell_high": 14.0901,
-   "sell_conf": 2,
+   "sell_conf": 3,
    "atr_pct": 7.82,
    "rel_vol": 0.41,
    "dist_atr": 1.66,
@@ -9256,79 +9325,10 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 10.0,
-    "diff_pct": -0.2,
-    "warn": false
+    "close2": 10.27,
+    "diff_pct": -2.82,
+    "warn": true
    }
-  },
-  {
-   "symbol": "GC=F",
-   "bar_closed_at": "2026-12-01T03:00:00+00:00",
-   "data_fresh": true,
-   "data_issue": null,
-   "bar_policy": "sessions-v2-2026-09-09",
-   "close": 3641.3999,
-   "in_buy": false,
-   "buy_low": 3475.6055,
-   "buy_high": 3530.1943,
-   "buy_src": "sr",
-   "buy_touch": 1,
-   "conf": 0,
-   "conf_flags": {
-    "yesil": false,
-    "yukari": false,
-    "hacim": false,
-    "rsi": false
-   },
-   "in_sell": false,
-   "sell_low": 3663.7056,
-   "sell_high": 3718.2944,
-   "sell_conf": 3,
-   "atr_pct": 1.5,
-   "rel_vol": 0.44,
-   "dist_atr": 2.04,
-   "score": 0.0,
-   "bars": 1089,
-   "status": "BEKLE",
-   "status_text": "İki bölge arasında — net avantaj yok.",
-   "next": "İki bölge arasında — ne alım ne satış avantajı var. Bu hissede bugün yapılacak işlem yok.",
-   "co": {
-    "pe": null,
-    "margin": null,
-    "de": null,
-    "growth": null,
-    "target": null,
-    "rec": null,
-    "earn_days": null,
-    "news": [
-     {
-      "t": "Gold Slips on Stronger Dollar, Hawkish Fed Expectations",
-      "u": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?siteid=yhoof2&yptr=yahoo"
-     },
-     {
-      "t": "Basic Materials Roundup: Market Talk",
-      "u": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2095c935?siteid=yhoof2&yptr=yahoo"
-     },
-     {
-      "t": "Gold Is One of the Worst-Performing Major Assets of 2026. One CNBC Trader Says Now Is the Time to Buy It",
-      "u": "https://247wallst.com/investing/2026/11/30/gold-is-one-of-the-worst-performing-major-assets-of-2026-one-cnbc-trader-says-now-is-the-time-to-buy-it/"
-     }
-    ],
-    "flabel": "Güncel oranlar",
-    "sector": null,
-    "forward_pe": null,
-    "pe_basis": "trailing",
-    "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
-    "market_context": {
-     "version": "market-v1",
-     "benchmark": null,
-     "state": "unknown",
-     "reason": "Birleşik değerlendirme günlük taramada üretilir",
-     "role": "context"
-    }
-   },
-   "rejim_up": null,
-   "verify": null
   },
   {
    "symbol": "DBO",
@@ -9336,7 +9336,7 @@
    "data_fresh": true,
    "data_issue": null,
    "bar_policy": "sessions-v2-2026-09-09",
-   "close": 22.37,
+   "close": 22.36,
    "in_buy": false,
    "buy_low": 20.5356,
    "buy_high": 20.9659,
@@ -9355,7 +9355,7 @@
    "sell_conf": 3,
    "atr_pct": 1.92,
    "rel_vol": 0.45,
-   "dist_atr": 3.26,
+   "dist_atr": 3.24,
    "score": 0.0,
    "bars": 525,
    "status": "BEKLE",
@@ -9398,9 +9398,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 22.34,
-    "diff_pct": 0.13,
-    "warn": false
+    "close2": 23.22,
+    "diff_pct": -3.7,
+    "warn": true
    }
   },
   {
@@ -9471,8 +9471,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 193.63,
-    "diff_pct": -0.02,
+    "close2": 193.01,
+    "diff_pct": 0.31,
     "warn": false
    }
   },
@@ -9544,8 +9544,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 90.57,
-    "diff_pct": 0.06,
+    "close2": 91.11,
+    "diff_pct": -0.54,
     "warn": false
    }
   },
@@ -9617,9 +9617,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 3.0,
-    "diff_pct": -0.28,
-    "warn": false
+    "close2": 3.08,
+    "diff_pct": -2.87,
+    "warn": true
    }
   },
   {
@@ -9690,9 +9690,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 7.46,
-    "diff_pct": -0.13,
-    "warn": false
+    "close2": 7.75,
+    "diff_pct": -3.87,
+    "warn": true
    }
   },
   {
@@ -9703,8 +9703,8 @@
    "bar_policy": "sessions-v2-2026-09-09",
    "close": 1.28,
    "in_buy": false,
-   "buy_low": 0.7929,
-   "buy_high": 0.9572,
+   "buy_low": 0.7926,
+   "buy_high": 0.9569,
    "buy_src": "dip",
    "buy_touch": 0,
    "conf": 1,
@@ -9720,7 +9720,7 @@
    "sell_conf": 2,
    "atr_pct": 12.84,
    "rel_vol": 0.33,
-   "dist_atr": 1.96,
+   "dist_atr": 1.97,
    "score": 0.0,
    "bars": 525,
    "status": "BEKLE",
@@ -9763,9 +9763,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 1.29,
-    "diff_pct": -0.78,
-    "warn": false
+    "close2": 1.37,
+    "diff_pct": -6.57,
+    "warn": true
    }
   },
   {
@@ -9774,7 +9774,7 @@
    "data_fresh": true,
    "data_issue": null,
    "bar_policy": "sessions-v2-2026-09-09",
-   "close": 242.66,
+   "close": 242.61,
    "in_buy": false,
    "buy_low": null,
    "buy_high": null,
@@ -9788,8 +9788,8 @@
     "rsi": true
    },
    "in_sell": true,
-   "sell_low": 235.1333,
-   "sell_high": 252.6348,
+   "sell_low": 235.1342,
+   "sell_high": 252.6342,
    "sell_conf": 2,
    "atr_pct": 7.21,
    "rel_vol": 0.63,
@@ -9836,9 +9836,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 242.57,
-    "diff_pct": 0.04,
-    "warn": false
+    "close2": 250.76,
+    "diff_pct": -3.25,
+    "warn": true
    }
   },
   {
@@ -9909,9 +9909,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 236.6,
-    "diff_pct": -0.05,
-    "warn": false
+    "close2": 243.0,
+    "diff_pct": -2.68,
+    "warn": true
    }
   }
  ],
