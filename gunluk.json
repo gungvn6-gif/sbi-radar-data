@@ -2,16 +2,887 @@
  "summary": {
   "days": 85,
   "symbols": 93,
-  "n_picks": 434,
-  "wr_resolved": 0.475,
-  "win": 196,
-  "loss": 217,
-  "open": 18,
-  "avg_f10": -1.02,
-  "n_sells": 588,
-  "sell_avg_f10": -0.93
+  "n_picks": 423,
+  "wr_resolved": 0.412,
+  "win": 165,
+  "loss": 235,
+  "open": 20,
+  "avg_f10": -2.8,
+  "n_sells": 583,
+  "sell_avg_f10": -2.07
  },
  "picks": [
+  {
+   "date": "2026-12-04",
+   "symbol": "F",
+   "close": 11.98,
+   "zone": "11.71–12.11",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "open",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "BIMAS.IS",
+   "close": 373.0,
+   "zone": "364.28–375.22",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "open",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "EUPWR.IS",
+   "close": 32.5,
+   "zone": "31.04–33.21",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "open",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "AVGO",
+   "close": 344.08,
+   "zone": "334.32–346.92",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "TSM",
+   "close": 376.05,
+   "zone": "362.72–380.47",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "open",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "SI=F",
+   "close": 45.93,
+   "zone": "44.89–46.8",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AKBNK.IS",
+   "close": 60.7,
+   "zone": "59.66–61.78",
+   "src": "sr",
+   "touch": 4,
+   "conf": 4,
+   "outcome": "loss",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "VAKBN.IS",
+   "close": 30.64,
+   "zone": "29.47–30.69",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "open",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "LOGO.IS",
+   "close": 122.2,
+   "zone": "118.54–123.66",
+   "src": "sr",
+   "touch": 1,
+   "conf": 4,
+   "outcome": "open",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "RKLB",
+   "close": 58.19,
+   "zone": "54.83–59.81",
+   "src": "sr",
+   "touch": 3,
+   "conf": 3,
+   "outcome": "open",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "AVGO",
+   "close": 341.86,
+   "zone": "326.08–343.1",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "TSM",
+   "close": 378.32,
+   "zone": "362.09–380.4",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "HAL",
+   "close": 32.96,
+   "zone": "32.06–33.12",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "BIMAS.IS",
+   "close": 371.5,
+   "zone": "364.07–375.43",
+   "src": "sr",
+   "touch": 2,
+   "conf": 4,
+   "outcome": "open",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "TOASO.IS",
+   "close": 255.5,
+   "zone": "246.3–257.28",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "AEFES.IS",
+   "close": 15.56,
+   "zone": "15.06–15.64",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "open",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "MAVI.IS",
+   "close": 32.16,
+   "zone": "31.35–32.42",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "PETKM.IS",
+   "close": 15.67,
+   "zone": "15.3–15.95",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "EUPWR.IS",
+   "close": 32.38,
+   "zone": "29.9–32.7",
+   "src": "sr",
+   "touch": 4,
+   "conf": 3,
+   "outcome": "open",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "AGHOL.IS",
+   "close": 24.38,
+   "zone": "23.7–24.7",
+   "src": "sr",
+   "touch": 3,
+   "conf": 4,
+   "outcome": "open",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-30",
+   "symbol": "AMZN",
+   "close": 258.74,
+   "zone": "250.07–260.31",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "open",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-30",
+   "symbol": "NFLX",
+   "close": 61.58,
+   "zone": "60.39–62.39",
+   "src": "sr",
+   "touch": 1,
+   "conf": 4,
+   "outcome": "loss",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-30",
+   "symbol": "ORCL",
+   "close": 110.44,
+   "zone": "105.25–113.17",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-30",
+   "symbol": "FLY",
+   "close": 20.06,
+   "zone": "18.94–21.04",
+   "src": "sr",
+   "touch": 2,
+   "conf": 4,
+   "outcome": "win",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-30",
+   "symbol": "TABGD.IS",
+   "close": 176.6,
+   "zone": "172.34–179.86",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": null,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-27",
+   "symbol": "AVGO",
+   "close": 312.34,
+   "zone": "297.49–316.91",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "win",
+   "f5": 1.55,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-27",
+   "symbol": "LLY",
+   "close": 1392.38,
+   "zone": "1286.76–1400.6",
+   "src": "pullback",
+   "touch": 0,
+   "conf": 3,
+   "outcome": "win",
+   "f5": 2.28,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-27",
+   "symbol": "CAT",
+   "close": 561.74,
+   "zone": "542.87–572.05",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "win",
+   "f5": 4.4,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-27",
+   "symbol": "META",
+   "close": 628.96,
+   "zone": "612.28–635.46",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "win",
+   "f5": -0.52,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-27",
+   "symbol": "SISE.IS",
+   "close": 31.9,
+   "zone": "31.02–32.22",
+   "src": "sr",
+   "touch": 1,
+   "conf": 4,
+   "outcome": "open",
+   "f5": -2.07,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-27",
+   "symbol": "BIMAS.IS",
+   "close": 370.75,
+   "zone": "363.89–375.61",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "open",
+   "f5": 0.61,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-27",
+   "symbol": "KRDMD.IS",
+   "close": 36.38,
+   "zone": "35.2–36.8",
+   "src": "sr",
+   "touch": 3,
+   "conf": 3,
+   "outcome": "open",
+   "f5": -1.48,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-27",
+   "symbol": "MGROS.IS",
+   "close": 410.25,
+   "zone": "400.03–414.47",
+   "src": "sr",
+   "touch": 1,
+   "conf": 4,
+   "outcome": "open",
+   "f5": -1.77,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-27",
+   "symbol": "ENKAI.IS",
+   "close": 78.0,
+   "zone": "76.66–79.03",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "win",
+   "f5": 3.14,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-27",
+   "symbol": "AEFES.IS",
+   "close": 15.43,
+   "zone": "15.07–15.63",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "open",
+   "f5": -1.36,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-27",
+   "symbol": "TRMET.IS",
+   "close": 101.4,
+   "zone": "98.4–104.2",
+   "src": "sr",
+   "touch": 1,
+   "conf": 4,
+   "outcome": "win",
+   "f5": 5.52,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-27",
+   "symbol": "EUPWR.IS",
+   "close": 32.36,
+   "zone": "29.82–32.69",
+   "src": "sr",
+   "touch": 4,
+   "conf": 4,
+   "outcome": "open",
+   "f5": 0.43,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-27",
+   "symbol": "AGHOL.IS",
+   "close": 24.14,
+   "zone": "23.67–24.73",
+   "src": "sr",
+   "touch": 3,
+   "conf": 3,
+   "outcome": "open",
+   "f5": -0.83,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-26",
+   "symbol": "EREGL.IS",
+   "close": 29.58,
+   "zone": "28.57–29.75",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "win",
+   "f5": 1.96,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-26",
+   "symbol": "TOASO.IS",
+   "close": 244.8,
+   "zone": "238.53–249.67",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "win",
+   "f5": -1.27,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-26",
+   "symbol": "ENJSA.IS",
+   "close": 106.0,
+   "zone": "103.58–107.42",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "win",
+   "f5": 2.36,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-26",
+   "symbol": "RGYAS.IS",
+   "close": 153.7,
+   "zone": "148.24–153.86",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "open",
+   "f5": -1.11,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-26",
+   "symbol": "SASA.IS",
+   "close": 1.44,
+   "zone": "1.39–1.47",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": -4.86,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-26",
+   "symbol": "ALARK.IS",
+   "close": 102.5,
+   "zone": "100.34–103.37",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "win",
+   "f5": 5.17,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-26",
+   "symbol": "PETKM.IS",
+   "close": 15.42,
+   "zone": "14.96–15.63",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": -4.02,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-25",
+   "symbol": "RKLB",
+   "close": 47.02,
+   "zone": "42.63–47.52",
+   "src": "sr",
+   "touch": 1,
+   "conf": 4,
+   "outcome": "win",
+   "f5": 27.88,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-25",
+   "symbol": "NOC",
+   "close": 555.79,
+   "zone": "545.92–557.91",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "win",
+   "f5": 5.37,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-25",
+   "symbol": "HAL",
+   "close": 31.61,
+   "zone": "30.53–31.64",
+   "src": "sr",
+   "touch": 2,
+   "conf": 4,
+   "outcome": "win",
+   "f5": -0.13,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-25",
+   "symbol": "LMT",
+   "close": 599.24,
+   "zone": "585.08–602.68",
+   "src": "sr",
+   "touch": 1,
+   "conf": 4,
+   "outcome": "win",
+   "f5": 3.18,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-25",
+   "symbol": "UMAC",
+   "close": 9.07,
+   "zone": "7.87–9.26",
+   "src": "sr",
+   "touch": 3,
+   "conf": 3,
+   "outcome": "win",
+   "f5": 52.81,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-25",
+   "symbol": "ASTOR.IS",
+   "close": 152.4,
+   "zone": "142.76–155.24",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "win",
+   "f5": 6.63,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-25",
+   "symbol": "LOGO.IS",
+   "close": 112.3,
+   "zone": "109.31–114.27",
+   "src": "sr",
+   "touch": 3,
+   "conf": 3,
+   "outcome": "win",
+   "f5": 8.82,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-24",
+   "symbol": "F",
+   "close": 11.95,
+   "zone": "11.73–12.09",
+   "src": "sr",
+   "touch": 1,
+   "conf": 4,
+   "outcome": "win",
+   "f5": -4.02,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-24",
+   "symbol": "UNF",
+   "close": 233.19,
+   "zone": "226.18–235.26",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": -7.3,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-24",
+   "symbol": "RTX",
+   "close": 195.33,
+   "zone": "190.3–195.51",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "win",
+   "f5": 4.32,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-24",
+   "symbol": "FDVV",
+   "close": 60.22,
+   "zone": "59.46–60.41",
+   "src": "sr",
+   "touch": 2,
+   "conf": 4,
+   "outcome": "loss",
+   "f5": 1.51,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-24",
+   "symbol": "TURSG.IS",
+   "close": 2.89,
+   "zone": "2.74–2.96",
+   "src": "dip",
+   "touch": 0,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": -2.42,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-23",
+   "symbol": "NVDA",
+   "close": 165.05,
+   "zone": "157.47–170.69",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": -5.08,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-23",
+   "symbol": "META",
+   "close": 597.6,
+   "zone": "584.84–603.55",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": 8.43,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-23",
+   "symbol": "KCHOL.IS",
+   "close": 190.9,
+   "zone": "186.52–192.82",
+   "src": "sr",
+   "touch": 2,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": 0.05,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-23",
+   "symbol": "SPY",
+   "close": 722.29,
+   "zone": "708.9–724.26",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": 2.32,
+   "f10": null,
+   "f20": null
+  },
+  {
+   "date": "2026-11-19",
+   "symbol": "TOASO.IS",
+   "close": 249.3,
+   "zone": "238.8–249.4",
+   "src": "sr",
+   "touch": 1,
+   "conf": 4,
+   "outcome": "loss",
+   "f5": -1.81,
+   "f10": -3.05,
+   "f20": null
+  },
+  {
+   "date": "2026-11-18",
+   "symbol": "PANW",
+   "close": 339.92,
+   "zone": "324.99–344.51",
+   "src": "sr",
+   "touch": 1,
+   "conf": 4,
+   "outcome": "win",
+   "f5": 4.77,
+   "f10": 35.89,
+   "f20": null
+  },
+  {
+   "date": "2026-11-18",
+   "symbol": "FROTO.IS",
+   "close": 72.6,
+   "zone": "70.71–73.39",
+   "src": "sr",
+   "touch": 1,
+   "conf": 3,
+   "outcome": "loss",
+   "f5": -7.85,
+   "f10": -5.17,
+   "f20": null
+  },
+  {
+   "date": "2026-11-16",
+   "symbol": "TOASO.IS",
+   "close": 246.0,
+   "zone": "238.71–249.49",
+   "src": "sr",
+   "touch": 1,
+   "conf": 4,
+   "outcome": "loss",
+   "f5": 2.34,
+   "f10": 2.64,
+   "f20": null
+  },
+  {
+   "date": "2026-11-16",
+   "symbol": "ALTNY.IS",
+   "close": 11.56,
+   "zone": "11.24–11.78",
+   "src": "sr",
+   "touch": 1,
+   "conf": 4,
+   "outcome": "loss",
+   "f5": -11.33,
+   "f10": -13.67,
+   "f20": null
+  },
+  {
+   "date": "2026-11-16",
+   "symbol": "TRMET.IS",
+   "close": 115.2,
+   "zone": "111.3–117.65",
+   "src": "sr",
+   "touch": 3,
+   "conf": 4,
+   "outcome": "loss",
+   "f5": -7.38,
+   "f10": -11.98,
+   "f20": null
+  },
   {
    "date": "2026-11-13",
    "symbol": "HAL",
@@ -20,9 +891,9 @@
    "src": "sr",
    "touch": 2,
    "conf": 3,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": -9.62,
+   "f10": -3.97,
    "f20": null
   },
   {
@@ -33,9 +904,9 @@
    "src": "sr",
    "touch": 4,
    "conf": 3,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "win",
+   "f5": -5.35,
+   "f10": -3.91,
    "f20": null
   },
   {
@@ -46,9 +917,9 @@
    "src": "sr",
    "touch": 3,
    "conf": 3,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": -8.72,
+   "f10": -7.95,
    "f20": null
   },
   {
@@ -59,9 +930,9 @@
    "src": "sr",
    "touch": 1,
    "conf": 3,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": -3.53,
+   "f10": -10.26,
    "f20": null
   },
   {
@@ -72,9 +943,9 @@
    "src": "sr",
    "touch": 5,
    "conf": 3,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": -5.64,
+   "f10": -11.43,
    "f20": null
   },
   {
@@ -85,9 +956,9 @@
    "src": "sr",
    "touch": 2,
    "conf": 4,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": -13.71,
+   "f10": -17.44,
    "f20": null
   },
   {
@@ -98,9 +969,9 @@
    "src": "sr",
    "touch": 1,
    "conf": 3,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": -5.76,
+   "f10": -9.97,
    "f20": null
   },
   {
@@ -111,9 +982,9 @@
    "src": "sr",
    "touch": 1,
    "conf": 3,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": -9.37,
+   "f10": -17.67,
    "f20": null
   },
   {
@@ -124,9 +995,9 @@
    "src": "sr",
    "touch": 3,
    "conf": 3,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": -3.41,
+   "f10": -11.83,
    "f20": null
   },
   {
@@ -137,9 +1008,9 @@
    "src": "sr",
    "touch": 2,
    "conf": 4,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": -6.5,
+   "f10": -16.92,
    "f20": null
   },
   {
@@ -151,8 +1022,8 @@
    "touch": 3,
    "conf": 3,
    "outcome": "loss",
-   "f5": null,
-   "f10": null,
+   "f5": -13.11,
+   "f10": -14.06,
    "f20": null
   },
   {
@@ -163,9 +1034,9 @@
    "src": "sr",
    "touch": 2,
    "conf": 3,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": -1.82,
+   "f10": -2.74,
    "f20": null
   },
   {
@@ -176,9 +1047,9 @@
    "src": "sr",
    "touch": 1,
    "conf": 3,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": -4.52,
+   "f10": -4.01,
    "f20": null
   },
   {
@@ -190,8 +1061,8 @@
    "touch": 4,
    "conf": 3,
    "outcome": "win",
-   "f5": null,
-   "f10": null,
+   "f5": 4.92,
+   "f10": -3.41,
    "f20": null
   },
   {
@@ -203,8 +1074,8 @@
    "touch": 3,
    "conf": 4,
    "outcome": "win",
-   "f5": null,
-   "f10": null,
+   "f5": 2.9,
+   "f10": -9.31,
    "f20": null
   },
   {
@@ -215,9 +1086,9 @@
    "src": "sr",
    "touch": 1,
    "conf": 4,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": -3.98,
+   "f10": -12.6,
    "f20": null
   },
   {
@@ -229,8 +1100,8 @@
    "touch": 1,
    "conf": 4,
    "outcome": "loss",
-   "f5": null,
-   "f10": null,
+   "f5": -4.94,
+   "f10": -15.63,
    "f20": null
   },
   {
@@ -241,9 +1112,9 @@
    "src": "sr",
    "touch": 5,
    "conf": 4,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": 1.29,
+   "f10": -8.23,
    "f20": null
   },
   {
@@ -255,8 +1126,8 @@
    "touch": 3,
    "conf": 4,
    "outcome": "win",
-   "f5": null,
-   "f10": null,
+   "f5": -2.53,
+   "f10": -15.68,
    "f20": null
   },
   {
@@ -268,8 +1139,8 @@
    "touch": 1,
    "conf": 4,
    "outcome": "loss",
-   "f5": null,
-   "f10": null,
+   "f5": -30.2,
+   "f10": -37.63,
    "f20": null
   },
   {
@@ -281,8 +1152,8 @@
    "touch": 1,
    "conf": 4,
    "outcome": "loss",
-   "f5": null,
-   "f10": null,
+   "f5": -21.44,
+   "f10": -29.45,
    "f20": null
   },
   {
@@ -293,9 +1164,9 @@
    "src": "sr",
    "touch": 1,
    "conf": 3,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": -1.52,
+   "f10": -4.02,
    "f20": null
   },
   {
@@ -307,8 +1178,8 @@
    "touch": 2,
    "conf": 4,
    "outcome": "loss",
-   "f5": null,
-   "f10": null,
+   "f5": -6.36,
+   "f10": -11.26,
    "f20": null
   },
   {
@@ -320,8 +1191,8 @@
    "touch": 4,
    "conf": 3,
    "outcome": "win",
-   "f5": null,
-   "f10": null,
+   "f5": 4.23,
+   "f10": -1.09,
    "f20": null
   },
   {
@@ -333,8 +1204,8 @@
    "touch": 1,
    "conf": 4,
    "outcome": "loss",
-   "f5": null,
-   "f10": null,
+   "f5": 0.16,
+   "f10": 2.5,
    "f20": null
   },
   {
@@ -346,8 +1217,8 @@
    "touch": 3,
    "conf": 4,
    "outcome": "loss",
-   "f5": null,
-   "f10": null,
+   "f5": -3.68,
+   "f10": -11.18,
    "f20": null
   },
   {
@@ -359,8 +1230,8 @@
    "touch": 2,
    "conf": 3,
    "outcome": "loss",
-   "f5": null,
-   "f10": null,
+   "f5": 1.99,
+   "f10": -7.26,
    "f20": null
   },
   {
@@ -371,9 +1242,9 @@
    "src": "sr",
    "touch": 1,
    "conf": 3,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": -2.01,
+   "f10": -9.65,
    "f20": null
   },
   {
@@ -384,9 +1255,9 @@
    "src": "sr",
    "touch": 1,
    "conf": 3,
-   "outcome": "open",
-   "f5": null,
-   "f10": null,
+   "outcome": "loss",
+   "f5": -2.1,
+   "f10": -8.64,
    "f20": null
   },
   {
@@ -398,8 +1269,8 @@
    "touch": 3,
    "conf": 4,
    "outcome": "loss",
-   "f5": null,
-   "f10": null,
+   "f5": -0.6,
+   "f10": -7.94,
    "f20": null
   },
   {
@@ -412,7 +1283,7 @@
    "conf": 3,
    "outcome": "win",
    "f5": -3.39,
-   "f10": null,
+   "f10": -23.39,
    "f20": null
   },
   {
@@ -425,7 +1296,7 @@
    "conf": 3,
    "outcome": "win",
    "f5": 18.93,
-   "f10": null,
+   "f10": -5.49,
    "f20": null
   },
   {
@@ -438,7 +1309,7 @@
    "conf": 4,
    "outcome": "win",
    "f5": 21.44,
-   "f10": null,
+   "f10": -14.79,
    "f20": null
   },
   {
@@ -451,8 +1322,8 @@
    "conf": 3,
    "outcome": "win",
    "f5": 4.73,
-   "f10": null,
-   "f20": null
+   "f10": -6.02,
+   "f20": -8.76
   },
   {
    "date": "2026-11-06",
@@ -464,8 +1335,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 0.82,
-   "f10": null,
-   "f20": null
+   "f10": -4.03,
+   "f20": -8.68
   },
   {
    "date": "2026-11-06",
@@ -477,8 +1348,8 @@
    "conf": 3,
    "outcome": "win",
    "f5": 6.39,
-   "f10": null,
-   "f20": null
+   "f10": 0.67,
+   "f20": 0.34
   },
   {
    "date": "2026-11-06",
@@ -490,8 +1361,8 @@
    "conf": 3,
    "outcome": "win",
    "f5": 5.1,
-   "f10": null,
-   "f20": null
+   "f10": -1.36,
+   "f20": -13.08
   },
   {
    "date": "2026-11-06",
@@ -503,8 +1374,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 9.62,
-   "f10": null,
-   "f20": null
+   "f10": 7.24,
+   "f20": 10.92
   },
   {
    "date": "2026-11-06",
@@ -516,8 +1387,8 @@
    "conf": 3,
    "outcome": "loss",
    "f5": -4.21,
-   "f10": null,
-   "f20": null
+   "f10": -10.14,
+   "f20": -14.8
   },
   {
    "date": "2026-11-05",
@@ -529,8 +1400,8 @@
    "conf": 3,
    "outcome": "win",
    "f5": 7.41,
-   "f10": null,
-   "f20": null
+   "f10": 10.52,
+   "f20": 7.41
   },
   {
    "date": "2026-11-05",
@@ -542,8 +1413,8 @@
    "conf": 4,
    "outcome": "loss",
    "f5": -5.55,
-   "f10": null,
-   "f20": null
+   "f10": -10.4,
+   "f20": -8.03
   },
   {
    "date": "2026-11-05",
@@ -555,8 +1426,8 @@
    "conf": 3,
    "outcome": "loss",
    "f5": -2.51,
-   "f10": null,
-   "f20": null
+   "f10": -6.42,
+   "f20": -6.78
   },
   {
    "date": "2026-11-05",
@@ -568,8 +1439,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": -3.25,
-   "f10": null,
-   "f20": null
+   "f10": -6.55,
+   "f20": -13.38
   },
   {
    "date": "2026-11-04",
@@ -581,8 +1452,8 @@
    "conf": 3,
    "outcome": "loss",
    "f5": -0.2,
-   "f10": null,
-   "f20": null
+   "f10": -2.16,
+   "f20": -0.4
   },
   {
    "date": "2026-11-04",
@@ -594,8 +1465,8 @@
    "conf": 4,
    "outcome": "both",
    "f5": -2.48,
-   "f10": null,
-   "f20": null
+   "f10": -7.95,
+   "f20": -8.86
   },
   {
    "date": "2026-11-04",
@@ -607,8 +1478,8 @@
    "conf": 3,
    "outcome": "loss",
    "f5": -0.89,
-   "f10": null,
-   "f20": null
+   "f10": -25.69,
+   "f20": 7.31
   },
   {
    "date": "2026-11-04",
@@ -620,8 +1491,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 1.34,
-   "f10": null,
-   "f20": null
+   "f10": 4.63,
+   "f20": -0.67
   },
   {
    "date": "2026-11-04",
@@ -633,8 +1504,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 6.95,
-   "f10": null,
-   "f20": null
+   "f10": 1.36,
+   "f20": -8.31
   },
   {
    "date": "2026-11-04",
@@ -646,8 +1517,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 7.13,
-   "f10": null,
-   "f20": null
+   "f10": 1.78,
+   "f20": -8.19
   },
   {
    "date": "2026-11-04",
@@ -657,10 +1528,10 @@
    "src": "sr",
    "touch": 7,
    "conf": 4,
-   "outcome": "open",
+   "outcome": "loss",
    "f5": -0.06,
-   "f10": null,
-   "f20": null
+   "f10": -6.5,
+   "f20": -8.99
   },
   {
    "date": "2026-11-04",
@@ -672,8 +1543,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 5.03,
-   "f10": null,
-   "f20": null
+   "f10": 2.17,
+   "f20": -9.32
   },
   {
    "date": "2026-11-04",
@@ -685,8 +1556,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 2.88,
-   "f10": null,
-   "f20": null
+   "f10": 6.95,
+   "f20": 9.73
   },
   {
    "date": "2026-11-04",
@@ -698,8 +1569,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 7.35,
-   "f10": null,
-   "f20": null
+   "f10": 4.39,
+   "f20": 8.7
   },
   {
    "date": "2026-11-04",
@@ -711,8 +1582,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 0.82,
-   "f10": null,
-   "f20": null
+   "f10": 0.82,
+   "f20": -5.73
   },
   {
    "date": "2026-11-04",
@@ -724,8 +1595,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 2.38,
-   "f10": null,
-   "f20": null
+   "f10": -4.35,
+   "f20": 0.33
   },
   {
    "date": "2026-11-04",
@@ -737,8 +1608,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 3.4,
-   "f10": null,
-   "f20": null
+   "f10": 2.4,
+   "f20": 9.2
   },
   {
    "date": "2026-11-04",
@@ -750,8 +1621,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 0.68,
-   "f10": null,
-   "f20": null
+   "f10": -2.65,
+   "f20": -9.41
   },
   {
    "date": "2026-11-04",
@@ -763,8 +1634,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 4.07,
-   "f10": null,
-   "f20": null
+   "f10": -1.48,
+   "f20": -8.37
   },
   {
    "date": "2026-11-03",
@@ -776,8 +1647,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 3.66,
-   "f10": null,
-   "f20": null
+   "f10": -0.46,
+   "f20": -5.8
   },
   {
    "date": "2026-11-03",
@@ -789,8 +1660,8 @@
    "conf": 3,
    "outcome": "win",
    "f5": -1.77,
-   "f10": null,
-   "f20": null
+   "f10": 0.47,
+   "f20": -2.61
   },
   {
    "date": "2026-11-03",
@@ -802,8 +1673,8 @@
    "conf": 3,
    "outcome": "win",
    "f5": 6.7,
-   "f10": null,
-   "f20": null
+   "f10": 4.22,
+   "f20": -3.85
   },
   {
    "date": "2026-11-02",
@@ -815,8 +1686,8 @@
    "conf": 4,
    "outcome": "loss",
    "f5": -7.89,
-   "f10": null,
-   "f20": null
+   "f10": -12.03,
+   "f20": -11.42
   },
   {
    "date": "2026-11-02",
@@ -828,8 +1699,8 @@
    "conf": 3,
    "outcome": "win",
    "f5": 8.67,
-   "f10": null,
-   "f20": null
+   "f10": 4.93,
+   "f20": 6.86
   },
   {
    "date": "2026-11-02",
@@ -841,8 +1712,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 18.77,
-   "f10": null,
-   "f20": null
+   "f10": 23.95,
+   "f20": 20.88
   },
   {
    "date": "2026-11-02",
@@ -854,8 +1725,8 @@
    "conf": 4,
    "outcome": "loss",
    "f5": 18.41,
-   "f10": null,
-   "f20": null
+   "f10": 16.09,
+   "f20": 8.43
   },
   {
    "date": "2026-11-02",
@@ -867,8 +1738,8 @@
    "conf": 3,
    "outcome": "win",
    "f5": 3.65,
-   "f10": null,
-   "f20": null
+   "f10": -2.94,
+   "f20": -8.61
   },
   {
    "date": "2026-11-02",
@@ -880,8 +1751,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 7.16,
-   "f10": null,
-   "f20": null
+   "f10": 10.81,
+   "f20": 4.14
   },
   {
    "date": "2026-11-02",
@@ -893,8 +1764,8 @@
    "conf": 3,
    "outcome": "win",
    "f5": 0.16,
-   "f10": null,
-   "f20": null
+   "f10": 4.4,
+   "f20": -3.43
   },
   {
    "date": "2026-11-02",
@@ -906,8 +1777,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 11.2,
-   "f10": null,
-   "f20": null
+   "f10": 8.28,
+   "f20": -4.38
   },
   {
    "date": "2026-11-02",
@@ -919,8 +1790,8 @@
    "conf": 3,
    "outcome": "loss",
    "f5": 0.69,
-   "f10": null,
-   "f20": null
+   "f10": 3.31,
+   "f20": -2.0
   },
   {
    "date": "2026-11-02",
@@ -932,8 +1803,8 @@
    "conf": 4,
    "outcome": "win",
    "f5": 7.67,
-   "f10": null,
-   "f20": null
+   "f10": 5.5,
+   "f20": -4.14
   },
   {
    "date": "2026-11-02",
@@ -945,8 +1816,8 @@
    "conf": 3,
    "outcome": "win",
    "f5": 1.33,
-   "f10": null,
-   "f20": null
+   "f10": -0.24,
+   "f20": -8.72
   },
   {
    "date": "2026-11-02",
@@ -958,8 +1829,8 @@
    "conf": 3,
    "outcome": "win",
    "f5": 14.12,
-   "f10": null,
-   "f20": null
+   "f10": 9.6,
+   "f20": -5.0
   },
   {
    "date": "2026-11-02",
@@ -971,8 +1842,8 @@
    "conf": 3,
    "outcome": "win",
    "f5": 12.64,
-   "f10": null,
-   "f20": null
+   "f10": 14.09,
+   "f20": 4.19
   },
   {
    "date": "2026-10-29",
@@ -985,7 +1856,7 @@
    "outcome": "loss",
    "f5": -23.4,
    "f10": -20.28,
-   "f20": null
+   "f20": -30.28
   },
   {
    "date": "2026-10-28",
@@ -998,7 +1869,7 @@
    "outcome": "win",
    "f5": 6.03,
    "f10": 2.51,
-   "f20": null
+   "f20": 1.84
   },
   {
    "date": "2026-10-28",
@@ -1011,7 +1882,7 @@
    "outcome": "win",
    "f5": -0.08,
    "f10": -4.06,
-   "f20": null
+   "f20": -7.3
   },
   {
    "date": "2026-10-28",
@@ -1024,7 +1895,7 @@
    "outcome": "win",
    "f5": 3.38,
    "f10": 4.97,
-   "f20": null
+   "f20": -2.42
   },
   {
    "date": "2026-10-28",
@@ -1037,7 +1908,7 @@
    "outcome": "loss",
    "f5": -15.41,
    "f10": 0.4,
-   "f20": null
+   "f20": -17.11
   },
   {
    "date": "2026-10-28",
@@ -1050,7 +1921,7 @@
    "outcome": "loss",
    "f5": -7.14,
    "f10": 0.66,
-   "f20": null
+   "f20": -0.2
   },
   {
    "date": "2026-10-28",
@@ -1063,7 +1934,7 @@
    "outcome": "loss",
    "f5": -1.11,
    "f10": 6.24,
-   "f20": null
+   "f20": -11.74
   },
   {
    "date": "2026-10-27",
@@ -1076,7 +1947,7 @@
    "outcome": "loss",
    "f5": -6.65,
    "f10": 7.55,
-   "f20": null
+   "f20": -21.15
   },
   {
    "date": "2026-10-27",
@@ -1089,7 +1960,7 @@
    "outcome": "loss",
    "f5": -12.65,
    "f10": -10.36,
-   "f20": null
+   "f20": -12.95
   },
   {
    "date": "2026-10-27",
@@ -1102,7 +1973,7 @@
    "outcome": "loss",
    "f5": -0.75,
    "f10": -0.29,
-   "f20": null
+   "f20": -3.69
   },
   {
    "date": "2026-10-27",
@@ -1115,7 +1986,7 @@
    "outcome": "win",
    "f5": 3.82,
    "f10": 0.73,
-   "f20": null
+   "f20": -7.92
   },
   {
    "date": "2026-10-27",
@@ -1128,7 +1999,7 @@
    "outcome": "loss",
    "f5": 0.52,
    "f10": 1.2,
-   "f20": null
+   "f20": -13.43
   },
   {
    "date": "2026-10-27",
@@ -1141,7 +2012,7 @@
    "outcome": "loss",
    "f5": 3.91,
    "f10": 1.5,
-   "f20": null
+   "f20": -10.41
   },
   {
    "date": "2026-10-26",
@@ -1154,7 +2025,7 @@
    "outcome": "win",
    "f5": 3.12,
    "f10": -3.47,
-   "f20": null
+   "f20": -1.57
   },
   {
    "date": "2026-10-26",
@@ -1167,7 +2038,7 @@
    "outcome": "loss",
    "f5": 0.0,
    "f10": 20.65,
-   "f20": null
+   "f20": 11.26
   },
   {
    "date": "2026-10-26",
@@ -1180,7 +2051,7 @@
    "outcome": "loss",
    "f5": -3.18,
    "f10": 7.37,
-   "f20": null
+   "f20": -0.33
   },
   {
    "date": "2026-10-26",
@@ -1193,7 +2064,7 @@
    "outcome": "loss",
    "f5": 0.41,
    "f10": 11.42,
-   "f20": null
+   "f20": 0.33
   },
   {
    "date": "2026-10-26",
@@ -1206,7 +2077,7 @@
    "outcome": "loss",
    "f5": -1.26,
    "f10": 10.93,
-   "f20": null
+   "f20": 7.36
   },
   {
    "date": "2026-10-26",
@@ -1219,7 +2090,7 @@
    "outcome": "win",
    "f5": 6.22,
    "f10": 12.28,
-   "f20": null
+   "f20": 1.12
   },
   {
    "date": "2026-10-26",
@@ -1232,7 +2103,7 @@
    "outcome": "win",
    "f5": -0.4,
    "f10": 0.9,
-   "f20": null
+   "f20": -20.06
   },
   {
    "date": "2026-10-26",
@@ -1245,7 +2116,7 @@
    "outcome": "win",
    "f5": 2.33,
    "f10": 15.98,
-   "f20": null
+   "f20": 7.33
   },
   {
    "date": "2026-10-23",
@@ -1258,7 +2129,7 @@
    "outcome": "win",
    "f5": -1.62,
    "f10": 13.88,
-   "f20": null
+   "f20": -2.96
   },
   {
    "date": "2026-10-23",
@@ -1271,7 +2142,7 @@
    "outcome": "loss",
    "f5": -0.91,
    "f10": 7.54,
-   "f20": null
+   "f20": -3.34
   },
   {
    "date": "2026-10-23",
@@ -1284,7 +2155,7 @@
    "outcome": "loss",
    "f5": -4.56,
    "f10": 2.28,
-   "f20": null
+   "f20": -0.74
   },
   {
    "date": "2026-10-23",
@@ -1297,7 +2168,7 @@
    "outcome": "loss",
    "f5": -20.62,
    "f10": -17.03,
-   "f20": null
+   "f20": -31.89
   },
   {
    "date": "2026-10-22",
@@ -1310,7 +2181,7 @@
    "outcome": "loss",
    "f5": -7.46,
    "f10": -2.22,
-   "f20": null
+   "f20": -12.81
   },
   {
    "date": "2026-10-22",
@@ -1323,7 +2194,7 @@
    "outcome": "loss",
    "f5": 2.41,
    "f10": -1.45,
-   "f20": null
+   "f20": -0.65
   },
   {
    "date": "2026-10-21",
@@ -1336,7 +2207,7 @@
    "outcome": "win",
    "f5": 11.41,
    "f10": 0.69,
-   "f20": null
+   "f20": -0.97
   },
   {
    "date": "2026-10-21",
@@ -1349,7 +2220,7 @@
    "outcome": "loss",
    "f5": 3.69,
    "f10": -4.84,
-   "f20": null
+   "f20": -2.53
   },
   {
    "date": "2026-10-21",
@@ -1362,7 +2233,7 @@
    "outcome": "loss",
    "f5": -1.37,
    "f10": -8.41,
-   "f20": null
+   "f20": 3.26
   },
   {
    "date": "2026-10-20",
@@ -1375,7 +2246,7 @@
    "outcome": "loss",
    "f5": 2.77,
    "f10": -4.77,
-   "f20": null
+   "f20": -15.38
   },
   {
    "date": "2026-10-20",
@@ -1388,7 +2259,7 @@
    "outcome": "loss",
    "f5": 6.04,
    "f10": 1.43,
-   "f20": null
+   "f20": -4.82
   },
   {
    "date": "2026-10-20",
@@ -1401,7 +2272,7 @@
    "outcome": "loss",
    "f5": -7.5,
    "f10": 6.49,
-   "f20": null
+   "f20": 18.37
   },
   {
    "date": "2026-10-20",
@@ -1414,7 +2285,7 @@
    "outcome": "loss",
    "f5": -4.65,
    "f10": -2.59,
-   "f20": null
+   "f20": -6.24
   },
   {
    "date": "2026-10-20",
@@ -1427,7 +2298,7 @@
    "outcome": "loss",
    "f5": -10.72,
    "f10": -8.09,
-   "f20": null
+   "f20": -6.1
   },
   {
    "date": "2026-10-20",
@@ -1440,7 +2311,7 @@
    "outcome": "loss",
    "f5": -12.15,
    "f10": -4.67,
-   "f20": null
+   "f20": -12.15
   },
   {
    "date": "2026-10-20",
@@ -1453,7 +2324,7 @@
    "outcome": "loss",
    "f5": -6.65,
    "f10": -5.03,
-   "f20": null
+   "f20": -11.89
   },
   {
    "date": "2026-10-20",
@@ -1466,7 +2337,7 @@
    "outcome": "loss",
    "f5": -8.12,
    "f10": -4.73,
-   "f20": null
+   "f20": -6.14
   },
   {
    "date": "2026-10-19",
@@ -1479,7 +2350,7 @@
    "outcome": "loss",
    "f5": -2.79,
    "f10": -2.79,
-   "f20": null
+   "f20": 12.23
   },
   {
    "date": "2026-10-16",
@@ -2135,7 +3006,7 @@
    "date": "2026-10-01",
    "symbol": "THYAO.IS",
    "close": 286.5,
-   "zone": "280.16–289.08",
+   "zone": "280.16–288.49",
    "src": "sr",
    "touch": 2,
    "conf": 3,
@@ -2793,19 +3664,6 @@
    "f5": -2.34,
    "f10": -5.93,
    "f20": -5.51
-  },
-  {
-   "date": "2026-09-17",
-   "symbol": "THYAO.IS",
-   "close": 289.25,
-   "zone": "279.94–289.31",
-   "src": "sr",
-   "touch": 2,
-   "conf": 4,
-   "outcome": "win",
-   "f5": -0.26,
-   "f10": -0.95,
-   "f20": -4.32
   },
   {
    "date": "2026-09-17",
@@ -4652,1506 +5510,1128 @@
    "f5": 0.86,
    "f10": -7.47,
    "f20": 3.52
-  },
-  {
-   "date": "2026-08-06",
-   "symbol": "ASELS.IS",
-   "close": 363.0,
-   "zone": "346.84–363.16",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "win",
-   "f5": 9.02,
-   "f10": 10.81,
-   "f20": 4.75
-  },
-  {
-   "date": "2026-08-06",
-   "symbol": "TTKOM.IS",
-   "close": 53.5,
-   "zone": "52.45–54.34",
-   "src": "sr",
-   "touch": 2,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 2.71,
-   "f10": 0.65,
-   "f20": -5.05
-  },
-  {
-   "date": "2026-08-06",
-   "symbol": "CIMSA.IS",
-   "close": 44.98,
-   "zone": "43.54–45.05",
-   "src": "sr",
-   "touch": 4,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 1.42,
-   "f10": 0.49,
-   "f20": -3.42
-  },
-  {
-   "date": "2026-08-06",
-   "symbol": "ALTNY.IS",
-   "close": 15.8,
-   "zone": "15.27–15.97",
-   "src": "sr",
-   "touch": 3,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 6.9,
-   "f10": 17.91,
-   "f20": 5.44
-  },
-  {
-   "date": "2026-08-05",
-   "symbol": "NOC",
-   "close": 557.47,
-   "zone": "545.62–557.88",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 3.56,
-   "f10": 4.55,
-   "f20": -6.04
-  },
-  {
-   "date": "2026-08-05",
-   "symbol": "DOHOL.IS",
-   "close": 21.08,
-   "zone": "20.63–21.37",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 2.28,
-   "f10": 0.38,
-   "f20": 2.37
-  },
-  {
-   "date": "2026-08-04",
-   "symbol": "RKLB",
-   "close": 74.48,
-   "zone": "70.65–75.8",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "win",
-   "f5": 7.42,
-   "f10": 6.28,
-   "f20": -16.03
-  },
-  {
-   "date": "2026-08-04",
-   "symbol": "INTC",
-   "close": 100.86,
-   "zone": "96.22–104.8",
-   "src": "sr",
-   "touch": 2,
-   "conf": 4,
-   "outcome": "loss",
-   "f5": -3.12,
-   "f10": -4.13,
-   "f20": -11.79
-  },
-  {
-   "date": "2026-08-04",
-   "symbol": "WMT",
-   "close": 111.55,
-   "zone": "108.8–111.59",
-   "src": "sr",
-   "touch": 2,
-   "conf": 4,
-   "outcome": "win",
-   "f5": 1.53,
-   "f10": 3.27,
-   "f20": -5.05
-  },
-  {
-   "date": "2026-08-04",
-   "symbol": "KCHOL.IS",
-   "close": 198.9,
-   "zone": "193.98–199.42",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "win",
-   "f5": 0.5,
-   "f10": 4.52,
-   "f20": 7.94
-  },
-  {
-   "date": "2026-08-04",
-   "symbol": "XU100.IS",
-   "close": 13687.9,
-   "zone": "13437.62–13697.18",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 0.12,
-   "f10": 3.22,
-   "f20": 3.95
-  },
-  {
-   "date": "2026-08-04",
-   "symbol": "YKBNK.IS",
-   "close": 34.86,
-   "zone": "34.16–35.44",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "loss",
-   "f5": -2.29,
-   "f10": 0.0,
-   "f20": 5.62
-  },
-  {
-   "date": "2026-08-04",
-   "symbol": "MPARK.IS",
-   "close": 411.25,
-   "zone": "401.89–414.08",
-   "src": "sr",
-   "touch": 2,
-   "conf": 4,
-   "outcome": "loss",
-   "f5": 2.86,
-   "f10": 6.5,
-   "f20": 0.55
-  },
-  {
-   "date": "2026-08-04",
-   "symbol": "TTKOM.IS",
-   "close": 53.9,
-   "zone": "52.47–54.31",
-   "src": "sr",
-   "touch": 2,
-   "conf": 4,
-   "outcome": "loss",
-   "f5": 2.88,
-   "f10": -0.37,
-   "f20": -4.36
-  },
-  {
-   "date": "2026-08-04",
-   "symbol": "CCOLA.IS",
-   "close": 87.2,
-   "zone": "83.71–87.79",
-   "src": "pullback",
-   "touch": 0,
-   "conf": 3,
-   "outcome": "win",
-   "f5": -0.63,
-   "f10": -5.68,
-   "f20": -11.98
-  },
-  {
-   "date": "2026-08-04",
-   "symbol": "CIMSA.IS",
-   "close": 45.74,
-   "zone": "44.63–46.13",
-   "src": "sr",
-   "touch": 2,
-   "conf": 3,
-   "outcome": "win",
-   "f5": -1.62,
-   "f10": -1.09,
-   "f20": -4.24
-  },
-  {
-   "date": "2026-08-04",
-   "symbol": "ALTNY.IS",
-   "close": 15.78,
-   "zone": "15.24–15.99",
-   "src": "sr",
-   "touch": 3,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 1.46,
-   "f10": -1.33,
-   "f20": 10.27
-  },
-  {
-   "date": "2026-08-04",
-   "symbol": "INDES.IS",
-   "close": 10.43,
-   "zone": "10.04–10.46",
-   "src": "sr",
-   "touch": 2,
-   "conf": 3,
-   "outcome": "loss",
-   "f5": -5.18,
-   "f10": 1.25,
-   "f20": 10.64
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "TSM",
-   "close": 406.11,
-   "zone": "396.37–414.65",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 3.04,
-   "f10": 6.12,
-   "f20": 2.27
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "TSLA",
-   "close": 322.08,
-   "zone": "306.28–322.92",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 2.73,
-   "f10": 5.35,
-   "f20": 14.24
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "SISE.IS",
-   "close": 42.14,
-   "zone": "40.98–42.18",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "loss",
-   "f5": -1.57,
-   "f10": -8.31,
-   "f20": -5.98
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "REMX",
-   "close": 67.63,
-   "zone": "65.83–68.43",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 16.0,
-   "f10": 16.71,
-   "f20": 14.62
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "AKBNK.IS",
-   "close": 66.0,
-   "zone": "64.58–66.93",
-   "src": "sr",
-   "touch": 2,
-   "conf": 4,
-   "outcome": "win",
-   "f5": 1.21,
-   "f10": 3.03,
-   "f20": 8.86
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "SAHOL.IS",
-   "close": 86.55,
-   "zone": "85.0–86.93",
-   "src": "sr",
-   "touch": 7,
-   "conf": 4,
-   "outcome": "win",
-   "f5": 2.25,
-   "f10": 2.72,
-   "f20": 7.68
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "TCELL.IS",
-   "close": 104.5,
-   "zone": "101.53–104.84",
-   "src": "sr",
-   "touch": 3,
-   "conf": 4,
-   "outcome": "win",
-   "f5": 0.77,
-   "f10": -1.53,
-   "f20": -9.04
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "TAVHL.IS",
-   "close": 278.0,
-   "zone": "273.0–278.28",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "loss",
-   "f5": -1.71,
-   "f10": 0.54,
-   "f20": -4.68
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "TRALT.IS",
-   "close": 45.06,
-   "zone": "43.58–45.81",
-   "src": "sr",
-   "touch": 2,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 19.29,
-   "f10": 8.97,
-   "f20": 17.4
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "SASA.IS",
-   "close": 2.52,
-   "zone": "2.41–2.53",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "loss",
-   "f5": -7.54,
-   "f10": -7.14,
-   "f20": -6.75
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "ALBRK.IS",
-   "close": 8.03,
-   "zone": "7.86–8.08",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 3.36,
-   "f10": 4.23,
-   "f20": 8.09
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "BRSAN.IS",
-   "close": 532.0,
-   "zone": "509.54–532.46",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 18.23,
-   "f10": 23.31,
-   "f20": 36.09
-  },
-  {
-   "date": "2026-07-31",
-   "symbol": "NVDA",
-   "close": 200.75,
-   "zone": "195.6–203.08",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "win",
-   "f5": 11.56,
-   "f10": 12.16,
-   "f20": 8.37
-  },
-  {
-   "date": "2026-07-31",
-   "symbol": "META",
-   "close": 556.71,
-   "zone": "532.0–557.17",
-   "src": "sr",
-   "touch": 2,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 6.36,
-   "f10": 5.95,
-   "f20": 3.83
-  },
-  {
-   "date": "2026-07-31",
-   "symbol": "WMT",
-   "close": 111.2,
-   "zone": "108.82–111.57",
-   "src": "sr",
-   "touch": 2,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 0.58,
-   "f10": 3.66,
-   "f20": -7.29
-  },
-  {
-   "date": "2026-07-31",
-   "symbol": "KCHOL.IS",
-   "close": 196.9,
-   "zone": "193.97–199.43",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 0.81,
-   "f10": 5.23,
-   "f20": 8.68
-  },
-  {
-   "date": "2026-07-31",
-   "symbol": "YKBNK.IS",
-   "close": 32.76,
-   "zone": "31.61–32.83",
-   "src": "sr",
-   "touch": 3,
-   "conf": 4,
-   "outcome": "win",
-   "f5": 3.85,
-   "f10": 8.12,
-   "f20": 13.61
-  },
-  {
-   "date": "2026-07-31",
-   "symbol": "VAKBN.IS",
-   "close": 29.22,
-   "zone": "28.41–29.35",
-   "src": "sr",
-   "touch": 2,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 5.2,
-   "f10": 5.27,
-   "f20": 14.92
-  },
-  {
-   "date": "2026-07-31",
-   "symbol": "LOGO.IS",
-   "close": 136.0,
-   "zone": "132.82–136.49",
-   "src": "sr",
-   "touch": 3,
-   "conf": 4,
-   "outcome": "win",
-   "f5": -0.59,
-   "f10": 0.37,
-   "f20": 0.22
-  },
-  {
-   "date": "2026-07-31",
-   "symbol": "PETKM.IS",
-   "close": 19.12,
-   "zone": "18.31–19.14",
-   "src": "sr",
-   "touch": 2,
-   "conf": 3,
-   "outcome": "win",
-   "f5": -3.14,
-   "f10": 0.21,
-   "f20": 4.81
-  },
-  {
-   "date": "2026-07-30",
-   "symbol": "RKLB",
-   "close": 64.68,
-   "zone": "60.48–67.26",
-   "src": "sr",
-   "touch": 2,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 16.99,
-   "f10": 23.84,
-   "f20": 4.41
-  },
-  {
-   "date": "2026-07-30",
-   "symbol": "PANW",
-   "close": 325.68,
-   "zone": "303.44–336.45",
-   "src": "pullback",
-   "touch": 0,
-   "conf": 4,
-   "outcome": "win",
-   "f5": 10.38,
-   "f10": 21.59,
-   "f20": 17.55
-  },
-  {
-   "date": "2026-07-30",
-   "symbol": "CRWD",
-   "close": 185.22,
-   "zone": "176.22–185.78",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "win",
-   "f5": 11.97,
-   "f10": 21.76,
-   "f20": 23.08
-  },
-  {
-   "date": "2026-07-30",
-   "symbol": "FROTO.IS",
-   "close": 76.7,
-   "zone": "75.19–77.28",
-   "src": "dip",
-   "touch": 0,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 2.48,
-   "f10": 3.91,
-   "f20": 2.28
-  },
-  {
-   "date": "2026-07-30",
-   "symbol": "GC=F",
-   "close": 4100.1,
-   "zone": "4052.01–4147.99",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "win",
-   "f5": 4.87,
-   "f10": 7.81,
-   "f20": 13.75
-  },
-  {
-   "date": "2026-07-30",
-   "symbol": "TABGD.IS",
-   "close": 237.4,
-   "zone": "229.89–237.78",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 6.36,
-   "f10": 9.52,
-   "f20": 3.29
-  },
-  {
-   "date": "2026-07-29",
-   "symbol": "DOHOL.IS",
-   "close": 21.22,
-   "zone": "20.64–21.36",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "win",
-   "f5": -0.66,
-   "f10": 1.6,
-   "f20": 3.02
-  },
-  {
-   "date": "2026-07-28",
-   "symbol": "NVDA",
-   "close": 197.01,
-   "zone": "190.96–198.52",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 7.58,
-   "f10": 10.4,
-   "f20": 8.14
-  },
-  {
-   "date": "2026-07-28",
-   "symbol": "GOOGL",
-   "close": 333.71,
-   "zone": "324.33–334.76",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "win",
-   "f5": 13.17,
-   "f10": 3.02,
-   "f20": 3.97
-  },
-  {
-   "date": "2026-07-28",
-   "symbol": "MSFT",
-   "close": 393.35,
-   "zone": "386.4–393.36",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "win",
-   "f5": 25.29,
-   "f10": 28.08,
-   "f20": 25.01
-  },
-  {
-   "date": "2026-07-28",
-   "symbol": "WMT",
-   "close": 113.1,
-   "zone": "111.35–114.11",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "loss",
-   "f5": -1.37,
-   "f10": 0.14,
-   "f20": -6.83
-  },
-  {
-   "date": "2026-07-27",
-   "symbol": "RKLB",
-   "close": 66.94,
-   "zone": "60.42–67.32",
-   "src": "sr",
-   "touch": 2,
-   "conf": 3,
-   "outcome": "loss",
-   "f5": 5.21,
-   "f10": 19.57,
-   "f20": 2.0
-  },
-  {
-   "date": "2026-07-27",
-   "symbol": "RGTI",
-   "close": 15.64,
-   "zone": "14.44–15.81",
-   "src": "sr",
-   "touch": 3,
-   "conf": 4,
-   "outcome": "loss",
-   "f5": 2.43,
-   "f10": 12.85,
-   "f20": 4.67
-  },
-  {
-   "date": "2026-07-27",
-   "symbol": "EKGYO.IS",
-   "close": 18.91,
-   "zone": "18.39–19.09",
-   "src": "sr",
-   "touch": 5,
-   "conf": 3,
-   "outcome": "loss",
-   "f5": -3.81,
-   "f10": -5.76,
-   "f20": 9.57
-  },
-  {
-   "date": "2026-07-24",
-   "symbol": "COST",
-   "close": 935.03,
-   "zone": "923.93–938.33",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 1.8,
-   "f10": 1.37,
-   "f20": 1.36
-  },
-  {
-   "date": "2026-07-24",
-   "symbol": "GARAN.IS",
-   "close": 126.0,
-   "zone": "122.75–126.14",
-   "src": "sr",
-   "touch": 3,
-   "conf": 3,
-   "outcome": "win",
-   "f5": -2.06,
-   "f10": 0.79,
-   "f20": 3.1
-  },
-  {
-   "date": "2026-07-24",
-   "symbol": "YKBNK.IS",
-   "close": 33.36,
-   "zone": "32.69–33.83",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "win",
-   "f5": -1.8,
-   "f10": 1.98,
-   "f20": 5.22
-  },
-  {
-   "date": "2026-07-24",
-   "symbol": "SASA.IS",
-   "close": 2.69,
-   "zone": "2.6–2.72",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "loss",
-   "f5": -8.18,
-   "f10": -4.09,
-   "f20": -13.75
-  },
-  {
-   "date": "2026-07-24",
-   "symbol": "TSKB.IS",
-   "close": 11.43,
-   "zone": "11.24–11.54",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "loss",
-   "f5": -4.29,
-   "f10": -2.71,
-   "f20": -3.67
-  },
-  {
-   "date": "2026-07-23",
-   "symbol": "NOC",
-   "close": 533.48,
-   "zone": "517.25–534.21",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 0.26,
-   "f10": 6.42,
-   "f20": 5.69
-  },
-  {
-   "date": "2026-07-23",
-   "symbol": "MPARK.IS",
-   "close": 410.0,
-   "zone": "401.07–414.89",
-   "src": "sr",
-   "touch": 2,
-   "conf": 3,
-   "outcome": "loss",
-   "f5": -2.38,
-   "f10": -2.44,
-   "f20": 8.29
-  },
-  {
-   "date": "2026-07-22",
-   "symbol": "RTX",
-   "close": 194.88,
-   "zone": "190.64–195.17",
-   "src": "sr",
-   "touch": 2,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 10.45,
-   "f10": 14.08,
-   "f20": 13.07
-  },
-  {
-   "date": "2026-07-22",
-   "symbol": "GARAN.IS",
-   "close": 125.9,
-   "zone": "122.65–126.24",
-   "src": "sr",
-   "touch": 3,
-   "conf": 4,
-   "outcome": "loss",
-   "f5": 0.32,
-   "f10": 3.02,
-   "f20": 4.85
-  },
-  {
-   "date": "2026-07-22",
-   "symbol": "XU100.IS",
-   "close": 14138.9,
-   "zone": "13902.82–14160.58",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "loss",
-   "f5": -4.51,
-   "f10": -3.08,
-   "f20": 2.26
-  },
-  {
-   "date": "2026-07-22",
-   "symbol": "GLRMK.IS",
-   "close": 164.3,
-   "zone": "159.65–165.3",
-   "src": "sr",
-   "touch": 5,
-   "conf": 4,
-   "outcome": "win",
-   "f5": -7.3,
-   "f10": -2.92,
-   "f20": 5.9
-  },
-  {
-   "date": "2026-07-22",
-   "symbol": "DOHOL.IS",
-   "close": 21.32,
-   "zone": "20.63–21.37",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "win",
-   "f5": -0.47,
-   "f10": -1.13,
-   "f20": -0.75
-  },
-  {
-   "date": "2026-07-21",
-   "symbol": "TSM",
-   "close": 424.61,
-   "zone": "409.71–428.67",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "loss",
-   "f5": -7.61,
-   "f10": -1.75,
-   "f20": -2.64
-  },
-  {
-   "date": "2026-07-21",
-   "symbol": "NFLX",
-   "close": 68.67,
-   "zone": "66.68–69.42",
-   "src": "dip",
-   "touch": 0,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 5.42,
-   "f10": 7.14,
-   "f20": 13.25
-  },
-  {
-   "date": "2026-07-21",
-   "symbol": "RGTI",
-   "close": 15.28,
-   "zone": "14.39–15.85",
-   "src": "sr",
-   "touch": 3,
-   "conf": 3,
-   "outcome": "loss",
-   "f5": -4.97,
-   "f10": 14.2,
-   "f20": 15.9
-  },
-  {
-   "date": "2026-07-21",
-   "symbol": "ASELS.IS",
-   "close": 360.0,
-   "zone": "346.6–363.4",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "win",
-   "f5": -0.56,
-   "f10": -2.99,
-   "f20": 5.9
-  },
-  {
-   "date": "2026-07-21",
-   "symbol": "ALBRK.IS",
-   "close": 8.29,
-   "zone": "8.06–8.29",
-   "src": "sr",
-   "touch": 2,
-   "conf": 4,
-   "outcome": "loss",
-   "f5": -3.62,
-   "f10": 1.33,
-   "f20": 1.09
-  },
-  {
-   "date": "2026-07-20",
-   "symbol": "MSFT",
-   "close": 402.29,
-   "zone": "393.06–405.26",
-   "src": "sr",
-   "touch": 2,
-   "conf": 3,
-   "outcome": "loss",
-   "f5": -3.28,
-   "f10": 21.22,
-   "f20": 19.4
-  },
-  {
-   "date": "2026-07-20",
-   "symbol": "BRK-B",
-   "close": 491.25,
-   "zone": "484.39–491.35",
-   "src": "sr",
-   "touch": 3,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 1.21,
-   "f10": 4.46,
-   "f20": 1.42
-  },
-  {
-   "date": "2026-07-20",
-   "symbol": "XOM",
-   "close": 148.36,
-   "zone": "145.99–149.33",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "win",
-   "f5": 4.32,
-   "f10": 4.52,
-   "f20": 8.83
-  },
-  {
-   "date": "2026-07-20",
-   "symbol": "XU100.IS",
-   "close": 14071.0,
-   "zone": "13899.23–14164.17",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "loss",
-   "f5": -2.11,
-   "f10": -4.69,
-   "f20": 0.43
-  },
-  {
-   "date": "2026-07-20",
-   "symbol": "TCELL.IS",
-   "close": 109.6,
-   "zone": "107.76–109.77",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "loss",
-   "f5": -6.66,
-   "f10": -4.65,
-   "f20": -6.11
-  },
-  {
-   "date": "2026-07-20",
-   "symbol": "MGROS.IS",
-   "close": 649.5,
-   "zone": "637.15–650.22",
-   "src": "sr",
-   "touch": 1,
-   "conf": 4,
-   "outcome": "loss",
-   "f5": -3.77,
-   "f10": -6.0,
-   "f20": -13.47
-  },
-  {
-   "date": "2026-07-17",
-   "symbol": "TOASO.IS",
-   "close": 307.75,
-   "zone": "301.73–312.77",
-   "src": "sr",
-   "touch": 1,
-   "conf": 3,
-   "outcome": "loss",
-   "f5": -8.69,
-   "f10": -11.45,
-   "f20": -12.75
-  },
-  {
-   "date": "2026-07-17",
-   "symbol": "CIMSA.IS",
-   "close": 48.86,
-   "zone": "47.75–48.97",
-   "src": "sr",
-   "touch": 4,
-   "conf": 4,
-   "outcome": "win",
-   "f5": 1.6,
-   "f10": -8.23,
-   "f20": -6.59
   }
  ],
  "sells": [
   {
+   "date": "2026-12-04",
+   "symbol": "CAT",
+   "close": 586.44,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "AMZN",
+   "close": 254.52,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "TSLA",
+   "close": 410.65,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "CRWD",
+   "close": 267.31,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "UMAC",
+   "close": 11.57,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "TAVHL.IS",
+   "close": 288.5,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "VAKBN.IS",
+   "close": 29.9,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "INDES.IS",
+   "close": 7.85,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "JPM",
+   "close": 320.91,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "ISCTR.IS",
+   "close": 11.96,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "ALARK.IS",
+   "close": 107.8,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "ARDYZ.IS",
+   "close": 42.74,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "UNF",
+   "close": 216.17,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "CAT",
+   "close": 586.16,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AMZN",
+   "close": 262.47,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "META",
+   "close": 646.3,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "AMD",
+   "close": 457.75,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "WMT",
+   "close": 126.64,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "TRMET.IS",
+   "close": 107.0,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-02",
+   "symbol": "BRSAN.IS",
+   "close": 670.5,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "JPM",
+   "close": 324.11,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "XOM",
+   "close": 162.11,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "PANW",
+   "close": 397.57,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "CRWD",
+   "close": 232.97,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "AKSEN.IS",
+   "close": 63.8,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-11-30",
+   "symbol": "AEFES.IS",
+   "close": 14.97,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-11-30",
+   "symbol": "VAKBN.IS",
+   "close": 29.74,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-11-30",
+   "symbol": "INDES.IS",
+   "close": 7.9,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-11-30",
+   "symbol": "EUPWR.IS",
+   "close": 31.16,
+   "f5": null,
+   "f10": null
+  },
+  {
+   "date": "2026-11-25",
+   "symbol": "XOM",
+   "close": 158.08,
+   "f5": 2.08,
+   "f10": null
+  },
+  {
+   "date": "2026-11-25",
+   "symbol": "THYAO.IS",
+   "close": 311.5,
+   "f5": 1.85,
+   "f10": null
+  },
+  {
+   "date": "2026-11-25",
+   "symbol": "BIMAS.IS",
+   "close": 359.75,
+   "f5": 2.85,
+   "f10": null
+  },
+  {
+   "date": "2026-11-25",
+   "symbol": "AKBNK.IS",
+   "close": 60.65,
+   "f5": 0.08,
+   "f10": null
+  },
+  {
+   "date": "2026-11-25",
+   "symbol": "INDES.IS",
+   "close": 7.85,
+   "f5": 5.48,
+   "f10": null
+  },
+  {
+   "date": "2026-11-25",
+   "symbol": "BRSAN.IS",
+   "close": 637.0,
+   "f5": 5.26,
+   "f10": null
+  },
+  {
+   "date": "2026-11-25",
+   "symbol": "EUPWR.IS",
+   "close": 29.74,
+   "f5": 7.53,
+   "f10": null
+  },
+  {
+   "date": "2026-11-24",
+   "symbol": "TSM",
+   "close": 349.2,
+   "f5": 6.13,
+   "f10": null
+  },
+  {
+   "date": "2026-11-24",
+   "symbol": "TSLA",
+   "close": 384.68,
+   "f5": 10.37,
+   "f10": null
+  },
+  {
+   "date": "2026-11-24",
+   "symbol": "COST",
+   "close": 1091.71,
+   "f5": -0.13,
+   "f10": null
+  },
+  {
+   "date": "2026-11-24",
+   "symbol": "CRWD",
+   "close": 210.86,
+   "f5": 13.46,
+   "f10": null
+  },
+  {
+   "date": "2026-11-24",
+   "symbol": "TUPRS.IS",
+   "close": 320.0,
+   "f5": 8.36,
+   "f10": null
+  },
+  {
+   "date": "2026-11-24",
+   "symbol": "KCHOL.IS",
+   "close": 188.1,
+   "f5": 2.5,
+   "f10": null
+  },
+  {
+   "date": "2026-11-23",
+   "symbol": "AMD",
+   "close": 453.46,
+   "f5": 2.26,
+   "f10": null
+  },
+  {
+   "date": "2026-11-23",
+   "symbol": "GARAN.IS",
+   "close": 145.7,
+   "f5": -3.77,
+   "f10": null
+  },
+  {
+   "date": "2026-11-23",
+   "symbol": "MPARK.IS",
+   "close": 429.5,
+   "f5": -3.55,
+   "f10": null
+  },
+  {
+   "date": "2026-11-23",
+   "symbol": "ENJSA.IS",
+   "close": 109.9,
+   "f5": -3.73,
+   "f10": null
+  },
+  {
+   "date": "2026-11-20",
+   "symbol": "MSFT",
+   "close": 484.52,
+   "f5": 0.55,
+   "f10": null
+  },
+  {
+   "date": "2026-11-20",
+   "symbol": "AAPL",
+   "close": 342.56,
+   "f5": 3.34,
+   "f10": null
+  },
+  {
+   "date": "2026-11-20",
+   "symbol": "NOC",
+   "close": 534.31,
+   "f5": 4.54,
+   "f10": null
+  },
+  {
+   "date": "2026-11-20",
+   "symbol": "CRWD",
+   "close": 229.44,
+   "f5": 2.53,
+   "f10": null
+  },
+  {
+   "date": "2026-11-20",
+   "symbol": "ILMN",
+   "close": 192.82,
+   "f5": 10.46,
+   "f10": null
+  },
+  {
+   "date": "2026-11-20",
+   "symbol": "ENKAI.IS",
+   "close": 77.25,
+   "f5": 0.97,
+   "f10": 4.14
+  },
+  {
+   "date": "2026-11-20",
+   "symbol": "TAVHL.IS",
+   "close": 284.75,
+   "f5": 1.05,
+   "f10": 1.32
+  },
+  {
+   "date": "2026-11-20",
+   "symbol": "TRMET.IS",
+   "close": 105.3,
+   "f5": -3.7,
+   "f10": 1.61
+  },
+  {
+   "date": "2026-11-20",
+   "symbol": "AKSEN.IS",
+   "close": 63.8,
+   "f5": -0.16,
+   "f10": -2.51
+  },
+  {
+   "date": "2026-11-19",
+   "symbol": "CAT",
+   "close": 537.37,
+   "f5": 4.54,
+   "f10": 9.13
+  },
+  {
+   "date": "2026-11-19",
+   "symbol": "XOM",
+   "close": 158.93,
+   "f5": 0.79,
+   "f10": 2.12
+  },
+  {
+   "date": "2026-11-19",
+   "symbol": "COST",
+   "close": 1093.83,
+   "f5": 0.36,
+   "f10": 1.02
+  },
+  {
+   "date": "2026-11-19",
+   "symbol": "WMT",
+   "close": 126.04,
+   "f5": 5.63,
+   "f10": 0.57
+  },
+  {
+   "date": "2026-11-19",
+   "symbol": "BIMAS.IS",
+   "close": 384.0,
+   "f5": -6.25,
+   "f10": -4.75
+  },
+  {
+   "date": "2026-11-19",
+   "symbol": "INDES.IS",
+   "close": 8.82,
+   "f5": -10.2,
+   "f10": -8.5
+  },
+  {
+   "date": "2026-11-19",
+   "symbol": "ARDYZ.IS",
+   "close": 48.26,
+   "f5": -9.16,
+   "f10": -11.44
+  },
+  {
+   "date": "2026-11-18",
+   "symbol": "RKLB",
+   "close": 53.07,
+   "f5": -11.4,
+   "f10": 13.3
+  },
+  {
+   "date": "2026-11-18",
+   "symbol": "JPM",
+   "close": 324.11,
+   "f5": -2.27,
+   "f10": -0.99
+  },
+  {
+   "date": "2026-11-18",
+   "symbol": "ASELS.IS",
+   "close": 343.75,
+   "f5": -8.73,
+   "f10": -2.91
+  },
+  {
+   "date": "2026-11-18",
+   "symbol": "GARAN.IS",
+   "close": 145.7,
+   "f5": -5.35,
+   "f10": -1.85
+  },
+  {
+   "date": "2026-11-18",
+   "symbol": "XU100.IS",
+   "close": 11477.4,
+   "f5": -7.16,
+   "f10": -3.22
+  },
+  {
+   "date": "2026-11-18",
+   "symbol": "CCOLA.IS",
+   "close": 79.95,
+   "f5": -7.94,
+   "f10": 3.38
+  },
+  {
+   "date": "2026-11-18",
+   "symbol": "VAKBN.IS",
+   "close": 32.78,
+   "f5": -5.43,
+   "f10": -6.53
+  },
+  {
+   "date": "2026-11-18",
+   "symbol": "BRSAN.IS",
+   "close": 641.0,
+   "f5": -0.62,
+   "f10": 4.6
+  },
+  {
+   "date": "2026-11-17",
+   "symbol": "XOM",
+   "close": 167.21,
+   "f5": -5.37,
+   "f10": -2.48
+  },
+  {
+   "date": "2026-11-17",
+   "symbol": "MPARK.IS",
+   "close": 458.75,
+   "f5": -6.49,
+   "f10": -9.05
+  },
+  {
+   "date": "2026-11-17",
+   "symbol": "ENJSA.IS",
+   "close": 118.0,
+   "f5": -8.73,
+   "f10": -7.71
+  },
+  {
+   "date": "2026-11-17",
+   "symbol": "PGSUS.IS",
+   "close": 158.8,
+   "f5": -2.9,
+   "f10": -4.66
+  },
+  {
+   "date": "2026-11-17",
+   "symbol": "INDES.IS",
+   "close": 9.71,
+   "f5": -15.45,
+   "f10": -14.52
+  },
+  {
+   "date": "2026-11-17",
+   "symbol": "TRMET.IS",
+   "close": 113.5,
+   "f5": -9.78,
+   "f10": -5.55
+  },
+  {
+   "date": "2026-11-17",
+   "symbol": "EUPWR.IS",
+   "close": 37.58,
+   "f5": -15.38,
+   "f10": -13.84
+  },
+  {
+   "date": "2026-11-16",
+   "symbol": "AMZN",
+   "close": 257.75,
+   "f5": -0.92,
+   "f10": 1.84
+  },
+  {
+   "date": "2026-11-16",
+   "symbol": "TSLA",
+   "close": 379.74,
+   "f5": 1.51,
+   "f10": 11.78
+  },
+  {
+   "date": "2026-11-16",
+   "symbol": "LMT",
+   "close": 585.21,
+   "f5": -2.31,
+   "f10": 2.4
+  },
+  {
+   "date": "2026-11-16",
+   "symbol": "FLY",
+   "close": 22.48,
+   "f5": -14.86,
+   "f10": -0.71
+  },
+  {
+   "date": "2026-11-16",
+   "symbol": "KCHOL.IS",
+   "close": 205.5,
+   "f5": -7.1,
+   "f10": -7.06
+  },
+  {
+   "date": "2026-11-16",
+   "symbol": "EREGL.IS",
+   "close": 32.22,
+   "f5": -6.15,
+   "f10": 1.37
+  },
+  {
+   "date": "2026-11-16",
+   "symbol": "USDTRY=X",
+   "close": 50.34,
+   "f5": 0.52,
+   "f10": 1.02
+  },
+  {
+   "date": "2026-11-16",
+   "symbol": "YKBNK.IS",
+   "close": 37.48,
+   "f5": -1.81,
+   "f10": -12.65
+  },
+  {
+   "date": "2026-11-16",
+   "symbol": "MAVI.IS",
+   "close": 35.98,
+   "f5": -9.84,
+   "f10": -13.84
+  },
+  {
+   "date": "2026-11-16",
+   "symbol": "TTKOM.IS",
+   "close": 51.2,
+   "f5": -7.58,
+   "f10": -9.45
+  },
+  {
+   "date": "2026-11-16",
+   "symbol": "CCOLA.IS",
+   "close": 80.05,
+   "f5": -2.5,
+   "f10": -3.19
+  },
+  {
+   "date": "2026-11-16",
+   "symbol": "ALBRK.IS",
+   "close": 8.49,
+   "f5": -3.89,
+   "f10": -9.66
+  },
+  {
    "date": "2026-11-13",
    "symbol": "CRWD",
    "close": 226.61,
-   "f5": null,
-   "f10": null
+   "f5": 1.25,
+   "f10": 3.81
   },
   {
    "date": "2026-11-13",
    "symbol": "UMAC",
    "close": 11.28,
-   "f5": null,
-   "f10": null
+   "f5": -23.4,
+   "f10": -11.52
   },
   {
    "date": "2026-11-13",
    "symbol": "ASTOR.IS",
    "close": 163.8,
-   "f5": null,
-   "f10": null
+   "f5": -11.11,
+   "f10": -1.77
   },
   {
    "date": "2026-11-13",
    "symbol": "PGSUS.IS",
    "close": 155.3,
-   "f5": null,
-   "f10": null
+   "f5": 0.84,
+   "f10": -1.74
   },
   {
    "date": "2026-11-13",
    "symbol": "AGHOL.IS",
    "close": 27.7,
-   "f5": null,
-   "f10": null
+   "f5": -9.75,
+   "f10": -12.85
   },
   {
    "date": "2026-11-12",
    "symbol": "AAPL",
    "close": 354.88,
-   "f5": null,
-   "f10": null
+   "f5": -1.6,
+   "f10": 1.03
   },
   {
    "date": "2026-11-12",
    "symbol": "BRK-B",
    "close": 589.83,
-   "f5": null,
-   "f10": null
+   "f5": -3.02,
+   "f10": -1.53
   },
   {
    "date": "2026-11-12",
    "symbol": "JPM",
    "close": 342.82,
-   "f5": null,
-   "f10": null
+   "f5": -6.59,
+   "f10": -5.79
   },
   {
    "date": "2026-11-12",
    "symbol": "COST",
    "close": 1092.21,
-   "f5": null,
-   "f10": null
+   "f5": 0.15,
+   "f10": 0.51
   },
   {
    "date": "2026-11-12",
    "symbol": "NOC",
    "close": 549.13,
-   "f5": null,
-   "f10": null
+   "f5": -1.24,
+   "f10": 2.25
   },
   {
    "date": "2026-11-12",
    "symbol": "WMT",
    "close": 126.19,
-   "f5": null,
-   "f10": null
+   "f5": -0.12,
+   "f10": 5.5
   },
   {
    "date": "2026-11-12",
    "symbol": "FLY",
    "close": 25.31,
-   "f5": null,
-   "f10": null
+   "f5": -22.88,
+   "f10": -23.19
   },
   {
    "date": "2026-11-12",
    "symbol": "EREGL.IS",
    "close": 32.06,
-   "f5": null,
-   "f10": null
+   "f5": -2.43,
+   "f10": -7.74
   },
   {
    "date": "2026-11-12",
    "symbol": "GARAN.IS",
    "close": 152.6,
-   "f5": null,
-   "f10": null
+   "f5": -4.06,
+   "f10": -8.19
   },
   {
    "date": "2026-11-12",
    "symbol": "SPY",
    "close": 757.12,
-   "f5": null,
-   "f10": null
+   "f5": -5.45,
+   "f10": -3.8
   },
   {
    "date": "2026-11-12",
    "symbol": "SAHOL.IS",
    "close": 84.5,
-   "f5": null,
-   "f10": null
+   "f5": -5.09,
+   "f10": -11.07
   },
   {
    "date": "2026-11-12",
    "symbol": "MGROS.IS",
    "close": 475.5,
-   "f5": null,
-   "f10": null
+   "f5": -5.57,
+   "f10": -15.93
   },
   {
    "date": "2026-11-12",
    "symbol": "RGYAS.IS",
    "close": 165.8,
-   "f5": null,
-   "f10": null
+   "f5": -2.9,
+   "f10": -7.3
   },
   {
    "date": "2026-11-12",
    "symbol": "ALBRK.IS",
    "close": 8.56,
-   "f5": null,
-   "f10": null
+   "f5": -3.39,
+   "f10": -7.24
   },
   {
    "date": "2026-11-11",
    "symbol": "AMZN",
    "close": 266.17,
-   "f5": null,
-   "f10": null
+   "f5": 0.59,
+   "f10": -8.17
   },
   {
    "date": "2026-11-11",
    "symbol": "KCHOL.IS",
    "close": 204.0,
-   "f5": null,
-   "f10": null
+   "f5": -4.22,
+   "f10": -10.49
   },
   {
    "date": "2026-11-11",
    "symbol": "BRSAN.IS",
    "close": 637.5,
-   "f5": null,
-   "f10": null
+   "f5": 0.55,
+   "f10": -0.08
   },
   {
    "date": "2026-11-11",
    "symbol": "AGHOL.IS",
    "close": 27.68,
-   "f5": null,
-   "f10": null
+   "f5": -5.64,
+   "f10": -14.96
   },
   {
    "date": "2026-11-10",
    "symbol": "AAPL",
    "close": 348.51,
-   "f5": null,
-   "f10": null
+   "f5": 0.98,
+   "f10": 1.6
   },
   {
    "date": "2026-11-10",
    "symbol": "JPM",
    "close": 342.07,
-   "f5": null,
-   "f10": null
+   "f5": -3.54,
+   "f10": -7.3
   },
   {
    "date": "2026-11-10",
    "symbol": "COST",
    "close": 1066.14,
-   "f5": null,
-   "f10": null
+   "f5": 4.12,
+   "f10": 2.4
   },
   {
    "date": "2026-11-10",
    "symbol": "CRWD",
    "close": 225.76,
-   "f5": null,
-   "f10": null
+   "f5": -2.74,
+   "f10": -6.6
   },
   {
    "date": "2026-11-10",
    "symbol": "FLY",
    "close": 23.7,
-   "f5": null,
-   "f10": null
+   "f5": -9.49,
+   "f10": -23.29
   },
   {
    "date": "2026-11-10",
    "symbol": "ASELS.IS",
    "close": 337.0,
-   "f5": null,
-   "f10": null
+   "f5": 1.34,
+   "f10": -4.3
   },
   {
    "date": "2026-11-10",
    "symbol": "EREGL.IS",
    "close": 32.52,
-   "f5": null,
-   "f10": null
+   "f5": -2.03,
+   "f10": -8.24
   },
   {
    "date": "2026-11-10",
    "symbol": "BIMAS.IS",
    "close": 381.25,
-   "f5": null,
-   "f10": null
+   "f5": 3.15,
+   "f10": -3.48
   },
   {
    "date": "2026-11-10",
    "symbol": "AKBNK.IS",
    "close": 70.7,
-   "f5": null,
-   "f10": null
+   "f5": -2.33,
+   "f10": -9.55
   },
   {
    "date": "2026-11-10",
    "symbol": "YKBNK.IS",
    "close": 38.48,
-   "f5": null,
-   "f10": null
+   "f5": -2.91,
+   "f10": -7.17
   },
   {
    "date": "2026-11-10",
    "symbol": "SAHOL.IS",
    "close": 87.3,
-   "f5": null,
-   "f10": null
+   "f5": -4.93,
+   "f10": -13.0
   },
   {
    "date": "2026-11-10",
    "symbol": "MPARK.IS",
    "close": 435.75,
-   "f5": null,
-   "f10": null
+   "f5": 5.28,
+   "f10": -1.55
   },
   {
    "date": "2026-11-10",
    "symbol": "AEFES.IS",
    "close": 16.62,
-   "f5": null,
-   "f10": null
+   "f5": -2.17,
+   "f10": -6.62
   },
   {
    "date": "2026-11-10",
    "symbol": "ENJSA.IS",
    "close": 119.0,
-   "f5": null,
-   "f10": null
+   "f5": -0.84,
+   "f10": -9.5
   },
   {
    "date": "2026-11-10",
    "symbol": "VAKBN.IS",
    "close": 33.48,
-   "f5": null,
-   "f10": null
+   "f5": -1.31,
+   "f10": -3.23
   },
   {
    "date": "2026-11-10",
    "symbol": "ALBRK.IS",
    "close": 8.6,
-   "f5": null,
-   "f10": null
+   "f5": -2.33,
+   "f10": -5.58
   },
   {
    "date": "2026-11-10",
    "symbol": "TRMET.IS",
    "close": 112.2,
-   "f5": null,
-   "f10": null
+   "f5": 1.16,
+   "f10": -8.73
   },
   {
    "date": "2026-11-06",
    "symbol": "MSFT",
    "close": 530.61,
    "f5": -1.27,
-   "f10": null
+   "f10": -8.69
   },
   {
    "date": "2026-11-06",
    "symbol": "META",
    "close": 610.15,
    "f5": 5.17,
-   "f10": null
+   "f10": -8.08
   },
   {
    "date": "2026-11-06",
    "symbol": "JPM",
    "close": 334.49,
    "f5": 3.5,
-   "f10": null
+   "f10": -7.16
   },
   {
    "date": "2026-11-06",
    "symbol": "ASELS.IS",
    "close": 331.75,
    "f5": 4.14,
-   "f10": null
+   "f10": -1.43
   },
   {
    "date": "2026-11-06",
    "symbol": "MPARK.IS",
    "close": 427.0,
    "f5": 9.13,
-   "f10": null
+   "f10": 3.04
   },
   {
    "date": "2026-11-05",
    "symbol": "NVDA",
    "close": 181.6,
    "f5": -8.49,
-   "f10": null
+   "f10": -19.61
   },
   {
    "date": "2026-11-05",
    "symbol": "AAPL",
    "close": 344.17,
    "f5": 3.11,
-   "f10": null
+   "f10": 1.46
   },
   {
    "date": "2026-11-05",
    "symbol": "BRK-B",
    "close": 572.33,
    "f5": 3.06,
-   "f10": null
+   "f10": -0.05
   },
   {
    "date": "2026-11-05",
    "symbol": "COST",
    "close": 1065.59,
    "f5": 2.5,
-   "f10": null
+   "f10": 2.65
   },
   {
    "date": "2026-11-05",
    "symbol": "INTC",
    "close": 52.25,
    "f5": 17.13,
-   "f10": null
+   "f10": 6.64
   },
   {
    "date": "2026-11-05",
    "symbol": "CRWD",
    "close": 217.2,
    "f5": 5.83,
-   "f10": null
+   "f10": 12.09
   },
   {
    "date": "2026-11-05",
    "symbol": "UMAC",
    "close": 10.74,
    "f5": 10.15,
-   "f10": null
+   "f10": -5.49
   },
   {
    "date": "2026-11-05",
    "symbol": "FDVV",
    "close": 61.86,
    "f5": 0.81,
-   "f10": null
+   "f10": -3.6
   },
   {
    "date": "2026-11-05",
    "symbol": "XU100.IS",
    "close": 11333.3,
    "f5": 4.22,
-   "f10": null
+   "f10": 0.59
   },
   {
    "date": "2026-11-05",
    "symbol": "ENKAI.IS",
    "close": 81.1,
    "f5": 1.54,
-   "f10": null
+   "f10": -2.28
   },
   {
    "date": "2026-11-05",
    "symbol": "ENJSA.IS",
    "close": 119.3,
    "f5": -0.67,
-   "f10": null
+   "f10": -5.11
   },
   {
    "date": "2026-11-04",
    "symbol": "RKLB",
    "close": 52.37,
    "f5": 26.31,
-   "f10": null
+   "f10": 1.34
   },
   {
    "date": "2026-11-04",
    "symbol": "CAT",
    "close": 591.3,
    "f5": 1.74,
-   "f10": null
+   "f10": -5.5
   },
   {
    "date": "2026-11-04",
    "symbol": "TSLA",
    "close": 385.19,
    "f5": 1.47,
-   "f10": null
+   "f10": -0.38
   },
   {
    "date": "2026-11-04",
    "symbol": "ILMN",
    "close": 226.54,
    "f5": -6.01,
-   "f10": null
+   "f10": -7.3
   },
   {
    "date": "2026-11-04",
    "symbol": "CCOLA.IS",
    "close": 71.85,
    "f5": 6.05,
-   "f10": null
+   "f10": 11.27
   },
   {
    "date": "2026-11-03",
    "symbol": "LLY",
    "close": 1409.38,
    "f5": 1.63,
-   "f10": null
+   "f10": 0.44
   },
   {
    "date": "2026-11-03",
    "symbol": "COST",
    "close": 1019.26,
    "f5": 4.6,
-   "f10": null
+   "f10": 8.91
   },
   {
    "date": "2026-11-03",
    "symbol": "NOC",
    "close": 550.3,
    "f5": -0.31,
-   "f10": null
+   "f10": 0.54
   },
   {
    "date": "2026-11-03",
    "symbol": "SPY",
    "close": 754.35,
    "f5": -0.59,
-   "f10": null
+   "f10": -2.9
   },
   {
    "date": "2026-11-02",
    "symbol": "CAT",
    "close": 613.62,
    "f5": -2.4,
-   "f10": null
+   "f10": -7.03
   },
   {
    "date": "2026-11-02",
    "symbol": "META",
    "close": 606.73,
    "f5": 5.71,
-   "f10": null
+   "f10": 3.24
   },
   {
    "date": "2026-11-02",
    "symbol": "TSLA",
    "close": 403.82,
    "f5": -6.38,
-   "f10": null
+   "f10": -5.96
   },
   {
    "date": "2026-11-02",
    "symbol": "AMD",
    "close": 466.84,
    "f5": 8.94,
-   "f10": null
+   "f10": 8.02
   },
   {
    "date": "2026-11-02",
    "symbol": "ILMN",
    "close": 226.58,
    "f5": -2.56,
-   "f10": null
+   "f10": -12.61
   },
   {
    "date": "2026-11-02",
    "symbol": "ASELS.IS",
    "close": 342.25,
    "f5": -1.31,
-   "f10": null
+   "f10": 3.14
   },
   {
    "date": "2026-10-30",
@@ -7016,6 +7496,13 @@
   },
   {
    "date": "2026-10-06",
+   "symbol": "THYAO.IS",
+   "close": 290.5,
+   "f5": -1.46,
+   "f10": -5.85
+  },
+  {
+   "date": "2026-10-06",
    "symbol": "KRDMD.IS",
    "close": 44.4,
    "f5": -1.13,
@@ -7286,6 +7773,13 @@
    "close": 270.0,
    "f5": 1.13,
    "f10": 3.03
+  },
+  {
+   "date": "2026-09-25",
+   "symbol": "THYAO.IS",
+   "close": 290.75,
+   "f5": 0.43,
+   "f10": -1.12
   },
   {
    "date": "2026-09-24",
@@ -8045,6 +8539,13 @@
   },
   {
    "date": "2026-09-02",
+   "symbol": "THYAO.IS",
+   "close": 291.5,
+   "f5": 3.26,
+   "f10": -6.35
+  },
+  {
+   "date": "2026-09-02",
    "symbol": "KCHOL.IS",
    "close": 213.0,
    "f5": 5.02,
@@ -8189,13 +8690,6 @@
    "close": 36.85,
    "f5": -0.14,
    "f10": -3.2
-  },
-  {
-   "date": "2026-08-31",
-   "symbol": "THYAO.IS",
-   "close": 302.25,
-   "f5": -1.82,
-   "f10": -2.23
   },
   {
    "date": "2026-08-31",
@@ -9032,13 +9526,6 @@
   },
   {
    "date": "2026-08-10",
-   "symbol": "THYAO.IS",
-   "close": 303.0,
-   "f5": -0.66,
-   "f10": -0.83
-  },
-  {
-   "date": "2026-08-10",
    "symbol": "BIMAS.IS",
    "close": 384.25,
    "f5": -0.59,
@@ -9101,676 +9588,11 @@
    "f10": -0.97
   },
   {
-   "date": "2026-08-06",
-   "symbol": "KRDMD.IS",
-   "close": 41.2,
-   "f5": 1.36,
-   "f10": 9.22
-  },
-  {
-   "date": "2026-08-06",
-   "symbol": "TAVHL.IS",
-   "close": 273.5,
-   "f5": 1.92,
-   "f10": 1.19
-  },
-  {
-   "date": "2026-08-06",
-   "symbol": "GLRMK.IS",
-   "close": 159.6,
-   "f5": 14.72,
-   "f10": 7.52
-  },
-  {
-   "date": "2026-08-06",
-   "symbol": "AGHOL.IS",
-   "close": 34.72,
-   "f5": -8.06,
-   "f10": -10.54
-  },
-  {
-   "date": "2026-08-05",
-   "symbol": "COST",
-   "close": 941.99,
-   "f5": 0.81,
-   "f10": 1.59
-  },
-  {
-   "date": "2026-08-05",
-   "symbol": "PANW",
-   "close": 362.66,
-   "f5": 6.71,
-   "f10": -0.8
-  },
-  {
-   "date": "2026-08-05",
-   "symbol": "UMAC",
-   "close": 25.73,
-   "f5": 5.05,
-   "f10": 9.99
-  },
-  {
-   "date": "2026-08-05",
-   "symbol": "SPY",
-   "close": 769.79,
-   "f5": 0.35,
-   "f10": -0.09
-  },
-  {
-   "date": "2026-08-05",
-   "symbol": "BIMAS.IS",
-   "close": 382.25,
-   "f5": 0.46,
-   "f10": 8.96
-  },
-  {
-   "date": "2026-08-05",
-   "symbol": "TSKB.IS",
-   "close": 11.27,
-   "f5": -1.95,
-   "f10": -1.95
-  },
-  {
-   "date": "2026-08-05",
-   "symbol": "ARDYZ.IS",
-   "close": 74.9,
-   "f5": 5.27,
-   "f10": 22.7
-  },
-  {
-   "date": "2026-08-04",
-   "symbol": "AMZN",
-   "close": 277.42,
-   "f5": -1.86,
-   "f10": -6.48
-  },
-  {
-   "date": "2026-08-04",
-   "symbol": "AEFES.IS",
-   "close": 21.54,
-   "f5": -2.41,
-   "f10": -11.19
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "LLY",
-   "close": 1121.36,
-   "f5": 9.86,
-   "f10": 5.51
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "XOM",
-   "close": 155.06,
-   "f5": 3.05,
-   "f10": 4.13
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "COST",
-   "close": 954.08,
-   "f5": -0.14,
-   "f10": -0.06
-  },
-  {
-   "date": "2026-08-03",
-   "symbol": "TOASO.IS",
-   "close": 272.0,
-   "f5": -2.85,
-   "f10": -1.93
-  },
-  {
-   "date": "2026-07-31",
-   "symbol": "F",
-   "close": 14.68,
-   "f5": -4.77,
-   "f10": -2.11
-  },
-  {
-   "date": "2026-07-31",
-   "symbol": "V",
-   "close": 366.13,
-   "f5": -0.99,
-   "f10": -0.54
-  },
-  {
    "date": "2026-07-31",
    "symbol": "USDTRY=X",
    "close": 47.5,
    "f5": 0.4,
    "f10": 0.85
-  },
-  {
-   "date": "2026-07-31",
-   "symbol": "TCELL.IS",
-   "close": 99.95,
-   "f5": 5.15,
-   "f10": 4.15
-  },
-  {
-   "date": "2026-07-30",
-   "symbol": "COST",
-   "close": 954.17,
-   "f5": -0.53,
-   "f10": 0.8
-  },
-  {
-   "date": "2026-07-30",
-   "symbol": "GARAN.IS",
-   "close": 123.1,
-   "f5": 3.82,
-   "f10": 5.28
-  },
-  {
-   "date": "2026-07-30",
-   "symbol": "BIMAS.IS",
-   "close": 383.0,
-   "f5": -0.2,
-   "f10": -1.7
-  },
-  {
-   "date": "2026-07-30",
-   "symbol": "TRALT.IS",
-   "close": 46.18,
-   "f5": 7.06,
-   "f10": 4.16
-  },
-  {
-   "date": "2026-07-29",
-   "symbol": "MSFT",
-   "close": 390.54,
-   "f5": 24.82,
-   "f10": 26.09
-  },
-  {
-   "date": "2026-07-29",
-   "symbol": "CAT",
-   "close": 782.71,
-   "f5": 11.29,
-   "f10": 9.31
-  },
-  {
-   "date": "2026-07-29",
-   "symbol": "BRK-B",
-   "close": 509.16,
-   "f5": 1.9,
-   "f10": 0.16
-  },
-  {
-   "date": "2026-07-29",
-   "symbol": "RTX",
-   "close": 215.25,
-   "f5": 3.28,
-   "f10": 3.49
-  },
-  {
-   "date": "2026-07-29",
-   "symbol": "EREGL.IS",
-   "close": 43.16,
-   "f5": -2.73,
-   "f10": -13.86
-  },
-  {
-   "date": "2026-07-29",
-   "symbol": "AKBNK.IS",
-   "close": 63.3,
-   "f5": 6.71,
-   "f10": 8.69
-  },
-  {
-   "date": "2026-07-29",
-   "symbol": "YKBNK.IS",
-   "close": 31.84,
-   "f5": 7.66,
-   "f10": 12.12
-  },
-  {
-   "date": "2026-07-29",
-   "symbol": "KRDMD.IS",
-   "close": 41.84,
-   "f5": 1.82,
-   "f10": -2.15
-  },
-  {
-   "date": "2026-07-29",
-   "symbol": "AEFES.IS",
-   "close": 21.48,
-   "f5": -0.74,
-   "f10": -9.12
-  },
-  {
-   "date": "2026-07-29",
-   "symbol": "TTKOM.IS",
-   "close": 51.25,
-   "f5": 4.1,
-   "f10": 9.95
-  },
-  {
-   "date": "2026-07-29",
-   "symbol": "VAKBN.IS",
-   "close": 29.1,
-   "f5": 7.97,
-   "f10": 6.25
-  },
-  {
-   "date": "2026-07-29",
-   "symbol": "CIMSA.IS",
-   "close": 47.24,
-   "f5": -5.29,
-   "f10": -3.85
-  },
-  {
-   "date": "2026-07-28",
-   "symbol": "NOC",
-   "close": 549.22,
-   "f5": 0.42,
-   "f10": 4.82
-  },
-  {
-   "date": "2026-07-28",
-   "symbol": "UMAC",
-   "close": 19.92,
-   "f5": 33.89,
-   "f10": 30.37
-  },
-  {
-   "date": "2026-07-28",
-   "symbol": "ASELS.IS",
-   "close": 358.0,
-   "f5": -2.44,
-   "f10": -0.49
-  },
-  {
-   "date": "2026-07-28",
-   "symbol": "SAHOL.IS",
-   "close": 87.35,
-   "f5": 1.77,
-   "f10": 0.29
-  },
-  {
-   "date": "2026-07-28",
-   "symbol": "AGHOL.IS",
-   "close": 34.38,
-   "f5": 3.43,
-   "f10": 2.68
-  },
-  {
-   "date": "2026-07-27",
-   "symbol": "GOOGL",
-   "close": 326.56,
-   "f5": 14.38,
-   "f10": 9.48
-  },
-  {
-   "date": "2026-07-27",
-   "symbol": "XOM",
-   "close": 154.77,
-   "f5": 0.19,
-   "f10": 3.24
-  },
-  {
-   "date": "2026-07-27",
-   "symbol": "TOASO.IS",
-   "close": 272.5,
-   "f5": -0.18,
-   "f10": -3.03
-  },
-  {
-   "date": "2026-07-27",
-   "symbol": "TAVHL.IS",
-   "close": 262.25,
-   "f5": 6.01,
-   "f10": 4.19
-  },
-  {
-   "date": "2026-07-27",
-   "symbol": "CCOLA.IS",
-   "close": 89.1,
-   "f5": -2.36,
-   "f10": 1.07
-  },
-  {
-   "date": "2026-07-27",
-   "symbol": "VAKBN.IS",
-   "close": 29.86,
-   "f5": 2.14,
-   "f10": -1.41
-  },
-  {
-   "date": "2026-07-27",
-   "symbol": "GLRMK.IS",
-   "close": 159.3,
-   "f5": -6.09,
-   "f10": 11.55
-  },
-  {
-   "date": "2026-07-27",
-   "symbol": "TURSG.IS",
-   "close": 6.45,
-   "f5": -2.33,
-   "f10": -2.17
-  },
-  {
-   "date": "2026-07-27",
-   "symbol": "TSKB.IS",
-   "close": 11.29,
-   "f5": -0.62,
-   "f10": -2.48
-  },
-  {
-   "date": "2026-07-27",
-   "symbol": "ARDYZ.IS",
-   "close": 70.25,
-   "f5": 7.4,
-   "f10": 12.74
-  },
-  {
-   "date": "2026-07-24",
-   "symbol": "AVGO",
-   "close": 381.92,
-   "f5": 1.93,
-   "f10": 12.0
-  },
-  {
-   "date": "2026-07-24",
-   "symbol": "ILMN",
-   "close": 194.09,
-   "f5": 5.67,
-   "f10": -3.16
-  },
-  {
-   "date": "2026-07-24",
-   "symbol": "UMAC",
-   "close": 19.36,
-   "f5": 9.3,
-   "f10": 34.87
-  },
-  {
-   "date": "2026-07-24",
-   "symbol": "EREGL.IS",
-   "close": 43.28,
-   "f5": -1.71,
-   "f10": -10.63
-  },
-  {
-   "date": "2026-07-24",
-   "symbol": "BIMAS.IS",
-   "close": 380.25,
-   "f5": 2.63,
-   "f10": 1.45
-  },
-  {
-   "date": "2026-07-24",
-   "symbol": "TRALT.IS",
-   "close": 49.12,
-   "f5": -10.1,
-   "f10": 6.17
-  },
-  {
-   "date": "2026-07-23",
-   "symbol": "V",
-   "close": 351.6,
-   "f5": 4.17,
-   "f10": 5.37
-  },
-  {
-   "date": "2026-07-23",
-   "symbol": "FDVV",
-   "close": 61.81,
-   "f5": 1.57,
-   "f10": 3.01
-  },
-  {
-   "date": "2026-07-23",
-   "symbol": "SISE.IS",
-   "close": 43.68,
-   "f5": -5.36,
-   "f10": -4.12
-  },
-  {
-   "date": "2026-07-23",
-   "symbol": "AEFES.IS",
-   "close": 21.54,
-   "f5": 2.51,
-   "f10": -0.37
-  },
-  {
-   "date": "2026-07-23",
-   "symbol": "RGYAS.IS",
-   "close": 206.0,
-   "f5": -2.86,
-   "f10": -2.18
-  },
-  {
-   "date": "2026-07-23",
-   "symbol": "TURSG.IS",
-   "close": 6.67,
-   "f5": -6.0,
-   "f10": -7.05
-  },
-  {
-   "date": "2026-07-23",
-   "symbol": "LOGO.IS",
-   "close": 134.5,
-   "f5": -0.59,
-   "f10": 1.64
-  },
-  {
-   "date": "2026-07-23",
-   "symbol": "TABGD.IS",
-   "close": 233.0,
-   "f5": 1.89,
-   "f10": 8.37
-  },
-  {
-   "date": "2026-07-22",
-   "symbol": "MSFT",
-   "close": 390.34,
-   "f5": 0.05,
-   "f10": 24.88
-  },
-  {
-   "date": "2026-07-22",
-   "symbol": "WMT",
-   "close": 109.33,
-   "f5": 4.47,
-   "f10": 2.75
-  },
-  {
-   "date": "2026-07-22",
-   "symbol": "CCOLA.IS",
-   "close": 92.0,
-   "f5": -0.6,
-   "f10": -4.4
-  },
-  {
-   "date": "2026-07-22",
-   "symbol": "AGHOL.IS",
-   "close": 34.66,
-   "f5": 0.98,
-   "f10": 1.67
-  },
-  {
-   "date": "2026-07-21",
-   "symbol": "GOOGL",
-   "close": 347.15,
-   "f5": -3.87,
-   "f10": 8.79
-  },
-  {
-   "date": "2026-07-21",
-   "symbol": "AMZN",
-   "close": 247.55,
-   "f5": -6.74,
-   "f10": 12.07
-  },
-  {
-   "date": "2026-07-21",
-   "symbol": "BRK-B",
-   "close": 489.65,
-   "f5": 4.64,
-   "f10": 5.63
-  },
-  {
-   "date": "2026-07-21",
-   "symbol": "EREGL.IS",
-   "close": 42.3,
-   "f5": 3.69,
-   "f10": -1.32
-  },
-  {
-   "date": "2026-07-21",
-   "symbol": "BIMAS.IS",
-   "close": 393.0,
-   "f5": -0.89,
-   "f10": -1.84
-  },
-  {
-   "date": "2026-07-21",
-   "symbol": "TTKOM.IS",
-   "close": 58.6,
-   "f5": -11.18,
-   "f10": -8.02
-  },
-  {
-   "date": "2026-07-21",
-   "symbol": "GLRMK.IS",
-   "close": 159.5,
-   "f5": -2.57,
-   "f10": -4.14
-  },
-  {
-   "date": "2026-07-21",
-   "symbol": "ALARK.IS",
-   "close": 109.6,
-   "f5": -5.57,
-   "f10": -5.2
-  },
-  {
-   "date": "2026-07-21",
-   "symbol": "PETKM.IS",
-   "close": 21.32,
-   "f5": -4.97,
-   "f10": -8.07
-  },
-  {
-   "date": "2026-07-21",
-   "symbol": "TSKB.IS",
-   "close": 11.23,
-   "f5": -0.36,
-   "f10": 0.53
-  },
-  {
-   "date": "2026-07-20",
-   "symbol": "F",
-   "close": 13.99,
-   "f5": 4.93,
-   "f10": 3.15
-  },
-  {
-   "date": "2026-07-20",
-   "symbol": "FDVV",
-   "close": 61.76,
-   "f5": 1.44,
-   "f10": 2.02
-  },
-  {
-   "date": "2026-07-20",
-   "symbol": "ISCTR.IS",
-   "close": 13.18,
-   "f5": -2.2,
-   "f10": -3.79
-  },
-  {
-   "date": "2026-07-20",
-   "symbol": "TOASO.IS",
-   "close": 301.75,
-   "f5": -9.69,
-   "f10": -9.86
-  },
-  {
-   "date": "2026-07-20",
-   "symbol": "TRALT.IS",
-   "close": 49.96,
-   "f5": -3.4,
-   "f10": -9.81
-  },
-  {
-   "date": "2026-07-20",
-   "symbol": "AKSEN.IS",
-   "close": 106.0,
-   "f5": 0.38,
-   "f10": -14.15
-  },
-  {
-   "date": "2026-07-17",
-   "symbol": "GOOGL",
-   "close": 346.77,
-   "f5": -7.79,
-   "f10": 2.7
-  },
-  {
-   "date": "2026-07-17",
-   "symbol": "UNF",
-   "close": 291.44,
-   "f5": 1.0,
-   "f10": 0.53
-  },
-  {
-   "date": "2026-07-17",
-   "symbol": "AMZN",
-   "close": 247.23,
-   "f5": -6.12,
-   "f10": 9.85
-  },
-  {
-   "date": "2026-07-17",
-   "symbol": "V",
-   "close": 358.56,
-   "f5": -0.79,
-   "f10": 2.11
-  },
-  {
-   "date": "2026-07-17",
-   "symbol": "COST",
-   "close": 940.87,
-   "f5": -0.62,
-   "f10": 1.17
-  },
-  {
-   "date": "2026-07-17",
-   "symbol": "LMT",
-   "close": 508.77,
-   "f5": 14.51,
-   "f10": 14.54
-  },
-  {
-   "date": "2026-07-17",
-   "symbol": "EREGL.IS",
-   "close": 42.34,
-   "f5": 2.22,
-   "f10": 0.47
-  },
-  {
-   "date": "2026-07-17",
-   "symbol": "TAVHL.IS",
-   "close": 265.5,
-   "f5": -2.26,
-   "f10": 2.35
-  },
-  {
-   "date": "2026-07-17",
-   "symbol": "BRSAN.IS",
-   "close": 549.5,
-   "f5": 3.82,
-   "f10": -5.1
-  },
-  {
-   "date": "2026-07-17",
-   "symbol": "TSKB.IS",
-   "close": 11.88,
-   "f5": -3.79,
-   "f10": -7.91
   }
  ]
 }

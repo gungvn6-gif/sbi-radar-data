@@ -5,113 +5,113 @@
   "SPCX"
  ],
  "buy_zone_entry": {
-  "n": 4184,
-  "n_resolved": 4159,
-  "win": 2185,
-  "loss": 1974,
+  "n": 4288,
+  "n_resolved": 4263,
+  "win": 2184,
+  "loss": 2079,
   "both": 25,
   "timeout": 0,
-  "wr": 0.525,
-  "fwd12": 1.402
+  "wr": 0.512,
+  "fwd12": 1.096
  },
  "buy_zone_conf2": {
-  "n": 2736,
-  "n_resolved": 2723,
-  "win": 1494,
-  "loss": 1229,
+  "n": 2782,
+  "n_resolved": 2769,
+  "win": 1479,
+  "loss": 1290,
   "both": 13,
   "timeout": 0,
-  "wr": 0.549,
-  "fwd12": 1.637
+  "wr": 0.534,
+  "fwd12": 1.325
  },
  "buy_zone_conf3": {
-  "n": 1870,
-  "n_resolved": 1861,
-  "win": 1035,
-  "loss": 826,
+  "n": 1888,
+  "n_resolved": 1879,
+  "win": 1018,
+  "loss": 861,
   "both": 9,
   "timeout": 0,
-  "wr": 0.556,
-  "fwd12": 1.654
- },
- "buy_sr_only": {
-  "n": 3750,
-  "n_resolved": 3728,
-  "win": 1957,
-  "loss": 1771,
-  "both": 22,
-  "timeout": 0,
-  "wr": 0.525,
-  "fwd12": 1.462
- },
- "sell_zone_entry": {
-  "n": 5272,
-  "n_resolved": 5238,
-  "win": 2425,
-  "loss": 2813,
-  "both": 34,
-  "timeout": 0,
-  "wr": 0.463,
-  "fwd12": 1.398
- },
- "baseline_all_bars_long": {
-  "n": 42553,
-  "n_resolved": 42303,
-  "win": 22577,
-  "loss": 19726,
-  "both": 246,
-  "timeout": 4,
-  "wr": 0.534,
-  "fwd12": 1.324
- },
- "baseline_conf3_anywhere": {
-  "n": 8495,
-  "n_resolved": 8444,
-  "win": 4623,
-  "loss": 3821,
-  "both": 51,
-  "timeout": 0,
-  "wr": 0.547,
-  "fwd12": 1.313
- },
- "buy_zone_conf3_mkt_up": {
-  "n": 1413,
-  "n_resolved": 1406,
-  "win": 786,
-  "loss": 620,
-  "both": 7,
-  "timeout": 0,
-  "wr": 0.559,
+  "wr": 0.542,
   "fwd12": 1.404
  },
+ "buy_sr_only": {
+  "n": 3834,
+  "n_resolved": 3812,
+  "win": 1952,
+  "loss": 1860,
+  "both": 22,
+  "timeout": 0,
+  "wr": 0.512,
+  "fwd12": 1.132
+ },
+ "sell_zone_entry": {
+  "n": 5208,
+  "n_resolved": 5174,
+  "win": 2444,
+  "loss": 2730,
+  "both": 34,
+  "timeout": 0,
+  "wr": 0.472,
+  "fwd12": 1.057
+ },
+ "baseline_all_bars_long": {
+  "n": 42621,
+  "n_resolved": 42375,
+  "win": 22123,
+  "loss": 20252,
+  "both": 242,
+  "timeout": 4,
+  "wr": 0.522,
+  "fwd12": 1.015
+ },
+ "baseline_conf3_anywhere": {
+  "n": 8454,
+  "n_resolved": 8405,
+  "win": 4513,
+  "loss": 3892,
+  "both": 49,
+  "timeout": 0,
+  "wr": 0.537,
+  "fwd12": 1.008
+ },
+ "buy_zone_conf3_mkt_up": {
+  "n": 1408,
+  "n_resolved": 1401,
+  "win": 775,
+  "loss": 626,
+  "both": 7,
+  "timeout": 0,
+  "wr": 0.553,
+  "fwd12": 1.35
+ },
  "buy_zone_conf3_mkt_down": {
-  "n": 457,
-  "n_resolved": 455,
-  "win": 249,
-  "loss": 206,
+  "n": 480,
+  "n_resolved": 478,
+  "win": 243,
+  "loss": 235,
   "both": 2,
   "timeout": 0,
-  "wr": 0.547,
-  "fwd12": 2.428
+  "wr": 0.508,
+  "fwd12": 1.564
  },
  "baseline_mkt_up": {
-  "n": 34780,
-  "n_resolved": 34575,
-  "win": 18241,
-  "loss": 16334,
-  "both": 201,
+  "n": 34580,
+  "n_resolved": 34378,
+  "win": 18050,
+  "loss": 16328,
+  "both": 198,
   "timeout": 4,
-  "wr": 0.528,
-  "fwd12": 1.054
+  "wr": 0.525,
+  "fwd12": 0.914
  },
  "baseline_mkt_down": {
-  "n": 7773,
-  "n_resolved": 7728,
-  "win": 4336,
-  "loss": 3392,
-  "both": 45,
+  "n": 8041,
+  "n_resolved": 7997,
+  "win": 4073,
+  "loss": 3924,
+  "both": 44,
   "timeout": 0,
-  "wr": 0.561,
-  "fwd12": 2.528
+  "wr": 0.509,
+  "fwd12": 1.448
  }
 }
