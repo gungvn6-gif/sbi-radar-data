@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05 23:48",
+ "generated_at": "2026-12-06 10:01",
  "tf": "1w",
  "rows": [
   {
@@ -3687,48 +3687,6 @@
    "status": "TEYİT BEKLE",
    "status_text": "Bölge içinde ama dönüş teyidi yok — acele etme.",
    "next": "Beklenen: bölge içinde YEŞİL + hacimli bir haftalık kapanış. Teyit 1/4 → 3/4'e ulaşırsa etiket GİRİŞ ADAYI'na döner. O güne kadar izle, alma.",
-   "co": {
-    "market_context": {
-     "version": "market-v1",
-     "benchmark": "SPY",
-     "state": "unknown",
-     "reason": "Birleşik değerlendirme günlük taramada üretilir",
-     "role": "context"
-    }
-   },
-   "rejim_up": null
-  },
-  {
-   "symbol": "SITM",
-   "bar_closed_at": "2026-12-04T21:00:00+00:00",
-   "data_fresh": true,
-   "data_issue": null,
-   "bar_policy": "sessions-v2-2026-09-09",
-   "close": 424.31,
-   "in_buy": false,
-   "buy_low": 272.5366,
-   "buy_high": 372.2427,
-   "buy_src": "sr",
-   "buy_touch": 3,
-   "conf": 3,
-   "conf_flags": {
-    "yesil": false,
-    "yukari": true,
-    "hacim": true,
-    "rsi": true
-   },
-   "in_sell": true,
-   "sell_low": 397.1019,
-   "sell_high": 496.808,
-   "sell_conf": 2,
-   "atr_pct": 23.5,
-   "rel_vol": 1.55,
-   "dist_atr": 0.52,
-   "score": 3.0,
-   "bars": 368,
-   "status": "AZALT",
-   "status_text": "Satış bölgesinde + zayıflama — pozisyon varsa kâr al / azalt.",
-   "next": "Elinde bu hisse varsa kâr al / pozisyon azalt. Yeni alım için yanlış yer.",
    "co": {
     "market_context": {
      "version": "market-v1",
@@ -8344,6 +8302,7 @@
   "REEDR.IS",
   "RGYAS.IS",
   "SDTTR.IS",
+  "SITM",
   "SKHY",
   "SMSN",
   "SNDK",
@@ -8387,6 +8346,7 @@
   "CBRS": "kisa",
   "NVDL": "kisa",
   "QRVO": "kisa",
+  "SITM": "kisa",
   "WOLF": "kisa",
   "NBIS": "kisa",
   "TEM": "kisa"
