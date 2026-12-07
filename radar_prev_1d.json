@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06 23:47",
+ "generated_at": "2026-12-07 10:13",
  "tf": "1d",
  "rows": [
   {
@@ -98,8 +98,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 43.88,
-    "diff_pct": -0.05,
+    "close2": 43.532,
+    "diff_pct": 0.75,
     "warn": false
    }
   },
@@ -139,21 +139,21 @@
     "margin": -4.2,
     "de": 447.6,
     "growth": -2.0,
-    "target": 15.1,
+    "target": 15.0,
     "rec": "buy",
-    "earn_days": 66,
+    "earn_days": 65,
     "news": [
      {
-      "t": "Ford's Latest Move in Europe Shows Why Detroit Wants Chinese Cars Banned in America",
-      "u": "https://www.fool.com/investing/2026/12/05/ford-s-latest-move-in-europe-shows-why-detroit-wants-chinese-cars-banned-in-america/"
+      "t": "Morgan Stanley Raises Its General Motors Target to $112. Is It Still Too Low?",
+      "u": "https://www.tikr.com/blog/morgan-stanley-raises-its-general-motors-target-to-112-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261207-qch4648c"
      },
      {
-      "t": "3 EV Stocks With Revenue Growth Up To 33%",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/3-ev-stocks-revenue-growth-151109041.html"
+      "t": "Why EVs Became So Popular (Again)",
+      "u": "https://thehustle.videonest.co/videos/1786819/why-evs-became-so-popular-again--pwh2ZHo-B"
      },
      {
-      "t": "Tesla Has “1.7 Million Customers” Paying for FSD as China Gives a Partial Nod. Jim Chanos Isn’t Impressed",
-      "u": "https://www.tikr.com/blog/tesla-has-1-7-million-customers-paying-for-fsd-as-china-gives-a-partial-nod-jim-chanos-isnt-impressed?ref=yahoofinance&tlnk=yf-261205-mx83j2mg"
+      "t": "Germany’s Auto Industry Is Running Out of Road",
+      "u": "https://app.moby.co/home/news/news-germanys-auto-industry-is-running-out-of-road?utm_source=yahoo_finance&utm_medium=rss"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -201,107 +201,10 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 11.9601,
-    "diff_pct": 0.17,
+    "close2": 11.9409,
+    "diff_pct": 0.33,
     "warn": false
    }
-  },
-  {
-   "symbol": "SI=F",
-   "bar_closed_at": "2026-12-04T23:00:00+00:00",
-   "data_fresh": true,
-   "data_issue": null,
-   "bar_policy": "sessions-v2-2026-09-09",
-   "close": 46.123,
-   "in_buy": true,
-   "buy_low": 44.8354,
-   "buy_high": 46.8546,
-   "buy_src": "sr",
-   "buy_touch": 1,
-   "conf": 3,
-   "conf_flags": {
-    "yesil": false,
-    "yukari": true,
-    "hacim": true,
-    "rsi": true
-   },
-   "in_sell": false,
-   "sell_low": 52.3304,
-   "sell_high": 54.3496,
-   "sell_conf": 1,
-   "atr_pct": 4.38,
-   "rel_vol": 11.51,
-   "dist_atr": 0.0,
-   "score": 6.0,
-   "bars": 580,
-   "status": "GİRİŞ ADAYI",
-   "status_text": "Bölge içinde + teyit güçlü — kademeli giriş düşünülebilir.",
-   "next": "Kademeli giriş düşünülebilir. En güçlü onay TradingView'daki SB marker'ıdır. Bölge ALTINDA bir günlük kapanış planı bozar — o zaman alma.",
-   "co": {
-    "pe": null,
-    "margin": null,
-    "de": null,
-    "growth": null,
-    "target": null,
-    "rec": null,
-    "earn_days": null,
-    "news": [
-     {
-      "t": "Why Americas Gold And Silver Fell 54% Even As Sales Rose",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/why-americas-gold-silver-fell-190757884.html"
-     },
-     {
-      "t": "Pan American Silver: A Beaten-Down Miner With Exposure to Gold and Silver",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/pan-american-silver-beaten-down-141934822.html"
-     },
-     {
-      "t": "Aya Gold & Silver (TSX:AYA) Reports Bonanza Grade Silver Intercepts At Zgounder",
-      "u": "https://finance.yahoo.com/markets/commodities/articles/aya-gold-silver-tsx-aya-111505392.html"
-     }
-    ],
-    "flabel": "Güncel oranlar",
-    "sector": null,
-    "forward_pe": null,
-    "pe_basis": "trailing",
-    "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
-    "market_context": {
-     "version": "market-v1",
-     "benchmark": null,
-     "state": "unknown",
-     "reason": "Uygun piyasa eşlemesi yok",
-     "closed_at": null,
-     "stock_above_sma200": null,
-     "relative63_pct": null,
-     "role": "context",
-     "sector_state": "unknown"
-    },
-    "financials": {
-     "version": "statements-v1",
-     "state": "missing",
-     "symbol": "SI=F",
-     "quality_eligible": null,
-     "metrics": [],
-     "facts": [],
-     "warnings": [
-      "Finansal belge doğrulaması başarısız; arşivi kontrol edin"
-     ],
-     "summary": "Finansal belge doğrulaması başarısız; arşivi kontrol edin"
-    },
-    "shadow": {
-     "version": "shadow-v1",
-     "mode": "observation",
-     "probability": null,
-     "technical": true,
-     "technical_market": null,
-     "technical_financial": null,
-     "combined": null,
-     "market_available": false,
-     "financial_available": false,
-     "rule": "Pozitif satış, net kâr, işletme nakdi, maddi duran varlık yatırımı sonrası nakit ve özkaynak; doğrulanmış finans dışı rapor ≤200 gün. Maddi olmayan yatırımlar bu nakit ölçüsünde yoktur. Deneysel seçim koşulu."
-    }
-   },
-   "rejim_up": null,
-   "verify": null
   },
   {
    "symbol": "BIMAS.IS",
@@ -341,7 +244,7 @@
     "growth": 5.4,
     "target": 544.5,
     "rec": "strong_buy",
-    "earn_days": 96,
+    "earn_days": 95,
     "news": [],
     "flabel": "Güncel oranlar",
     "sector": "Consumer Defensive",
@@ -430,16 +333,16 @@
     "earn_days": null,
     "news": [
      {
+      "t": "Gold and Silver Have Beaten Stocks Over the Past 5 Years. Is It Time to Buy the Dip?",
+      "u": "https://www.fool.com/investing/2026/12/06/gold-and-silver-have-beaten-stocks-over-the-past-5-years-is-it-time-to-buy-the-dip/"
+     },
+     {
       "t": "Gold and Silver Prices Just Fell for a Third Straight Month",
       "u": "https://247wallst.com/investing/2026/12/01/gold-and-silver-prices-just-fell-for-a-third-straight-month/"
      },
      {
       "t": "When Gold Slips, How Far Does Hecla Stock Fall?",
       "u": "https://www.trefis.com/stock/hl/articles/630005/when-gold-slips-how-far-does-hecla-stock-fall/2026-12-01"
-     },
-     {
-      "t": "Silver and Gold May Have Bottomed. Wheaton Precious Metals Poised to Shine.",
-      "u": "https://www.barrons.com/articles/wheaton-precious-metals-stock-gold-silver-technical-analysis-902640c0?siteid=yhoof2&yptr=yahoo"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -485,8 +388,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 41.71,
-    "diff_pct": 0.02,
+    "close2": 41.32,
+    "diff_pct": 0.97,
     "warn": false
    }
   },
@@ -528,19 +431,19 @@
     "growth": 11.2,
     "target": 564.7,
     "rec": "hold",
-    "earn_days": 85,
+    "earn_days": 84,
     "news": [
      {
-      "t": "Dan Loeb, Berkshire Hathaway and Another Famous Investor Own Bank of America. Here’s Who Bought Recently",
-      "u": "https://www.tikr.com/blog/dan-loeb-berkshire-hathaway-and-another-famous-investor-own-bank-of-america-heres-who-bought-recently?ref=yahoofinance&tlnk=yf-261205-4x498gg8"
+      "t": "Five investment lessons from the master Warren Buffett",
+      "u": "https://uk.finance.yahoo.com/news/five-investment-lessons-master-warren-063000336.html"
      },
      {
-      "t": "Warren Buffett Warned That Many Companies Will Do Better Than Berkshire Hathaway in the Decades Ahead. Should You Still Buy the Stock?",
-      "u": "https://www.fool.com/investing/2026/12/05/warren-buffett-warned-that-many-companies-will-do-better-than-berkshire-hathaway-in-the-decades-ahead-should-you-still-buy-the-stock/"
+      "t": "In 1957, An Omaha Doctor and His Wife Trusted Warren Buffett With $100,000 Because He Reminded the Doctor of A Man Named Charlie Munger. Buf",
+      "u": "https://247wallst.com/investing/2026/12/06/in-1957-an-omaha-doctor-and-his-wife-trusted-warren-buffett-with-100000-because-he-reminded-the-doctor-of-a-man-named-charlie-munger-buffett-had-never-met-munger-so-the-davis-family-arranged-a-di/"
      },
      {
-      "t": "Grant Cardone Says Buffett Wanted 10,000 Cash-Flowing Homes. So Cardone Bought 10,000 Apartments",
-      "u": "https://finance.yahoo.com/real-estate/articles/grant-cardone-says-buffett-wanted-003005007.html"
+      "t": "With Warren Buffett Gone, Berkshire Braces for Activists Who Could Target Its $357 Billion Cash Pile",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-gone-berkshire-braces-223005154.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -627,7 +530,7 @@
     "growth": -6.0,
     "target": 32.9,
     "rec": "none",
-    "earn_days": 88,
+    "earn_days": 87,
     "news": [],
     "flabel": "Güncel oranlar",
     "sector": "Real Estate",
@@ -969,21 +872,21 @@
     "margin": 34.1,
     "de": 8.9,
     "growth": 55.2,
-    "target": 2071.9,
+    "target": 2072.1,
     "rec": "strong_buy",
-    "earn_days": 52,
+    "earn_days": 51,
     "news": [
      {
-      "t": "Lam Research Is Down 11% in a Month. TSMC’s CEO Tells Customers “I Don’t Have Any More Wafers to Share”",
-      "u": "https://www.tikr.com/blog/lam-research-is-down-11-in-a-month-tsmcs-ceo-tells-customers-i-dont-have-any-more-wafers-to-share?ref=yahoofinance&tlnk=yf-261205-5262w2j5"
+      "t": "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
+      "u": "https://www.fool.com/coverage/better-buy/2026/12/06/apple-vs-asml-which-stock-is-a-better-buy-for-2027/"
      },
      {
-      "t": "Tesla Says Terafab Will Produce “1 Million Wafers a Month” After 2032. First Comes the Capex Bill",
-      "u": "https://www.tikr.com/blog/tesla-says-terafab-will-produce-1-million-wafers-a-month-after-2032-first-comes-the-capex-bill?ref=yahoofinance&tlnk=yf-261205-gcxc52m6"
+      "t": "Over Half of ASML’s Low-NA EUV Orders “Now Come From DRAM,” per SemiAnalysis. That Ties ASML to Memory",
+      "u": "https://www.tikr.com/blog/over-half-of-asmls-low-na-euv-orders-now-come-from-dram-per-semianalysis-that-ties-asml-to-memory?ref=yahoofinance&tlnk=yf-261206-33g2q24g"
      },
      {
-      "t": "Applied Materials Is Up 20% in a Year. Stacy Rasgon Says Investors Price In “a Peak Capex Probably in 2027”",
-      "u": "https://www.tikr.com/blog/applied-materials-is-up-20-in-a-year-stacy-rasgon-says-investors-price-in-a-peak-capex-probably-in-2027?ref=yahoofinance&tlnk=yf-261205-42pjqhxq"
+      "t": "This International ETF Has Been Around Since 2007, and It Has Beaten EFA Over 10 Years",
+      "u": "https://247wallst.com/investing/etf/2026/12/06/this-international-etf-has-been-around-since-2007-and-it-has-beaten-efa-over-10-years/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -1031,8 +934,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 1322.96,
-    "diff_pct": 0.03,
+    "close2": 1314.3,
+    "diff_pct": 0.69,
     "warn": false
    }
   },
@@ -1068,7 +971,7 @@
    "status_text": "Bölge içinde — teyit oluşuyor, dönüş barını izle.",
    "next": "Beklenen: bölge içinde YEŞİL + hacimli bir günlük kapanış. Teyit 2/4 → 3/4'e ulaşırsa etiket GİRİŞ ADAYI'na döner. O güne kadar izle, alma.",
    "co": {
-    "pe": 13.0,
+    "pe": 12.9,
     "margin": 28.7,
     "de": 2.5,
     "growth": 20.0,
@@ -1249,8 +1152,12 @@
     "growth": 32.0,
     "target": 237.4,
     "rec": "buy",
-    "earn_days": 78,
+    "earn_days": 77,
     "news": [
+     {
+      "t": "MarketBeat Week In Review - Nov. 30 - Dec. 4",
+      "u": "https://www.marketbeat.com/articles/marketbeat-week-in-review-nov-30-dec-4/?utm_source=yahoofinance&utm_medium=yahoofinance"
+     },
      {
       "t": "Why Data Center Builders Are Rushing to Go Off-Grid",
       "u": "https://www.barrons.com/articles/bloom-diamondback-energy-stock-data-centers-ai-9743caff?siteid=yhoof2&yptr=yahoo"
@@ -1258,10 +1165,6 @@
      {
       "t": "Diamondback (FANG) Upgraded to Buy: What Does It Mean for the Stock?",
       "u": "https://finance.yahoo.com/markets/stocks/articles/diamondback-fang-upgraded-buy-does-160005577.html"
-     },
-     {
-      "t": "Wall Street Analysts Believe Diamondback (FANG) Could Rally 30.01%: Here's is How to Trade",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-believe-diamondback-135503777.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -1309,8 +1212,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 182.29,
-    "diff_pct": 0.04,
+    "close2": 182.61,
+    "diff_pct": -0.13,
     "warn": false
    }
   },
@@ -1352,8 +1255,12 @@
     "growth": 8.2,
     "target": 78.2,
     "rec": "buy",
-    "earn_days": 46,
+    "earn_days": 45,
     "news": [
+     {
+      "t": "An AI Hedge Fund Bet on Copper. Is Freeport-McMoRan (FCX) a Hidden AI Play?",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/ai-hedge-fund-bet-copper-010611750.html"
+     },
      {
       "t": "NIO’s CEO Says Its Cars Sell for “15% Higher” Than Mercedes in China. The Stock Fell Anyway",
       "u": "https://www.tikr.com/blog/nios-ceo-says-its-cars-sell-for-15-higher-than-mercedes-in-china-the-stock-fell-anyway?ref=yahoofinance&tlnk=yf-261204-xp964cm2"
@@ -1361,10 +1268,6 @@
      {
       "t": "Is Freeport-McMoRan Stock Outperforming the S&P 500?",
       "u": "https://www.barchart.com/story/news/9122171/is-freeport-mcmoran-stock-outperforming-the-s-p-500"
-     },
-     {
-      "t": "FCX's Shares Tumble 27% in 3 Months: Buy, Sell or Hold the Stock?",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/fcxs-shares-tumble-27-3-135900980.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -1412,8 +1315,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 54.08,
-    "diff_pct": -0.04,
+    "close2": 53.44,
+    "diff_pct": 1.16,
     "warn": false
    }
   },
@@ -1455,7 +1358,7 @@
     "growth": 15.2,
     "target": 133.2,
     "rec": "none",
-    "earn_days": 74,
+    "earn_days": 73,
     "news": [
      {
       "t": "How Investors May Respond To Snowline Gold (TSX:SGD) Yukon Land Expansion",
@@ -1515,8 +1418,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 114.43,
-    "diff_pct": 0.0,
+    "close2": 114.52,
+    "diff_pct": -0.08,
     "warn": false
    }
   },
@@ -1559,7 +1462,7 @@
     "growth": 5.0,
     "target": 215.7,
     "rec": "hold",
-    "earn_days": 31,
+    "earn_days": 30,
     "news": [
      {
       "t": "Cintas Fell 2% on the FTC’s Suit. UniFirst Has a $310-a-Share Deal at Stake",
@@ -1619,8 +1522,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 202.64,
-    "diff_pct": -0.07,
+    "close2": 202.5,
+    "diff_pct": 0.0,
     "warn": false
    }
   },
@@ -1662,19 +1565,19 @@
     "growth": 11.1,
     "target": 1101.2,
     "rec": "none",
-    "earn_days": 4,
+    "earn_days": 3,
     "news": [
      {
-      "t": "Costco Has Beaten the Market for Years. Can It Keep Going in 2027?",
-      "u": "https://www.fool.com/investing/2026/12/05/costco-has-beaten-the-market-for-years-can-it-keep-going-in-2027/"
+      "t": "What Costco Wholesale Doubters Missed",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-doubters-missed-042223871.html"
      },
      {
-      "t": "Costco Just Paid a $30 Special Dividend. Its December 10 Report Has to Prove the Cash Keeps Coming",
-      "u": "https://www.tikr.com/blog/costco-just-paid-a-30-special-dividend-its-december-10-report-has-to-prove-the-cash-keeps-coming?ref=yahoofinance&tlnk=yf-261205-874g6p4q"
+      "t": "Costco Stock Could Reach This Price by December 2027. But That's Not the Whole Story.",
+      "u": "https://www.fool.com/investing/2026/12/06/costco-stock-could-reach-this-price-by-december-2027-but-that-s-not-the-whole-story/"
      },
      {
-      "t": "Costco's holiday momentum just left analysts impressed",
-      "u": "https://www.thestreet.com/investing/stocks/costco-holiday-momentum-members-spent-more-november-analysts-impressed"
+      "t": "Walmart and Costco Trade at 40-50x, Micron at 4x. D.A. Wallach Sees “Tremendous Undervaluation”",
+      "u": "https://www.tikr.com/blog/walmart-and-costco-trade-at-40-50x-micron-at-4x-d-a-wallach-sees-tremendous-undervaluation?ref=yahoofinance&tlnk=yf-261206-686rq66v"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -1722,8 +1625,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 1105.14,
-    "diff_pct": -0.01,
+    "close2": 1104.33,
+    "diff_pct": 0.06,
     "warn": false
    }
   },
@@ -1765,8 +1668,12 @@
     "growth": 39.2,
     "target": 416.5,
     "rec": "buy",
-    "earn_days": 72,
+    "earn_days": 71,
     "news": [
+     {
+      "t": "This Cybersecurity Stock Just Topped Wall Street's Expectations, and It's Still Much Cheaper Than CrowdStrike and Palo Alto Networks",
+      "u": "https://www.fool.com/investing/2026/12/06/this-cybersecurity-stock-topped-wall-street-s-expectations-cheaper-crowdstrike-palo-alto-networks/"
+     },
      {
       "t": "What Could The NSA Quantum Warning Mean For Palo Alto Networks (PANW)?",
       "u": "https://finance.yahoo.com/technology/ai/articles/could-nsa-quantum-warning-mean-060924021.html"
@@ -1774,10 +1681,6 @@
      {
       "t": "Priced for Perfection: 5 High-Flying Stocks That Can’t Risk an Earnings Miss",
       "u": "https://finance.yahoo.com/markets/stocks/articles/priced-perfection-5-high-flying-173736321.html"
-     },
-     {
-      "t": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally.",
-      "u": "https://www.barchart.com/story/news/9157017/palo-alto-jumped-14-as-cybersecurity-stocks-rallied-fundamentals-dont-fully-justify-the-rally"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -1825,9 +1728,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 466.61,
-    "diff_pct": 0.0,
-    "warn": false
+    "close2": 485.5,
+    "diff_pct": -3.89,
+    "warn": true
    }
   },
   {
@@ -1868,7 +1771,7 @@
     "growth": 21.7,
     "target": 183.0,
     "rec": "strong_buy",
-    "earn_days": 59,
+    "earn_days": 58,
     "news": [
      {
       "t": "Missed Turkiye Garanti Bankasi's Rally? Here's The Bet Holders Made",
@@ -1927,6 +1830,103 @@
     }
    },
    "rejim_up": false,
+   "verify": null
+  },
+  {
+   "symbol": "GC=F",
+   "bar_closed_at": "2026-12-04T23:00:00+00:00",
+   "data_fresh": true,
+   "data_issue": null,
+   "bar_policy": "sessions-v2-2026-09-09",
+   "close": 3783.3,
+   "in_buy": false,
+   "buy_low": 3294.5231,
+   "buy_high": 3412.2767,
+   "buy_src": "sr",
+   "buy_touch": 1,
+   "conf": 4,
+   "conf_flags": {
+    "yesil": true,
+    "yukari": true,
+    "hacim": true,
+    "rsi": true
+   },
+   "in_sell": false,
+   "sell_low": 4107.9876,
+   "sell_high": 4225.7412,
+   "sell_conf": 0,
+   "atr_pct": 3.11,
+   "rel_vol": 1.12,
+   "dist_atr": 3.15,
+   "score": 4.0,
+   "bars": 580,
+   "status": "BEKLE",
+   "status_text": "İki bölge arasında — net avantaj yok.",
+   "next": "İki bölge arasında — ne alım ne satış avantajı var. Bu hissede bugün yapılacak işlem yok.",
+   "co": {
+    "pe": null,
+    "margin": null,
+    "de": null,
+    "growth": null,
+    "target": null,
+    "rec": null,
+    "earn_days": null,
+    "news": [
+     {
+      "t": "Gold Prices Retreat After 3 Days Of Gains On Fed Rate Hike Fears: Peter Schiff Says ‘Buy’ Before Prices Climb Higher",
+      "u": "https://stocktwits.com/news-articles/markets/equity/gold-prices-retreat-after-3-days-of-gains-on-fed-rate-hike-fears-peter-schiff-says-buy-before-prices-climb-higher/cN5Wey4R9t8"
+     },
+     {
+      "t": "NovaGold Resources (TSX:NG) Moved, What Is Behind The Fresh Attention?",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/novagold-resources-tsx-ng-moved-042228045.html"
+     },
+     {
+      "t": "Small Caps Snapshot: Resolution Minerals, Dalaroo Metals, D3 Energy and Noble Helium",
+      "u": "https://finance.yahoo.com/video/small-caps-snapshot-resolution-minerals-034516314.html"
+     }
+    ],
+    "flabel": "Güncel oranlar",
+    "sector": null,
+    "forward_pe": null,
+    "pe_basis": "trailing",
+    "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
+    "market_context": {
+     "version": "market-v1",
+     "benchmark": null,
+     "state": "unknown",
+     "reason": "Uygun piyasa eşlemesi yok",
+     "closed_at": null,
+     "stock_above_sma200": null,
+     "relative63_pct": null,
+     "role": "context",
+     "sector_state": "unknown"
+    },
+    "financials": {
+     "version": "statements-v1",
+     "state": "missing",
+     "symbol": "GC=F",
+     "quality_eligible": null,
+     "metrics": [],
+     "facts": [],
+     "warnings": [
+      "Finansal belge doğrulaması başarısız; arşivi kontrol edin"
+     ],
+     "summary": "Finansal belge doğrulaması başarısız; arşivi kontrol edin"
+    },
+    "shadow": {
+     "version": "shadow-v1",
+     "mode": "observation",
+     "probability": null,
+     "technical": false,
+     "technical_market": false,
+     "technical_financial": false,
+     "combined": false,
+     "market_available": false,
+     "financial_available": false,
+     "rule": "Pozitif satış, net kâr, işletme nakdi, maddi duran varlık yatırımı sonrası nakit ve özkaynak; doğrulanmış finans dışı rapor ≤200 gün. Maddi olmayan yatırımlar bu nakit ölçüsünde yoktur. Deneysel seçim koşulu."
+    }
+   },
+   "rejim_up": null,
    "verify": null
   },
   {
@@ -2053,7 +2053,7 @@
     "growth": -0.4,
     "target": 63.1,
     "rec": "none",
-    "earn_days": 3,
+    "earn_days": 2,
     "news": [
      {
       "t": "Mavi Giyim Sanayi ve Ticaret AS (IST:MAVI) Q4 2025 Earnings Call Highlights: Navigating ...",
@@ -2243,7 +2243,7 @@
     "growth": 12.6,
     "target": 290.9,
     "rec": "none",
-    "earn_days": 66,
+    "earn_days": 65,
     "news": [],
     "flabel": "Güncel oranlar",
     "sector": "Real Estate",
@@ -2679,7 +2679,7 @@
     "growth": 8.5,
     "target": 443.8,
     "rec": "hold",
-    "earn_days": 58,
+    "earn_days": 57,
     "news": [
      {
       "t": "How Many Shares of Gilead Sciences, Merck or Amgen Pay $1,000 a Month in Dividends?",
@@ -2739,8 +2739,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 485.25,
-    "diff_pct": 0.02,
+    "close2": 485.0,
+    "diff_pct": 0.07,
     "warn": false
    }
   },
@@ -3120,7 +3120,7 @@
    "status_text": "Alım bölgesine 0.12 ATR kaldı — alarmını kur.",
    "next": "Fiyat 0.12 ATR daha inerse alım bölgesine girer — TradingView'da bölge tabanına alarm kur.",
    "co": {
-    "pe": 14.2,
+    "pe": 14.3,
     "margin": 7.2,
     "de": 61.8,
     "growth": 90.3,
@@ -3212,7 +3212,7 @@
     "growth": 31.5,
     "target": 50.2,
     "rec": "none",
-    "earn_days": 80,
+    "earn_days": 79,
     "news": [
      {
       "t": "APA (APA) Up 4% Since Last Earnings Report: Can It Continue?",
@@ -3272,8 +3272,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 45.34,
-    "diff_pct": 0.04,
+    "close2": 45.36,
+    "diff_pct": 0.0,
     "warn": false
    }
   },
@@ -3315,19 +3315,19 @@
     "growth": 136.5,
     "target": 1026.0,
     "rec": "buy",
-    "earn_days": 58,
+    "earn_days": 57,
     "news": [
+     {
+      "t": "3 AI Infrastructure Stocks Retail Investors May Watch as Nvidia China Pressure Grows",
+      "u": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-retail-051750684.html"
+     },
+     {
+      "t": "Inside Wall Street’s Fastest-Growing AI Hedge Fund: Value Aligned Research Advisors’ Top 5 Stock Picks",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/inside-wall-street-fastest-growing-010039137.html"
+     },
      {
       "t": "Marvell Stock Has Shed More Than $140 Billion Since June. What Went Wrong?",
       "u": "https://www.fool.com/investing/2026/12/05/marvell-stock-has-shed-more-than-usd140-billion-since-june-what-went-wrong/"
-     },
-     {
-      "t": "Jim Cramer Calls Marvell’s Lumentum Deal “One of the Worst Deals I’ve Ever Seen.” Marvell’s Own Projections Explain Why",
-      "u": "https://www.tikr.com/blog/jim-cramer-calls-marvells-lumentum-deal-one-of-the-worst-deals-ive-ever-seen-marvells-own-projections-explain-why?ref=yahoofinance&tlnk=yf-261205-85g98qjr"
-     },
-     {
-      "t": "Marvell Stocks Fall 4.85% Despite Data Center Revenue Up 75%",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/marvell-stocks-fall-4-85-182809941.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -3375,9 +3375,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 577.81,
-    "diff_pct": 0.01,
-    "warn": false
+    "close2": 562.72,
+    "diff_pct": 2.69,
+    "warn": true
    }
   },
   {
@@ -3418,19 +3418,19 @@
     "growth": 38.6,
     "target": 1491.9,
     "rec": "buy",
-    "earn_days": 59,
+    "earn_days": 58,
     "news": [
      {
-      "t": "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next?",
-      "u": "https://www.fool.com/investing/2026/12/05/eli-lilly-stock-is-near-1400-a-share-is-a-stock-split-next/"
+      "t": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
+      "u": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX"
      },
      {
-      "t": "AbbVie Is Up 143% in Five Years. Can It Keep Delivering for Income Investors?",
-      "u": "https://247wallst.com/investing/2026/12/05/abbvie-is-up-143-in-five-years-can-it-keep-delivering-for-income-investors/"
+      "t": "The Best 3 Healthcare Stocks to Buy for 2027",
+      "u": "https://www.fool.com/investing/2026/12/06/the-best-3-healthcare-stocks-to-buy-for-2027/"
      },
      {
-      "t": "Everyone Is Watching Eli Lilly’s Weight-Loss Drugs. Few Are Watching Its Dividend",
-      "u": "https://247wallst.com/investing/2026/12/05/everyone-is-watching-eli-lillys-weight-loss-drugs-few-are-watching-its-dividend/"
+      "t": "Eli Lilly Is Up 40% in a Year. Guggenheim Still Sees Room to Run to $1,553",
+      "u": "https://www.tikr.com/blog/eli-lilly-is-up-40-in-a-year-guggenheim-still-sees-room-to-run-to-1553?ref=yahoofinance&tlnk=yf-261206-vgqf6p6g"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -3478,8 +3478,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 1423.36,
-    "diff_pct": 0.05,
+    "close2": 1424.0,
+    "diff_pct": 0.0,
     "warn": false
    }
   },
@@ -3521,19 +3521,19 @@
     "growth": 50.9,
     "target": 590.1,
     "rec": "none",
-    "earn_days": 39,
+    "earn_days": 38,
     "news": [
      {
-      "t": "Lam Research Is Down 11% in a Month. TSMC’s CEO Tells Customers “I Don’t Have Any More Wafers to Share”",
-      "u": "https://www.tikr.com/blog/lam-research-is-down-11-in-a-month-tsmcs-ceo-tells-customers-i-dont-have-any-more-wafers-to-share?ref=yahoofinance&tlnk=yf-261205-5262w2j5"
+      "t": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html"
      },
      {
-      "t": "TSMC Is Down 26% From Its October High, but C.C. Wei Doesn’t Have “Any More Wafers to Share”",
-      "u": "https://www.tikr.com/blog/tsmc-is-down-26-from-its-october-high-but-c-c-wei-doesnt-have-any-more-wafers-to-share?ref=yahoofinance&tlnk=yf-261205-hqfg3gwh"
+      "t": "Asia stocks subdued amid AI, Fed rate concerns; Taiwan underperforms",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-subdued-ai-concerns-035505525.html"
      },
      {
-      "t": "Billionaire David Tepper’s Appaloosa Has Nearly 42% of Its $7.6 Billion Stock Portfolio in Just 3 Stocks",
-      "u": "https://247wallst.com/investing/2026/12/05/billionaire-david-teppers-appaloosa-has-nearly-42-of-its-7-6-billion-stock-portfolio-in-just-3-stocks/"
+      "t": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -3581,9 +3581,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 358.47,
-    "diff_pct": -0.02,
-    "warn": false
+    "close2": 350.95,
+    "diff_pct": 2.13,
+    "warn": true
    }
   },
   {
@@ -3624,19 +3624,19 @@
     "growth": 26.1,
     "target": 844.3,
     "rec": "strong_buy",
-    "earn_days": 52,
+    "earn_days": 51,
     "news": [
      {
-      "t": "Cathie Wood and 19 Other Big Funds Bought Cerebras Last Quarter. George Soros and 9 Others Sold. Who’s Right?",
-      "u": "https://www.tikr.com/blog/cathie-wood-and-19-other-big-funds-bought-cerebras-last-quarter-george-soros-and-9-others-sold-whos-right?ref=yahoofinance&tlnk=yf-261205-j9m3r7gj"
+      "t": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $5",
+      "u": "https://247wallst.com/investing/2026/12/06/i-learned-some-bad-lessons-from-him-bill-ackman-says-of-warren-buffett-keeping-tech-stocks-out-of-a-500000-portfolio-has-cost-about-556000-since-2015/"
      },
      {
-      "t": "Mark Zuckerberg, Meta give Wall Street something to consider",
-      "u": "https://www.thestreet.com/technology/mark-zuckerberg-meta-give-wall-street-something-to-consider"
+      "t": "Meta (META) Charged By EU Over Digital Services Act Scam Ads",
+      "u": "https://finance.yahoo.com/technology/ai/articles/meta-meta-charged-eu-over-200604787.html"
      },
      {
-      "t": "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
-      "u": "https://247wallst.com/investing/2026/12/05/jim-cramer-4000-in-fang-grew-to-82655-vs-19400-in-the-sp-500/"
+      "t": "Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%",
+      "u": "https://247wallst.com/investing/2026/12/06/billionaire-louis-bacons-moore-capital-opened-a-206-million-meta-stake-and-raised-its-microsoft-shares-710-9/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -3684,8 +3684,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 625.62,
-    "diff_pct": 0.01,
+    "close2": 623.91,
+    "diff_pct": 0.29,
     "warn": false
    }
   },
@@ -3727,8 +3727,12 @@
     "growth": 32.6,
     "target": 184.8,
     "rec": "buy",
-    "earn_days": 54,
+    "earn_days": 53,
     "news": [
+     {
+      "t": "How Retirees Can Turn $250,000 Into Passive Income With These 4 Dividend Stocks",
+      "u": "https://247wallst.com/investing/2026/12/06/how-retirees-can-turn-250000-into-passive-income-with-these-4-dividend-stocks/"
+     },
      {
       "t": "How Many Shares of Chevron, Exxon or National Fuel Gas Pay $1,000 a Month in Dividends?",
       "u": "https://www.tikr.com/blog/how-many-shares-of-chevron-exxon-or-national-fuel-gas-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261205-c6pgrw8x"
@@ -3736,10 +3740,6 @@
      {
       "t": "Skip the Stock Picking: $90,000 Across These 3 Dividend ETFs Pays More Than $2,500 a Year",
       "u": "https://247wallst.com/investing/2026/12/05/skip-the-stock-picking-90000-across-these-3-dividend-etfs-pays-more-than-2500-a-year/"
-     },
-     {
-      "t": "Want $3,700 In Passive Income? Invest $25,000 In Each of These 4 Global Oil Stocks",
-      "u": "https://247wallst.com/investing/2026/12/05/want-3700-in-passive-income-invest-25000-in-each-of-these-4-global-oil-stocks/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -3787,8 +3787,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 162.27,
-    "diff_pct": 0.02,
+    "close2": 162.76,
+    "diff_pct": -0.28,
     "warn": false
    }
   },
@@ -3830,19 +3830,19 @@
     "growth": 11.3,
     "target": 660.9,
     "rec": "buy",
-    "earn_days": 51,
+    "earn_days": 50,
     "news": [
      {
-      "t": "Musk Calls “a $2 Trillion Budget Deficit” Every Year “Pretty Significant.” Interest Now Tops Defense Spending",
-      "u": "https://www.tikr.com/blog/musk-calls-a-2-trillion-budget-deficit-every-year-pretty-significant-interest-now-tops-defense-spending?ref=yahoofinance&tlnk=yf-261205-hm35f4qh"
+      "t": "Iceye Bids to Buy Avio: Is This How Europe Finally Catches Up to SpaceX?",
+      "u": "https://www.fool.com/investing/2026/12/06/iceye-bids-to-buy-avio-is-this-how-europe-finally-catches-up-to-spacex/"
      },
      {
-      "t": "Trump Keeps Pushing a $1.5 Trillion Defense Budget. Here Are the Defense Stocks to Watch",
-      "u": "https://247wallst.com/investing/2026/12/05/trump-keeps-pushing-a-1-5-trillion-defense-budget-here-are-the-defense-stocks-to-watch/"
+      "t": "With ULA and Blue Origin Grounded, Can Europe Save Amazon's LEO Satellite Plans?",
+      "u": "https://www.fool.com/investing/2026/12/06/ula-and-blue-origin-grounded-can-europe-save-amazon-leo-satellite-plans/"
      },
      {
-      "t": "Lockheed Martin, Amentum Landed Multi-Billion-Dollar Contracts This Week, But One Stock Outshone Them – A Look At The Latest Defense Deals",
-      "u": "https://stocktwits.com/news-articles/markets/equity/lockheed-martin-amentum-landed-multi-billion-dollar-contracts-this-week-but-one-stock-outshone-them-a-look-at-the-latest-defense-deals/cN5JnzlR9s8"
+      "t": "Trump’s Pentagon Eases Its Ban on Chinese Critical Minerals for Defense Contractors. Bad News for MP Materials",
+      "u": "https://www.tikr.com/blog/trumps-pentagon-eases-its-ban-on-chinese-critical-minerals-for-defense-contractors-bad-news-for-mp-materials?ref=yahoofinance&tlnk=yf-261206-mwmf7wm6"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -3890,8 +3890,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 627.28,
-    "diff_pct": -0.03,
+    "close2": 624.61,
+    "diff_pct": 0.4,
     "warn": false
    }
   },
@@ -3933,19 +3933,19 @@
     "growth": 29.6,
     "target": 236.2,
     "rec": "strong_buy",
-    "earn_days": 8,
+    "earn_days": 7,
     "news": [
      {
-      "t": "Apple, Google and Microsoft issue a rare warning on encryption",
-      "u": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption"
+      "t": "Investors hope Broadcom earnings can right markets",
+      "u": "https://www.thestreet.com/investing/broadcom-faces-a-big-ask-from-investors"
      },
      {
-      "t": "‘One of the Worst Decisions in Business History,’ Says ‘Big Short’ Investor Steve Eisman of What Oracle’s Bet on OpenAI Could Prove to Be. T",
-      "u": "https://247wallst.com/investing/2026/12/05/one-of-the-worst-decisions-in-business-history-says-big-short-investor-steve-eisman-of-what-oracles-bet-on-openai-could-prove-to-be-the-stock-just-closed-below-100-for-the-first-time-sinc/"
+      "t": "ORCL Dips To Over 3-Year Low: Debt Fears Rise Ahead Of Q2 Results As OpenAI Growth Concerns Rattle Investors",
+      "u": "https://stocktwits.com/news-articles/markets/equity/orcl-dips-to-over-3-year-low-debt-fears-rise-ahead-of-q2-results-as-open-ai-growth-concerns-rattle-investors/cN5WRvSR9ta"
      },
      {
-      "t": "Bank of America Stock And 2 Other Undervalued Stocks",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/bank-america-stock-2-other-231056494.html"
+      "t": "3 Growth Stocks With Revenue Growth Up To 26%",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/3-growth-stocks-revenue-growth-001401235.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -3993,8 +3993,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 97.46,
-    "diff_pct": 0.06,
+    "close2": 97.04,
+    "diff_pct": 0.49,
     "warn": false
    }
   },
@@ -4094,8 +4094,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 60.56,
-    "diff_pct": 0.02,
+    "close2": 60.17,
+    "diff_pct": 0.66,
     "warn": false
    }
   },
@@ -4137,7 +4137,7 @@
     "growth": 35.1,
     "target": 468.6,
     "rec": "none",
-    "earn_days": 79,
+    "earn_days": 78,
     "news": [],
     "flabel": "Güncel oranlar",
     "sector": "Industrials",
@@ -4223,7 +4223,7 @@
     "growth": 65.7,
     "target": 379.2,
     "rec": "buy",
-    "earn_days": 68,
+    "earn_days": 67,
     "news": [
      {
       "t": "Tupras-Turkiye Petrol Rafineleri AS (IST:TUPRS) (Q2 2026) Earnings Call Highlights: Record ...",
@@ -4314,7 +4314,7 @@
     "growth": 15.3,
     "target": 325.6,
     "rec": "strong_buy",
-    "earn_days": 67,
+    "earn_days": 66,
     "news": [
      {
       "t": "S&P joins Fitch in downgrading Turkish white goods maker Arcelik on “ongoing challenges”",
@@ -4413,7 +4413,7 @@
     "growth": 34.6,
     "target": 42.6,
     "rec": "hold",
-    "earn_days": 72,
+    "earn_days": 71,
     "news": [],
     "flabel": "Güncel oranlar",
     "sector": "Basic Materials",
@@ -4591,16 +4591,16 @@
     "earn_days": null,
     "news": [
      {
-      "t": "Jim Cramer Says Put Half Your Savings in Index Funds as a Hedge Against Your Own Mistakes",
-      "u": "https://247wallst.com/investing/2026/12/05/jim-cramer-says-put-half-your-savings-in-index-funds-as-a-hedge-against-your-own-mistakes/"
+      "t": "Stock Market: Will S&P 500 Open Up or Down Today?",
+      "u": "https://www.benzinga.com/markets/prediction-markets/26/12/63903538/stock-market-will-sp-500-open-up-or-down-today-89?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral"
      },
      {
-      "t": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI",
-      "u": "https://247wallst.com/investing/2026/12/05/a-government-shutdown-could-hit-dec-11-the-same-week-as-the-fed-decision-and-cpi/"
+      "t": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
+      "u": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX"
      },
      {
-      "t": "If You Had Invested $10,000 in Tesla Instead of an S&P 500 ETF, How Much Would You Have Today?",
-      "u": "https://247wallst.com/investing/2026/12/05/if-you-had-invested-10000-in-tesla-instead-of-an-sp-500-etf-how-much-would-you-have-today/"
+      "t": "They Move $800,000 Into a Medicaid Trust at the Market’s October Peak. Stocks Fall 11.6%, but if He Needs a Nursing Home Within Five Years, ",
+      "u": "https://247wallst.com/personal-finance/2026/12/06/they-move-800000-into-a-medicaid-trust-at-the-markets-october-peak-stocks-fall-11-6-but-if-he-needs-a-nursing-home-within-five-years-medicaids-penalty-runs-on-the-full-800000/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -4646,107 +4646,10 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 728.14,
-    "diff_pct": -0.01,
+    "close2": 726.812,
+    "diff_pct": 0.17,
     "warn": false
    }
-  },
-  {
-   "symbol": "GC=F",
-   "bar_closed_at": "2026-12-04T23:00:00+00:00",
-   "data_fresh": true,
-   "data_issue": null,
-   "bar_policy": "sessions-v2-2026-09-09",
-   "close": 3783.3,
-   "in_buy": false,
-   "buy_low": 3294.5231,
-   "buy_high": 3412.2767,
-   "buy_src": "sr",
-   "buy_touch": 1,
-   "conf": 3,
-   "conf_flags": {
-    "yesil": true,
-    "yukari": true,
-    "hacim": false,
-    "rsi": true
-   },
-   "in_sell": false,
-   "sell_low": 4107.9876,
-   "sell_high": 4225.7412,
-   "sell_conf": 0,
-   "atr_pct": 3.11,
-   "rel_vol": 0.99,
-   "dist_atr": 3.15,
-   "score": 3.0,
-   "bars": 580,
-   "status": "BEKLE",
-   "status_text": "İki bölge arasında — net avantaj yok.",
-   "next": "İki bölge arasında — ne alım ne satış avantajı var. Bu hissede bugün yapılacak işlem yok.",
-   "co": {
-    "pe": null,
-    "margin": null,
-    "de": null,
-    "growth": null,
-    "target": null,
-    "rec": null,
-    "earn_days": null,
-    "news": [
-     {
-      "t": "Kinross Gold (TSX:K) Raised Dividends And Expanded Share Buybacks",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/kinross-gold-tsx-k-raised-031457524.html"
-     },
-     {
-      "t": "3 Gold Stocks To Watch In December 2026",
-      "u": "https://finance.yahoo.com/markets/commodities/articles/3-gold-stocks-watch-december-020954259.html"
-     },
-     {
-      "t": "Alkane Resources And 2 Australian Penny Stocks To Own",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/alkane-resources-2-australian-penny-001547042.html"
-     }
-    ],
-    "flabel": "Güncel oranlar",
-    "sector": null,
-    "forward_pe": null,
-    "pe_basis": "trailing",
-    "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
-    "market_context": {
-     "version": "market-v1",
-     "benchmark": null,
-     "state": "unknown",
-     "reason": "Uygun piyasa eşlemesi yok",
-     "closed_at": null,
-     "stock_above_sma200": null,
-     "relative63_pct": null,
-     "role": "context",
-     "sector_state": "unknown"
-    },
-    "financials": {
-     "version": "statements-v1",
-     "state": "missing",
-     "symbol": "GC=F",
-     "quality_eligible": null,
-     "metrics": [],
-     "facts": [],
-     "warnings": [
-      "Finansal belge doğrulaması başarısız; arşivi kontrol edin"
-     ],
-     "summary": "Finansal belge doğrulaması başarısız; arşivi kontrol edin"
-    },
-    "shadow": {
-     "version": "shadow-v1",
-     "mode": "observation",
-     "probability": null,
-     "technical": false,
-     "technical_market": false,
-     "technical_financial": false,
-     "combined": false,
-     "market_available": false,
-     "financial_available": false,
-     "rule": "Pozitif satış, net kâr, işletme nakdi, maddi duran varlık yatırımı sonrası nakit ve özkaynak; doğrulanmış finans dışı rapor ≤200 gün. Maddi olmayan yatırımlar bu nakit ölçüsünde yoktur. Deneysel seçim koşulu."
-    }
-   },
-   "rejim_up": null,
-   "verify": null
   },
   {
    "symbol": "ENKAI.IS",
@@ -4784,9 +4687,9 @@
     "margin": 16.6,
     "de": 1.8,
     "growth": -14.1,
-    "target": 117.5,
+    "target": 117.7,
     "rec": "none",
-    "earn_days": 87,
+    "earn_days": 86,
     "news": [
      {
       "t": "Middle Eastern Dividend Stocks To Watch In May 2026",
@@ -4963,7 +4866,7 @@
     "growth": -0.6,
     "target": 26.1,
     "rec": "buy",
-    "earn_days": 88,
+    "earn_days": 87,
     "news": [
      {
       "t": "Anadolu Efes Biracilik ve Malt Sanayi AS (AEBZY) (Q2 2026) Earnings Call Highlights: Soft Drink ...",
@@ -5325,7 +5228,7 @@
     "growth": 11.0,
     "target": 19.7,
     "rec": "none",
-    "earn_days": 88,
+    "earn_days": 87,
     "news": [
      {
       "t": "Technip Energies (ENXTPA:TE) Stock Looks Fully Priced Despite Fresh Türkiye Contract News",
@@ -5416,7 +5319,7 @@
     "growth": 37.7,
     "target": 232.2,
     "rec": "buy",
-    "earn_days": 88,
+    "earn_days": 87,
     "news": [],
     "flabel": "Güncel oranlar",
     "sector": "Industrials",
@@ -5502,8 +5405,12 @@
     "growth": 28.9,
     "target": 215.0,
     "rec": "buy",
-    "earn_days": 53,
+    "earn_days": 52,
     "news": [
+     {
+      "t": "KLA Sees 2027 Growth Outpacing Chip Equipment Market as Backlog Builds",
+      "u": "https://www.marketbeat.com/instant-alerts/event-kla-sees-2027-growth-outpacing-chip-equipment-market-as-backlog-builds-2026-12-06/?utm_source=yahoofinance&utm_medium=yahoofinance"
+     },
      {
       "t": "3 AI Memory Stocks to Watch After the Solidigm NAND Project Cancellation",
       "u": "https://finance.yahoo.com/markets/stocks/articles/3-ai-memory-stocks-watch-131124302.html"
@@ -5511,10 +5418,6 @@
      {
       "t": "KLA (KLAC) Heads To UBS Conference, Is The Stock Cheap Or Expensive?",
       "u": "https://finance.yahoo.com/markets/stocks/articles/kla-klac-heads-ubs-conference-161107741.html"
-     },
-     {
-      "t": "SiTime (SITM) Up 33.1% Since Last Earnings Report: Can It Continue?",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/sitime-sitm-33-1-since-153013788.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -5562,8 +5465,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 145.67,
-    "diff_pct": -0.01,
+    "close2": 143.0,
+    "diff_pct": 1.85,
     "warn": false
    }
   },
@@ -5605,7 +5508,7 @@
     "growth": 20.5,
     "target": 153.4,
     "rec": "strong_buy",
-    "earn_days": 52,
+    "earn_days": 51,
     "news": [
      {
       "t": "5 Most Popular Cloud Computing Stocks Among Hedge Funds Heading into 2027",
@@ -5665,8 +5568,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 84.46,
-    "diff_pct": 0.0,
+    "close2": 85.0,
+    "diff_pct": -0.64,
     "warn": false
    }
   },
@@ -5708,19 +5611,19 @@
     "growth": 377.9,
     "target": 236.0,
     "rec": "strong_buy",
-    "earn_days": 66,
+    "earn_days": 65,
     "news": [
      {
-      "t": "Cameron Dawson Says Micron’s Margins “Fall a Lot” in a Downturn. Analysts Already Pencil In a 22-Point Drop",
-      "u": "https://www.tikr.com/blog/cameron-dawson-says-microns-margins-fall-a-lot-in-a-downturn-analysts-already-pencil-in-a-22-point-drop?ref=yahoofinance&tlnk=yf-261205-rrj2hf7v"
+      "t": "SanDisk Corp. (SNDK) is One of the 10 Stocks That Will Make You Rich in 2027",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/sandisk-corp-sndk-one-10-005455099.html"
      },
      {
-      "t": "Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?",
-      "u": "https://247wallst.com/investing/2026/12/05/micron-is-down-11-in-a-month-goldman-sachs-just-upgraded-it-to-buy-with-a-1100-target-can-mu-get-back-to-800/"
+      "t": "Is Sandisk Stock a Buy Right Now?",
+      "u": "https://www.fool.com/investing/2026/12/06/is-sandisk-stock-a-buy-right-now/"
      },
      {
-      "t": "Here's What a $10,000 Investment in Sandisk (SNDK) Stock -- Which Recently Split 8 for 1 -- Could Be Worth in 2027, 2030, and 2035",
-      "u": "https://www.fool.com/investing/2026/12/05/here-s-what-a-usd10-000-investment-in-sandisk-sndk-stock-which-recently-split-8-for-1-could-be-worth-in-2027-2030-and-2035/"
+      "t": "Sandisk Sees Robust AI Demand as Hyperscaler Deals Support 80% Gross Margins",
+      "u": "https://www.marketbeat.com/instant-alerts/event-sandisk-sees-robust-ai-demand-as-hyperscaler-deals-support-80-gross-margins-2026-12-06/?utm_source=yahoofinance&utm_medium=yahoofinance"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -5768,9 +5671,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 102.5,
-    "diff_pct": -0.04,
-    "warn": false
+    "close2": 99.55,
+    "diff_pct": 2.92,
+    "warn": true
    }
   },
   {
@@ -5986,7 +5889,7 @@
    "status_text": "Alım bölgesine 0.05 ATR kaldı — alarmını kur.",
    "next": "Fiyat 0.05 ATR daha inerse alım bölgesine girer — TradingView'da bölge tabanına alarm kur.",
    "co": {
-    "pe": 18.7,
+    "pe": 19.2,
     "margin": 24.4,
     "de": 9.5,
     "growth": 26.0,
@@ -6164,7 +6067,7 @@
     "growth": 29.2,
     "target": 47.6,
     "rec": "strong_buy",
-    "earn_days": 53,
+    "earn_days": 52,
     "news": [
      {
       "t": "Allegro MicroSystems (ALGM): Auto Demand Concerns Offer Attractive Entry Point",
@@ -6224,9 +6127,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 30.65,
-    "diff_pct": 0.03,
-    "warn": false
+    "close2": 30.05,
+    "diff_pct": 2.03,
+    "warn": true
    }
   },
   {
@@ -6267,8 +6170,12 @@
     "growth": -0.3,
     "target": 136.7,
     "rec": "none",
-    "earn_days": 58,
+    "earn_days": 57,
     "news": [
+     {
+      "t": "Cirrus Logic's 2027 Outlook: Diversification Into High-Performance Mixed-Signal Applications",
+      "u": "https://www.fool.com/coverage/moneyball/2026/12/06/cirrus-logic-s-2027-outlook-diversification-into-high-performance-mixed-signal-applications/"
+     },
      {
       "t": "Cirrus Logic: 3 Key Takeaways for Long-Term Investors",
       "u": "https://www.fool.com/earnings/takeaways/2026/12/05/cirrus-logic-3-key-takeaways-for-long-term-investors/"
@@ -6276,10 +6183,6 @@
      {
       "t": "Is Cirrus Logic (CRUS) Trading At A Discount To Its Cash Flow?",
       "u": "https://finance.yahoo.com/markets/stocks/articles/cirrus-logic-crus-trading-discount-221006897.html"
-     },
-     {
-      "t": "Why Is Cirrus Logic (CRUS) Up 5.2% Since Last Earnings Report?",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/why-cirrus-logic-crus-5-153032592.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -6327,8 +6230,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 112.01,
-    "diff_pct": -0.02,
+    "close2": 112.11,
+    "diff_pct": -0.11,
     "warn": false
    }
   },
@@ -6370,7 +6273,7 @@
     "growth": 118.3,
     "target": 156.2,
     "rec": "strong_buy",
-    "earn_days": 64,
+    "earn_days": 63,
     "news": [
      {
       "t": "Unveiling December 2026s Premier AI Infrastructure Stocks",
@@ -6430,8 +6333,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 143.91,
-    "diff_pct": 0.08,
+    "close2": 143.45,
+    "diff_pct": 0.4,
     "warn": false
    }
   },
@@ -6473,7 +6376,7 @@
     "growth": 67.7,
     "target": 85.6,
     "rec": "buy",
-    "earn_days": 30,
+    "earn_days": 29,
     "news": [
      {
       "t": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
@@ -6533,9 +6436,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 43.8,
-    "diff_pct": 0.0,
-    "warn": false
+    "close2": 42.55,
+    "diff_pct": 2.94,
+    "warn": true
    }
   },
   {
@@ -6570,7 +6473,7 @@
    "status_text": "Satış bölgesinde — zayıflama teyidi henüz yok.",
    "next": "Tepe bölgesinde ama düşüş kanıtı yok — elindeyse kâr koruma planla, yoksa uzak dur.",
    "co": {
-    "pe": 10.5,
+    "pe": 10.6,
     "margin": 12.0,
     "de": 28.8,
     "growth": 17.7,
@@ -6580,7 +6483,7 @@
     "news": [],
     "flabel": "Güncel oranlar",
     "sector": "Basic Materials",
-    "forward_pe": 823.6,
+    "forward_pe": 825.7,
     "pe_basis": "trailing",
     "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
     "market_context": {
@@ -6662,8 +6565,12 @@
     "growth": 95.9,
     "target": 223.1,
     "rec": "buy",
-    "earn_days": 57,
+    "earn_days": 56,
     "news": [
+     {
+      "t": "AEVEX Heads These 3 Top Growth Stocks To Watch",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/aevex-heads-3-top-growth-100634843.html"
+     },
      {
       "t": "Here's What Would Get Me off the Sidelines on Palantir Stock",
       "u": "https://www.fool.com/investing/2026/12/05/here-s-what-would-get-me-off-the-sidelines-on-palantir-stock/"
@@ -6671,10 +6578,6 @@
      {
       "t": "Priced for Perfection: 5 High-Flying Stocks That Can’t Risk an Earnings Miss",
       "u": "https://finance.yahoo.com/markets/stocks/articles/priced-perfection-5-high-flying-173736321.html"
-     },
-     {
-      "t": "Palantir Technologies (PLTR) Was Targeted By Foreign Espionage",
-      "u": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-targeted-foreign-051220640.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -6722,8 +6625,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 177.82,
-    "diff_pct": 0.06,
+    "close2": 177.11,
+    "diff_pct": 0.46,
     "warn": false
    }
   },
@@ -6765,7 +6668,7 @@
     "growth": 11.8,
     "target": 595.8,
     "rec": "buy",
-    "earn_days": 67,
+    "earn_days": 66,
     "news": [
      {
       "t": "Vertex Pharmaceuticals CEO Addresses Povetacicept Review Delay, Sees Major IgAN Opportunity",
@@ -6825,8 +6728,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 547.27,
-    "diff_pct": 0.01,
+    "close2": 542.3,
+    "diff_pct": 0.93,
     "warn": false
    }
   },
@@ -6868,19 +6771,19 @@
     "growth": 45.4,
     "target": 337.9,
     "rec": "buy",
-    "earn_days": 80,
+    "earn_days": 79,
     "news": [
      {
-      "t": "Constellation’s Google Deal Is Large. The First Added Power Is Still Years Away",
-      "u": "https://finance.yahoo.com/energy/articles/constellation-google-deal-large-first-004510213.html"
+      "t": "George Soros, Cathie Wood and Another Famous Investor Own Cameco. Here’s Who Bought Recently",
+      "u": "https://www.tikr.com/blog/george-soros-cathie-wood-and-another-famous-investor-own-cameco-heres-who-bought-recently?ref=yahoofinance&tlnk=yf-261206-frxg5vwr"
      },
      {
-      "t": "Oklo vs. Constellation: Build New Reactors or Own Existing Ones? Which Nuclear Bet Is Safer?",
-      "u": "https://www.fool.com/investing/2026/12/05/oklo-vs-constellation-build-new-reactors-or-own-existing-ones-which-nuclear-bet-is-safer/"
+      "t": "Bloom Energy vs. Constellation Energy: Which Energy Stock Is a Better Buy?",
+      "u": "https://www.fool.com/coverage/better-buy/2026/12/06/bloom-energy-vs-constellation-energy-which-energy-stock-is-a-better-buy/"
      },
      {
-      "t": "How Tariffs Could Reprice Vistra Stock And Other U.S. Utility Names",
-      "u": "https://finance.yahoo.com/economy/policy/articles/tariffs-could-reprice-vistra-stock-210914021.html"
+      "t": "BMO Cut Its Vistra Target to $190 From $196. It Still Sees 47% Upside",
+      "u": "https://www.tikr.com/blog/bmo-cut-its-vistra-target-to-190-from-196-it-still-sees-47-upside?ref=yahoofinance&tlnk=yf-261206-8hrx6rj5"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -6928,8 +6831,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 248.05,
-    "diff_pct": 0.0,
+    "close2": 244.65,
+    "diff_pct": 1.39,
     "warn": false
    }
   },
@@ -6969,10 +6872,14 @@
     "margin": -17.2,
     "de": 486.3,
     "growth": 43.1,
-    "target": 429.5,
+    "target": 429.4,
     "rec": "strong_buy",
-    "earn_days": 80,
+    "earn_days": 79,
     "news": [
+     {
+      "t": "3 Growth Stocks With Revenue Growth Up To 26%",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/3-growth-stocks-revenue-growth-001401235.html"
+     },
      {
       "t": "George Soros and 16 Other Big Funds Bought Celestica Last Quarter, While 6 Sold. Who’s Right?",
       "u": "https://www.tikr.com/blog/george-soros-and-16-other-big-funds-bought-celestica-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261206-mcgqg5m4"
@@ -6980,15 +6887,11 @@
      {
       "t": "Microsoft (MSFT) Deepens AI Tie With Multiyear Azure Commitment",
       "u": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-deepens-ai-tie-210829951.html"
-     },
-     {
-      "t": "Snowflake Stock Is on Track to Crush the S&P 500 in 2026, but Is It Still a Buy for 2027? The Answer Might Surprise You.",
-      "u": "https://www.fool.com/investing/2026/12/05/snowflake-stock-track-crush-the-s-and-p-500-2026-buy-2027-answer-surprise-you/"
      }
     ],
     "flabel": "Güncel oranlar",
     "sector": "Technology",
-    "forward_pe": 93.4,
+    "forward_pe": 93.5,
     "pe_basis": "trailing",
     "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
     "market_context": {
@@ -7031,8 +6934,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 293.04,
-    "diff_pct": 0.05,
+    "close2": 291.26,
+    "diff_pct": 0.66,
     "warn": false
    }
   },
@@ -7074,19 +6977,19 @@
     "growth": 13.2,
     "target": 456.2,
     "rec": "strong_buy",
-    "earn_days": 51,
+    "earn_days": 50,
     "news": [
      {
-      "t": "Chainalysis Says Generational Shift Could Add $508 Trillion to Annual Stablecoin Volume by 2035",
-      "u": "https://www.ccn.com/news/crypto/chainalysis-stablecoin-volume-508-trillion-2035/"
+      "t": "Is Your Debit Card Safe From Fraud? Thieves Charged $30K to Dave Ramsey's Wife's Card. He Lost $0",
+      "u": "https://finance.yahoo.com/markets/articles/debit-card-safe-fraud-thieves-044505743.html"
      },
      {
-      "t": "Visa CFO: Trust Is “the Unlock” for Agentic Commerce. The Stock Is Already Up 23% This Year",
-      "u": "https://www.tikr.com/blog/visa-cfo-trust-is-the-unlock-for-agentic-commerce-the-stock-is-already-up-23-this-year?ref=yahoofinance&tlnk=yf-261205-hx6xf725"
+      "t": "Visa (V): A Payments Compounder Adapting to Stablecoins",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/visa-v-payments-compounder-adapting-155056355.html"
      },
      {
-      "t": "Mastercard vs. Visa: Which Payment Network Stock Is a Better Buy for 2027?",
-      "u": "https://www.fool.com/coverage/better-buy/2026/12/04/mastercard-vs-visa-which-payment-network-stock-is-a-better-buy-for-2027/"
+      "t": "Visa and ADP Both Raised Their Dividends by Double Digits Heading Into 2027",
+      "u": "https://247wallst.com/investing/2026/12/06/visa-and-adp-both-raised-their-dividends-by-double-digits-heading-into-2027/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -7134,8 +7037,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 430.865,
-    "diff_pct": 0.02,
+    "close2": 430.99,
+    "diff_pct": -0.0,
     "warn": false
    }
   },
@@ -7177,8 +7080,12 @@
     "growth": 11.8,
     "target": 84.5,
     "rec": "buy",
-    "earn_days": 44,
+    "earn_days": 43,
     "news": [
+     {
+      "t": "Netflix Is Down 36% This Year and Looks Cheap. Is a $2.8 Billion One-Time Fee Hiding the Real Picture?",
+      "u": "https://247wallst.com/investing/2026/12/06/netflix-is-down-36-this-year-and-looks-cheap-is-a-2-8-billion-one-time-fee-hiding-the-real-picture/"
+     },
      {
       "t": "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
       "u": "https://247wallst.com/investing/2026/12/05/jim-cramer-4000-in-fang-grew-to-82655-vs-19400-in-the-sp-500/"
@@ -7186,10 +7093,6 @@
      {
       "t": "Netflix appears to have a movie night problem as YouTube surges",
       "u": "https://www.thestreet.com/investing/netflix-movie-night-problem-bofa-warner-bros-hire-youtube"
-     },
-     {
-      "t": "Netflix Stock’s P/E Is 17. Its 13-Year Median Is 55. Time to Buy the Dip?",
-      "u": "https://247wallst.com/investing/2026/12/05/netflix-stocks-p-e-is-17-its-13-year-median-is-55-time-to-buy-the-dip/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -7237,8 +7140,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 57.98,
-    "diff_pct": 0.0,
+    "close2": 57.99,
+    "diff_pct": -0.02,
     "warn": false
    }
   },
@@ -7280,19 +7183,19 @@
     "growth": 6.7,
     "target": 638.2,
     "rec": "buy",
-    "earn_days": 51,
+    "earn_days": 50,
     "news": [
+     {
+      "t": "Northrop Grumman expands Apopka site with $70 million microchip investment",
+      "u": "https://www.orlandosentinel.com/2026/12/06/northrop-grumman-expands-apopka-site-with-70-million-microchip-investment/"
+     },
+     {
+      "t": "Northrop Grumman's New Space Rocket Still Not Ready for Primetime -- So It's Asking SpaceX for Help",
+      "u": "https://www.fool.com/investing/2026/12/06/northrop-grumman-s-new-space-rocket-still-not-ready-for-primetime-so-it-s-asking-spacex-for-help/"
+     },
      {
       "t": "Is Earnings Beat Altering The Investment Case For Northrop Grumman Stock (NOC)?",
       "u": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-altering-investment-case-031409294.html"
-     },
-     {
-      "t": "Musk Calls “a $2 Trillion Budget Deficit” Every Year “Pretty Significant.” Interest Now Tops Defense Spending",
-      "u": "https://www.tikr.com/blog/musk-calls-a-2-trillion-budget-deficit-every-year-pretty-significant-interest-now-tops-defense-spending?ref=yahoofinance&tlnk=yf-261205-hm35f4qh"
-     },
-     {
-      "t": "Lockheed Martin Stock Rises 4.1% in a Month: Buy Now or Wait for a Dip?",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-stock-rises-4-151700955.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -7340,8 +7243,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 586.5,
-    "diff_pct": 0.05,
+    "close2": 595.35,
+    "diff_pct": -1.44,
     "warn": false
    }
   },
@@ -7383,7 +7286,7 @@
     "growth": 11.1,
     "target": 227.9,
     "rec": "buy",
-    "earn_days": 51,
+    "earn_days": 50,
     "news": [
      {
       "t": "Trump Keeps Pushing a $1.5 Trillion Defense Budget. Here Are the Defense Stocks to Watch",
@@ -7443,8 +7346,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 206.26,
-    "diff_pct": 0.0,
+    "close2": 205.93,
+    "diff_pct": 0.16,
     "warn": false
    }
   },
@@ -7486,19 +7389,19 @@
     "growth": 5.2,
     "target": 136.8,
     "rec": "buy",
-    "earn_days": 74,
+    "earn_days": 73,
     "news": [
      {
-      "t": "Kimberly-Clark vs. Starbucks: Which Stock Is a Better Buy for 2027?",
-      "u": "https://www.fool.com/coverage/better-buy/2026/12/05/kimberly-clark-vs-starbucks-which-stock-is-a-better-buy-for-2027/"
+      "t": "Walmart (WMT) Resets Flipkart Pay And Hands Rohit Bhagat The CEO Role",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-resets-flipkart-pay-020735750.html"
      },
      {
-      "t": "Price Check: Milk and cereal at Walmart, Publix, Kroger, more",
-      "u": "https://www.thestreet.com/retail/price-check-milk-and-cereal-at-walmart-publix-kroger-more"
+      "t": "Walmart (WMT) Stock Looks Reasonable Despite Fresh Automation Deal News",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-stock-looks-reasonable-010717911.html"
      },
      {
-      "t": "Celsius vs. On: Which Stock Is a Better Buy for 2027?",
-      "u": "https://www.fool.com/coverage/better-buy/2026/12/05/celsius-vs-on-which-stock-is-a-better-buy-for-2027/"
+      "t": "Dollar General bets big on $1 items",
+      "u": "https://www.thestreet.com/retail/dollar-general-leans-into-something-walmart-doesnt-offer"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -7546,8 +7449,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 126.73,
-    "diff_pct": 0.02,
+    "close2": 127.09,
+    "diff_pct": -0.26,
     "warn": false
    }
   },
@@ -7589,7 +7492,7 @@
     "growth": -5.0,
     "target": 130.3,
     "rec": "buy",
-    "earn_days": 64,
+    "earn_days": 63,
     "news": [
      {
       "t": "Ford Otomotiv Sanayi AS (FOVSY) (Q2 2026) Earnings Call Highlights: Navigating Inflation ...",
@@ -7772,7 +7675,7 @@
     "growth": 19.5,
     "target": 89.7,
     "rec": "buy",
-    "earn_days": 58,
+    "earn_days": 57,
     "news": [
      {
       "t": "Turkey’s Halkbank state lender obtains first foreign syndicated loan in 10 years after conclusion of Iran sanctions case",
@@ -7871,7 +7774,7 @@
     "growth": 10.7,
     "target": 46.3,
     "rec": "buy",
-    "earn_days": 60,
+    "earn_days": 59,
     "news": [
      {
       "t": "3 Turkish Bank Stocks Exposed To Corporate Liquidity Stress",
@@ -7968,7 +7871,7 @@
     "margin": 9.5,
     "de": 4.3,
     "growth": 1.5,
-    "target": 52.0,
+    "target": 52.1,
     "rec": "none",
     "earn_days": null,
     "news": [],
@@ -8361,8 +8264,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 33.9973,
-    "diff_pct": -0.02,
+    "close2": 33.99,
+    "diff_pct": 0.0,
     "warn": false
    }
   },
@@ -8464,8 +8367,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 22.47,
-    "diff_pct": 0.04,
+    "close2": 22.7012,
+    "diff_pct": -0.97,
     "warn": false
    }
   },
@@ -8554,8 +8457,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 45.405,
-    "diff_pct": 0.06,
+    "close2": 45.45,
+    "diff_pct": -0.04,
     "warn": false
    }
   },
@@ -8657,8 +8560,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 48.21,
-    "diff_pct": 0.0,
+    "close2": 49.18,
+    "diff_pct": -1.97,
     "warn": false
    }
   },
@@ -8747,8 +8650,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 55.11,
-    "diff_pct": -0.16,
+    "close2": 55.0196,
+    "diff_pct": 0.0,
     "warn": false
    }
   },
@@ -8790,19 +8693,19 @@
     "growth": 53.1,
     "target": 553.6,
     "rec": "strong_buy",
-    "earn_days": 67,
+    "earn_days": 66,
     "news": [
      {
-      "t": "Lam Research Is Down 11% in a Month. TSMC’s CEO Tells Customers “I Don’t Have Any More Wafers to Share”",
-      "u": "https://www.tikr.com/blog/lam-research-is-down-11-in-a-month-tsmcs-ceo-tells-customers-i-dont-have-any-more-wafers-to-share?ref=yahoofinance&tlnk=yf-261205-5262w2j5"
+      "t": "Over Half of ASML’s Low-NA EUV Orders “Now Come From DRAM,” per SemiAnalysis. That Ties ASML to Memory",
+      "u": "https://www.tikr.com/blog/over-half-of-asmls-low-na-euv-orders-now-come-from-dram-per-semianalysis-that-ties-asml-to-memory?ref=yahoofinance&tlnk=yf-261206-33g2q24g"
      },
      {
-      "t": "Applied Materials Is Up 20% in a Year. Stacy Rasgon Says Investors Price In “a Peak Capex Probably in 2027”",
-      "u": "https://www.tikr.com/blog/applied-materials-is-up-20-in-a-year-stacy-rasgon-says-investors-price-in-a-peak-capex-probably-in-2027?ref=yahoofinance&tlnk=yf-261205-42pjqhxq"
+      "t": "An Extra Week Complicates the Growth Picture for Jim Cramer’s Applied Materials Pick",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/extra-week-complicates-growth-picture-155616909.html"
      },
      {
-      "t": "3 US AI Infrastructure Stocks for a Cooling Labor Market Watchlist",
-      "u": "https://finance.yahoo.com/technology/ai/articles/3-us-ai-infrastructure-stocks-191544404.html"
+      "t": "8 Big Funds Bought Williams Companies Last Quarter, While 7 Sold. Who’s Right?",
+      "u": "https://www.tikr.com/blog/8-big-funds-bought-williams-companies-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261206-g7qf7q7r"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -8850,8 +8753,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 321.405,
-    "diff_pct": 0.06,
+    "close2": 315.8415,
+    "diff_pct": 1.82,
     "warn": false
    }
   },
@@ -8893,7 +8796,7 @@
     "growth": 13.4,
     "target": 254.5,
     "rec": "buy",
-    "earn_days": 80,
+    "earn_days": 79,
     "news": [
      {
       "t": "What Does Salesforce (CRM) ChatGPTforce Mean For Its AI Growth Story?",
@@ -8953,8 +8856,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 180.03,
-    "diff_pct": 0.11,
+    "close2": 180.19,
+    "diff_pct": 0.02,
     "warn": false
    }
   },
@@ -8996,19 +8899,19 @@
     "growth": 54.4,
     "target": 357.4,
     "rec": "strong_buy",
-    "earn_days": 52,
+    "earn_days": 51,
     "news": [
+     {
+      "t": "Over Half of ASML’s Low-NA EUV Orders “Now Come From DRAM,” per SemiAnalysis. That Ties ASML to Memory",
+      "u": "https://www.tikr.com/blog/over-half-of-asmls-low-na-euv-orders-now-come-from-dram-per-semianalysis-that-ties-asml-to-memory?ref=yahoofinance&tlnk=yf-261206-33g2q24g"
+     },
+     {
+      "t": "5 Jim Cramer Stock Picks With the Most Upside Heading Into 2027",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/5-jim-cramer-stock-picks-155709971.html"
+     },
      {
       "t": "Cameron Dawson Says Micron’s Margins “Fall a Lot” in a Downturn. Analysts Already Pencil In a 22-Point Drop",
       "u": "https://www.tikr.com/blog/cameron-dawson-says-microns-margins-fall-a-lot-in-a-downturn-analysts-already-pencil-in-a-22-point-drop?ref=yahoofinance&tlnk=yf-261205-rrj2hf7v"
-     },
-     {
-      "t": "Lam Research Is Down 11% in a Month. TSMC’s CEO Tells Customers “I Don’t Have Any More Wafers to Share”",
-      "u": "https://www.tikr.com/blog/lam-research-is-down-11-in-a-month-tsmcs-ceo-tells-customers-i-dont-have-any-more-wafers-to-share?ref=yahoofinance&tlnk=yf-261205-5262w2j5"
-     },
-     {
-      "t": "Micron’s President Says It Had “Between 10 and 15” DRAM Rivals in 2000. Now It Has 2",
-      "u": "https://www.tikr.com/blog/microns-president-says-it-had-between-10-and-15-dram-rivals-in-2000-now-it-has-2?ref=yahoofinance&tlnk=yf-261205-rxhfvw4v"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -9056,8 +8959,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 196.405,
-    "diff_pct": 0.05,
+    "close2": 193.0387,
+    "diff_pct": 1.79,
     "warn": false
    }
   },
@@ -9179,7 +9082,7 @@
    "status_text": "İki bölge arasında — net avantaj yok.",
    "next": "İki bölge arasında — ne alım ne satış avantajı var. Bu hissede bugün yapılacak işlem yok.",
    "co": {
-    "pe": 6.6,
+    "pe": 6.5,
     "margin": 35.3,
     "de": 0.6,
     "growth": 5.3,
@@ -9357,19 +9260,19 @@
     "growth": 101.5,
     "target": 213.1,
     "rec": "strong_buy",
-    "earn_days": 87,
+    "earn_days": 86,
     "news": [
      {
       "t": "Credo Trades at 12x Forward Earnings, Its Lowest Since at Least 2022. Its Average Since 2022 Is 85x",
       "u": "https://www.tikr.com/blog/credo-trades-at-12x-forward-earnings-its-lowest-since-at-least-2022-its-average-since-2022-is-85x?ref=yahoofinance&tlnk=yf-261205-j99q95fx"
      },
      {
-      "t": "Credo Technology Stock Gets Hammered as AI Chip Selloff Deepens",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-stock-gets-hammered-185231907.html"
+      "t": "MarketBeat Week In Review - Nov. 30 - Dec. 4",
+      "u": "https://www.marketbeat.com/articles/marketbeat-week-in-review-nov-30-dec-4/?utm_source=yahoofinance&utm_medium=yahoofinance"
      },
      {
-      "t": "Reddit Stock And 2 More Growth Stocks To Watch",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/reddit-stock-2-more-growth-161255287.html"
+      "t": "Credo Technology Stock Gets Hammered as AI Chip Selloff Deepens",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-stock-gets-hammered-185231907.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -9417,8 +9320,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 101.89,
-    "diff_pct": 0.35,
+    "close2": 101.0,
+    "diff_pct": 1.24,
     "warn": false
    }
   },
@@ -9460,7 +9363,7 @@
     "growth": 30.9,
     "target": 4.3,
     "rec": "none",
-    "earn_days": 74,
+    "earn_days": 73,
     "news": [
      {
       "t": "Investors’ Concerns Weighed on Indie Semiconductor (INDI) in Q3",
@@ -9520,9 +9423,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 1.625,
-    "diff_pct": 0.31,
-    "warn": false
+    "close2": 1.7433,
+    "diff_pct": -6.5,
+    "warn": true
    }
   },
   {
@@ -9563,19 +9466,19 @@
     "growth": 336.0,
     "target": 54.3,
     "rec": "strong_buy",
-    "earn_days": 80,
+    "earn_days": 79,
     "news": [
      {
-      "t": "Where Will IonQ Stock Be in 1 Year?",
-      "u": "https://www.fool.com/investing/2026/12/05/where-will-ionq-stock-be-in-1-year/"
+      "t": "IonQ CEO Sounds ‘Clarion Call’ On Post-Quantum Cryptography — ‘A Quarter Late Is Catastrophic And Existential’",
+      "u": "https://stocktwits.com/news-articles/markets/equity/ion-q-ceo-sounds-clarion-call-post-quantum-cryptography-quarter-late-is-catastrophic-and-existential/cN5WemgR9tn"
      },
      {
-      "t": "1 Reason IonQ Could Be the Best Quantum Computing Stock to Buy Before 2027",
-      "u": "https://www.fool.com/investing/2026/12/04/1-reason-ionq-could-be-the-best-quantum-computing-stock-to-buy-before-2027/"
+      "t": "INFQ, IONQ Stocks Rise Overnight: Two Quantum Computing Companies Won $34M In UK Government Contracts",
+      "u": "https://stocktwits.com/news-articles/markets/equity/infq-ionq-stocks-quantum-computing-infleqtion-ionq-uk-government-contracts/cN5W2QyR9tW"
      },
      {
-      "t": "Is IonQ the Best Quantum Computing Stock to Hold for 10 Years?",
-      "u": "https://www.fool.com/investing/2026/12/04/is-ionq-the-best-quantum-computing-stock-to-hold-for-10-years/"
+      "t": "Is the NSA's Encryption Warning Really Good News for IonQ Stock?",
+      "u": "https://www.fool.com/investing/2026/12/06/is-the-nsa-s-encryption-warning-really-good-news-for-ionq-stock/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -9623,9 +9526,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 30.96,
-    "diff_pct": 0.1,
-    "warn": false
+    "close2": 32.77,
+    "diff_pct": -5.43,
+    "warn": true
    }
   },
   {
@@ -9666,19 +9569,19 @@
     "growth": 42.2,
     "target": 85.1,
     "rec": "strong_buy",
-    "earn_days": 60,
+    "earn_days": 59,
     "news": [
      {
       "t": "Microchip Technology Plans Data Center Spinoff and Potential IPO, Narrows Revenue Outlook",
       "u": "https://www.marketbeat.com/instant-alerts/event-microchip-technology-plans-data-center-spinoff-and-potential-ipo-narrows-revenue-outlook-2026-12-05/?utm_source=yahoofinance&utm_medium=yahoofinance"
      },
      {
-      "t": "SpaceX’s Orbital Data Centers Face “8,000 to 24,000 Bit Flips per Second,” per Software Pioneer Grady Booch",
-      "u": "https://www.tikr.com/blog/spacexs-orbital-data-centers-face-8000-to-24000-bit-flips-per-second-per-software-pioneer-grady-booch?ref=yahoofinance&tlnk=yf-261203-qc6whrm4"
+      "t": "Constellation Brands or Microchip: The One Dividend Stock I’d Hold for the Next 20 Years",
+      "u": "https://www.tikr.com/blog/constellation-brands-or-microchip-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261206-2f3q5839"
      },
      {
-      "t": "3 Defense Stocks Retail Investors Are Checking After Nvidia National Security Questions",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-retail-investors-151512299.html"
+      "t": "ADP or Microchip: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
+      "u": "https://www.tikr.com/blog/adp-or-microchip-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261206-93pj2389"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -9726,8 +9629,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 62.42,
-    "diff_pct": 0.13,
+    "close2": 61.5,
+    "diff_pct": 1.63,
     "warn": false
    }
   },
@@ -9769,7 +9672,7 @@
     "growth": 72.4,
     "target": 90.9,
     "rec": "buy",
-    "earn_days": 53,
+    "earn_days": 52,
     "news": [
      {
       "t": "These 5 Tech Stocks Were November's Biggest Losers",
@@ -9829,8 +9732,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 46.37,
-    "diff_pct": 0.06,
+    "close2": 45.99,
+    "diff_pct": 0.89,
     "warn": false
    }
   },
@@ -9872,7 +9775,7 @@
     "growth": 38.4,
     "target": 13.1,
     "rec": "none",
-    "earn_days": 78,
+    "earn_days": 77,
     "news": [
      {
       "t": "Bloom Energy Falls 5% as OpenAI Revenue Report Revives AI Fears",
@@ -9932,9 +9835,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 8.1,
-    "diff_pct": -0.12,
-    "warn": false
+    "close2": 7.87,
+    "diff_pct": 2.8,
+    "warn": true
    }
   },
   {
@@ -9975,7 +9878,7 @@
     "growth": 19.3,
     "target": 300.9,
     "rec": "buy",
-    "earn_days": 57,
+    "earn_days": 56,
     "news": [
      {
       "t": "Is NXP Semiconductors Stock Outperforming the Nasdaq?",
@@ -10035,9 +9938,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 268.46,
-    "diff_pct": 0.05,
-    "warn": false
+    "close2": 260.26,
+    "diff_pct": 3.2,
+    "warn": true
    }
   },
   {
@@ -10078,7 +9981,7 @@
     "growth": 16.7,
     "target": 206.4,
     "rec": "none",
-    "earn_days": 60,
+    "earn_days": 59,
     "news": [
      {
       "t": "Impinj (PI) Stock Looks Rich After A 123% Three Year Gain",
@@ -10138,8 +10041,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 184.19,
-    "diff_pct": 0.06,
+    "close2": 184.3,
+    "diff_pct": 0.0,
     "warn": false
    }
   },
@@ -10181,8 +10084,12 @@
     "growth": 58.4,
     "target": 192.5,
     "rec": "strong_buy",
-    "earn_days": 99,
+    "earn_days": 98,
     "news": [
+     {
+      "t": "3 AI Infrastructure Stocks Retail Investors May Watch as Nvidia China Pressure Grows",
+      "u": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-retail-051750684.html"
+     },
      {
       "t": "Why Wall Street Is Selling AI Winners Like Dell and Semtech",
       "u": "https://247wallst.com/videos/why-wall-street-is-selling-ai-winners-like-dell-and-semtech/"
@@ -10190,10 +10097,6 @@
      {
       "t": "Wall Street Analysts Believe Semtech (SMTC) Could Rally 71.95%: Here's is How to Trade",
       "u": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-believe-semtech-135504641.html"
-     },
-     {
-      "t": "If You Invested $1000 in Semtech a Decade Ago, This is How Much It'd Be Worth Now",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-semtech-decade-ago-123003306.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -10241,9 +10144,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 105.38,
-    "diff_pct": -0.01,
-    "warn": false
+    "close2": 102.5,
+    "diff_pct": 2.8,
+    "warn": true
    }
   },
   {
@@ -10284,7 +10187,7 @@
     "growth": 0.5,
     "target": 130.1,
     "rec": "none",
-    "earn_days": 60,
+    "earn_days": 59,
     "news": [
      {
       "t": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
@@ -10344,8 +10247,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 115.27,
-    "diff_pct": -0.02,
+    "close2": 115.25,
+    "diff_pct": 0.0,
     "warn": false
    }
   },
@@ -10387,7 +10290,7 @@
     "growth": -21.2,
     "target": 24.0,
     "rec": "none",
-    "earn_days": 59,
+    "earn_days": 58,
     "news": [
      {
       "t": "More Than Half of This Stock Is Sold Short. That Doesn't Make It a Squeeze.",
@@ -10447,8 +10350,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 20.47,
-    "diff_pct": 0.15,
+    "close2": 20.5,
+    "diff_pct": 0.0,
     "warn": false
    }
   },
@@ -10490,7 +10393,7 @@
     "growth": 18.8,
     "target": 139.8,
     "rec": "buy",
-    "earn_days": 66,
+    "earn_days": 65,
     "news": [
      {
       "t": "5 Oversold Dividend Stocks To Buy for 2027",
@@ -10550,8 +10453,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 84.76,
-    "diff_pct": 0.0,
+    "close2": 84.8,
+    "diff_pct": -0.05,
     "warn": false
    }
   },
@@ -10593,19 +10496,19 @@
     "growth": 16.7,
     "target": 284.4,
     "rec": "buy",
-    "earn_days": 67,
+    "earn_days": 66,
     "news": [
+     {
+      "t": "Alnylam Pharmaceuticals Plans Amvuttra Discounts as Medicare Reimbursement Changes Loom",
+      "u": "https://www.marketbeat.com/instant-alerts/event-alnylam-pharmaceuticals-plans-amvuttra-discounts-as-medicare-reimbursement-changes-loom-2026-12-07/?utm_source=yahoofinance&utm_medium=yahoofinance"
+     },
+     {
+      "t": "Alnylam Pharmaceuticals Weighs AMVUTTRA Pricing Options as 340B Changes Loom",
+      "u": "https://www.marketbeat.com/instant-alerts/event-alnylam-pharmaceuticals-weighs-amvuttra-pricing-options-as-340b-changes-loom-2026-12-06/?utm_source=yahoofinance&utm_medium=yahoofinance"
+     },
      {
       "t": "Alnylam Pharmaceuticals (ALNY), What Is Driving Fresh Attention Now?",
       "u": "https://finance.yahoo.com/healthcare/articles/alnylam-pharmaceuticals-alny-driving-fresh-121001232.html"
-     },
-     {
-      "t": "Alnylam Pharmaceuticals (ALNY) Stock Looks Reasonable After A 61% Fall",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/alnylam-pharmaceuticals-alny-stock-looks-101405924.html"
-     },
-     {
-      "t": "Alnylam Pharmaceuticals (ALNY) Names Alisha Alaimo Chief Commercialization Officer",
-      "u": "https://finance.yahoo.com/healthcare/articles/alnylam-pharmaceuticals-alny-names-alisha-081459498.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -10653,8 +10556,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 176.68,
-    "diff_pct": 0.0,
+    "close2": 176.0,
+    "diff_pct": 0.39,
     "warn": false
    }
   },
@@ -10696,7 +10599,7 @@
     "growth": 21.2,
     "target": 50.4,
     "rec": "buy",
-    "earn_days": 52,
+    "earn_days": 51,
     "news": [
      {
       "t": "Southwest Airlines (LUV) Stock Looks Fully Valued For Its Earnings Power",
@@ -10756,8 +10659,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 47.21,
-    "diff_pct": 0.04,
+    "close2": 47.13,
+    "diff_pct": 0.21,
     "warn": false
    }
   },
@@ -10799,19 +10702,19 @@
     "growth": 61.2,
     "target": 321.3,
     "rec": "strong_buy",
-    "earn_days": 66,
+    "earn_days": 65,
     "news": [
      {
-      "t": "3 Stocks Riding The AI Data Center Buildout In The US",
-      "u": "https://finance.yahoo.com/technology/ai/articles/3-stocks-riding-ai-data-160828353.html"
+      "t": "Bloom Energy Makes the Power. Vertiv Protects It. Which Part of the AI Data Center Power Stack Has More to Gain?",
+      "u": "https://www.fool.com/investing/2026/12/06/bloom-energy-makes-the-power-vertiv-protects-it-which-part-of-the-ai-data-center-power-stack-has-more-to-gain/"
      },
      {
-      "t": "What Is Vertiv Holdings Co (VRT) Signaling With Its AI Data Center Push?",
-      "u": "https://finance.yahoo.com/technology/ai/articles/vertiv-holdings-co-vrt-signaling-141444172.html"
+      "t": "Billionaire Leon Cooperman Added 82% More Ashland and 49% More Capital One in a $3.2 Billion Portfolio",
+      "u": "https://247wallst.com/investing/2026/12/06/billionaire-leon-cooperman-added-82-more-ashland-and-49-more-capital-one-in-a-3-2-billion-portfolio/"
      },
      {
-      "t": "Argent Sold Vertiv Holdings (VRT) After Its Market Cap Outgrew the Strategy’s Mandate",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/argent-sold-vertiv-holdings-vrt-163518906.html"
+      "t": "Vertiv Is Down 50% From Its May High. BMO Still Sees $279",
+      "u": "https://www.tikr.com/blog/vertiv-is-down-50-from-its-may-high-bmo-still-sees-279?ref=yahoofinance&tlnk=yf-261206-f87433j9"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -10859,9 +10762,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 191.53,
-    "diff_pct": 0.01,
-    "warn": false
+    "close2": 185.91,
+    "diff_pct": 3.03,
+    "warn": true
    }
   },
   {
@@ -10902,19 +10805,19 @@
     "growth": 4.7,
     "target": 260.3,
     "rec": "buy",
-    "earn_days": 52,
+    "earn_days": 51,
     "news": [
+     {
+      "t": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $5",
+      "u": "https://247wallst.com/investing/2026/12/06/i-learned-some-bad-lessons-from-him-bill-ackman-says-of-warren-buffett-keeping-tech-stocks-out-of-a-500000-portfolio-has-cost-about-556000-since-2015/"
+     },
+     {
+      "t": "1 Reason IBM Could Be the Best Quantum Computing Stock to Buy Before 2027",
+      "u": "https://www.fool.com/investing/2026/12/06/1-reason-ibm-could-be-the-best-quantum-computing-stock-to-buy-before-2027/"
+     },
      {
       "t": "International Business Machines (IBM) After Post Quantum Push, Is The Valuation Already Priced In?",
       "u": "https://finance.yahoo.com/markets/stocks/articles/international-business-machines-ibm-post-160914994.html"
-     },
-     {
-      "t": "The Best Stock for the Quantum Encryption Scare Might Be 115 Years Old",
-      "u": "https://www.fool.com/investing/2026/12/05/the-best-stock-for-the-quantum-encryption-scare-might-be-115-years-old/"
-     },
-     {
-      "t": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
-      "u": "https://finance.yahoo.com/video/nvidia-lumps-former-ibm-ceo-130846314.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -10962,8 +10865,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 270.5721,
-    "diff_pct": 0.01,
+    "close2": 272.7607,
+    "diff_pct": -0.79,
     "warn": false
    }
   },
@@ -11005,7 +10908,7 @@
     "growth": 23.1,
     "target": 88.8,
     "rec": "buy",
-    "earn_days": 79,
+    "earn_days": 78,
     "news": [
      {
       "t": "Personalis (PSNL) Stock Looks Rich Against Its Current Sales Base",
@@ -11065,8 +10968,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 63.11,
-    "diff_pct": -0.03,
+    "close2": 62.1,
+    "diff_pct": 1.59,
     "warn": false
    }
   },
@@ -11108,19 +11011,19 @@
     "growth": 85.5,
     "target": 519.2,
     "rec": "strong_buy",
-    "earn_days": 3,
+    "earn_days": 2,
     "news": [
      {
-      "t": "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
-      "u": "https://www.tikr.com/blog/oracle-broadcom-and-microsoft-fell-after-openais-reported-revenue-miss-how-safe-are-their-dividends?ref=yahoofinancedividend&tlnk=yf-261205-f422m346"
+      "t": "Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report.",
+      "u": "https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/"
      },
      {
-      "t": "Broadcom vs. Marvell Technology: Which Is the Better Custom ASIC Stock to Own for the Next 5 Years?",
-      "u": "https://www.fool.com/investing/2026/12/05/broadcom-vs-marvell-technology-which-is-the-better-custom-asic-stock-to-own-for-the-next-5-years/"
+      "t": "Investors hope Broadcom earnings can right markets",
+      "u": "https://www.thestreet.com/investing/broadcom-faces-a-big-ask-from-investors"
      },
      {
-      "t": "Investing.com’s stocks to watch in the week ahead: December 7–11, 2026",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-162944338.html"
+      "t": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
+      "u": "https://www.fool.com/investing/2026/12/06/the-best-3-etfs-to-buy-for-2027-that-don-t-lean-on-ai-stocks/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -11168,8 +11071,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 316.91,
-    "diff_pct": 0.09,
+    "close2": 314.01,
+    "diff_pct": 1.01,
     "warn": false
    }
   },
@@ -11211,19 +11114,19 @@
     "growth": 24.7,
     "target": 394.4,
     "rec": "strong_buy",
-    "earn_days": 59,
+    "earn_days": 58,
     "news": [
      {
-      "t": "Apple, Google and Microsoft issue a rare warning on encryption",
-      "u": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption"
+      "t": "Small club of nations chases a piece of the self-driving industry as US, Chinese giants expand",
+      "u": "https://ca.news.yahoo.com/small-club-nations-chases-piece-060432495.html"
      },
      {
-      "t": "Constellation’s Google Deal Is Large. The First Added Power Is Still Years Away",
-      "u": "https://finance.yahoo.com/energy/articles/constellation-google-deal-large-first-004510213.html"
+      "t": "Investors hope Broadcom earnings can right markets",
+      "u": "https://www.thestreet.com/investing/broadcom-faces-a-big-ask-from-investors"
      },
      {
-      "t": "Elon Musk’s Tesla Stake Has Lost $55 Billion Since Last December. Pledged Shares Fell to 207 Million From 236 Million",
-      "u": "https://www.tikr.com/blog/elon-musks-tesla-stake-has-lost-56-billion-since-last-december-pledged-shares-fell-to-207-million-from-236-million?ref=yahoofinance&tlnk=yf-261205-43h5m3c2"
+      "t": "Could AI Agents Kill Google Search? Cathie Wood Says Its Core Business Is in 'Harm's Way'",
+      "u": "https://finance.yahoo.com/technology/ai/articles/could-ai-agents-kill-google-033005183.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -11271,8 +11174,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 285.29,
-    "diff_pct": 0.04,
+    "close2": 286.26,
+    "diff_pct": -0.3,
     "warn": false
    }
   },
@@ -11314,19 +11217,19 @@
     "growth": 18.8,
     "target": 636.2,
     "rec": "strong_buy",
-    "earn_days": 52,
+    "earn_days": 51,
     "news": [
      {
-      "t": "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over T",
-      "u": "https://247wallst.com/investing/2026/12/05/kevin-oleary-says-he-got-slaughtered-before-he-capped-every-stock-at-5-a-66-year-old-with-1-million-in-an-sp-500-index-fund-is-over-that-line-3-times/"
+      "t": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI",
+      "u": "https://stocktwits.com/news-articles/markets/equity/msft-suffers-worst-week-in-over-6-years-ceo-satya-nadella-pushes-for-affordable-ai/cN5W44gR9tm"
      },
      {
-      "t": "I Wouldn't Sell Vanguard's Tech ETF Now. Here's What Would Change My Mind.",
-      "u": "https://www.fool.com/investing/2026/12/05/i-wouldn-t-sell-vanguard-s-tech-etf-now-here-s-what-would-change-my-mind/"
+      "t": "Microsoft Just Had Its Worst Week Since 2020. A 68-Year-Old’s 2,200 Shares Fell Below $1 Million on Friday, and the Last Four Falls This Dee",
+      "u": "https://247wallst.com/investing/2026/12/06/microsoft-just-had-its-worst-week-since-2020-a-68-year-olds-2200-shares-fell-below-1-million-on-friday-and-the-last-four-falls-this-deep-all-got-worse-before-they-ended/"
      },
      {
-      "t": "Bill Gates Just Warned AI Will Erase Jobs. His Foundation Sold Its Last Microsoft Share, and Garbage Trucks Now Pay Him and the Foundation A",
-      "u": "https://247wallst.com/investing/2026/12/05/bill-gates-just-warned-ai-will-erase-jobs-his-foundation-sold-its-last-microsoft-share-and-garbage-trucks-now-pay-him-and-the-foundation-about-1-million-a-day/"
+      "t": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
+      "u": "https://www.fool.com/investing/2026/12/06/the-best-3-etfs-to-buy-for-2027-that-don-t-lean-on-ai-stocks/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -11374,8 +11277,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 450.02,
-    "diff_pct": -0.0,
+    "close2": 450.0,
+    "diff_pct": 0.0,
     "warn": false
    }
   },
@@ -11417,7 +11320,7 @@
     "growth": 17.3,
     "target": 807.3,
     "rec": "buy",
-    "earn_days": 58,
+    "earn_days": 57,
     "news": [
      {
       "t": "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.",
@@ -11477,8 +11380,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 586.54,
-    "diff_pct": -0.02,
+    "close2": 578.0,
+    "diff_pct": 1.46,
     "warn": false
    }
   },
@@ -11520,19 +11423,19 @@
     "growth": 11.7,
     "target": 347.4,
     "rec": "buy",
-    "earn_days": 53,
+    "earn_days": 52,
     "news": [
      {
-      "t": "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over T",
-      "u": "https://247wallst.com/investing/2026/12/05/kevin-oleary-says-he-got-slaughtered-before-he-capped-every-stock-at-5-a-66-year-old-with-1-million-in-an-sp-500-index-fund-is-over-that-line-3-times/"
+      "t": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
+      "u": "https://www.fool.com/investing/2026/12/06/the-best-3-etfs-to-buy-for-2027-that-don-t-lean-on-ai-stocks/"
      },
      {
-      "t": "I Wouldn't Sell Vanguard's Tech ETF Now. Here's What Would Change My Mind.",
-      "u": "https://www.fool.com/investing/2026/12/05/i-wouldn-t-sell-vanguard-s-tech-etf-now-here-s-what-would-change-my-mind/"
+      "t": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $5",
+      "u": "https://247wallst.com/investing/2026/12/06/i-learned-some-bad-lessons-from-him-bill-ackman-says-of-warren-buffett-keeping-tech-stocks-out-of-a-500000-portfolio-has-cost-about-556000-since-2015/"
      },
      {
-      "t": "Apple, Google and Microsoft issue a rare warning on encryption",
-      "u": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption"
+      "t": "Bitcoin rises to $47.8k after AI, encryption fears spark crypto crash",
+      "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -11580,8 +11483,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 345.69,
-    "diff_pct": 0.05,
+    "close2": 345.15,
+    "diff_pct": 0.21,
     "warn": false
    }
   },
@@ -11623,19 +11526,19 @@
     "growth": 12.1,
     "target": 326.3,
     "rec": "strong_buy",
-    "earn_days": 60,
+    "earn_days": 59,
     "news": [
      {
-      "t": "Bank of America delivers a clear 2027 message on Amazon stock",
-      "u": "https://www.thestreet.com/investing/stocks/bank-of-america-amazon-stock-2027-outlook"
+      "t": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $5",
+      "u": "https://247wallst.com/investing/2026/12/06/i-learned-some-bad-lessons-from-him-bill-ackman-says-of-warren-buffett-keeping-tech-stocks-out-of-a-500000-portfolio-has-cost-about-556000-since-2015/"
      },
      {
-      "t": "Apple, Google and Microsoft issue a rare warning on encryption",
-      "u": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption"
+      "t": "Bitcoin rises to $47.8k after AI, encryption fears spark crypto crash",
+      "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html"
      },
      {
-      "t": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
-      "u": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/"
+      "t": "Amazon Could Scrap NYC Warehouse Plans Over Mamdani's Bill. Bill Ackman: 'This Would Be Bad'",
+      "u": "https://finance.yahoo.com/economy/policy/articles/amazon-could-scrap-nyc-warehouse-003006714.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -11683,8 +11586,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 254.37,
-    "diff_pct": 0.06,
+    "close2": 254.12,
+    "diff_pct": 0.16,
     "warn": false
    }
   },
@@ -11726,19 +11629,19 @@
     "growth": 10.2,
     "target": 373.1,
     "rec": "buy",
-    "earn_days": 39,
+    "earn_days": 38,
     "news": [
      {
-      "t": "Jobs report shakes up 2027 Fed rate bets",
-      "u": "https://www.thestreet.com/fed/december-fed-rate-hike-2027-forecast-november-jobs"
+      "t": "Alnylam Pharmaceuticals Weighs AMVUTTRA Pricing Options as 340B Changes Loom",
+      "u": "https://www.marketbeat.com/instant-alerts/event-alnylam-pharmaceuticals-weighs-amvuttra-pricing-options-as-340b-changes-loom-2026-12-06/?utm_source=yahoofinance&utm_medium=yahoofinance"
      },
      {
-      "t": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
-      "u": "https://www.fool.com/investing/2026/12/05/got-usd10000-unstoppable-growth-stocks-building-artificial-intelligence-ai-memory-supercycle/"
+      "t": "JPMorgan backs five European business services stocks for 2027",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-backs-five-european-business-020631711.html"
      },
      {
-      "t": "The JPMorgan Sexual Assault Lawsuit Is Having One Problem After Another",
-      "u": "https://www.wsj.com/business/the-jpmorgan-sexual-assault-lawsuit-is-having-one-problem-after-another-be2c686e?siteid=yhoof2&yptr=yahoo"
+      "t": "ArcelorMittal (ENXTAM:MT) Stock Sees Modest Fair Value Lift After Q3 Analyst Revisions",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/arcelormittal-enxtam-mt-stock-sees-190708445.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -11786,8 +11689,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 317.7,
-    "diff_pct": 0.05,
+    "close2": 316.52,
+    "diff_pct": 0.42,
     "warn": false
    }
   },
@@ -11829,19 +11732,19 @@
     "growth": -0.2,
     "target": 422.7,
     "rec": "buy",
-    "earn_days": 52,
+    "earn_days": 51,
     "news": [
      {
-      "t": "Tesla Stock Climbed About 23% From Nov. 20 to Dec. 3. Here's the Price at Which I Think It's a Buy.",
-      "u": "https://www.fool.com/investing/2026/12/05/tesla-stock-climbed-about-23-from-nov-20-to-dec-3-here-s-the-price-at-which-i-think-it-s-a-buy/"
+      "t": "Musk Says the World Makes “Around 20 Gigawatts of AI Chips” a Year. He Wants 50 Times That",
+      "u": "https://www.tikr.com/blog/musk-says-the-world-makes-around-20-gigawatts-of-ai-chips-a-year-he-wants-50-times-that?ref=yahoofinance&tlnk=yf-261207-ph5crqx9"
      },
      {
-      "t": "Will SpaceX Buy Tesla? Gary Black Sees a Year-End Deal, Warns SpaceX Stock Could Fall Up to 20%",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/spacex-buy-tesla-gary-black-043006436.html"
+      "t": "Elon Musk Says Robots and Robotaxis Could Be 95% of Tesla's Revenue as the Cybertruck Winds Down",
+      "u": "https://finance.yahoo.com/technology/articles/elon-musk-says-robots-robotaxis-043005490.html"
      },
      {
-      "t": "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.",
-      "u": "https://www.fool.com/investing/2026/12/05/elon-musk-and-jensen-huang-agree-on-ais-biggest-bottleneck-2-industrial-stocks-that-sell-the-fix/"
+      "t": "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack",
+      "u": "https://finance.yahoo.com/technology/articles/south-korean-battery-maker-lg-041400586.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -11889,8 +11792,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 410.5,
-    "diff_pct": 0.04,
+    "close2": 409.97,
+    "diff_pct": 0.17,
     "warn": false
    }
   },
@@ -11933,7 +11836,7 @@
     "growth": 1.8,
     "target": 43.6,
     "rec": "buy",
-    "earn_days": 45,
+    "earn_days": 44,
     "news": [
      {
       "t": "Halliburton (HAL) Stock May Be Undervalued On Fresh $5B Buyback News",
@@ -11993,8 +11896,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 31.66,
-    "diff_pct": 0.0,
+    "close2": 31.72,
+    "diff_pct": -0.19,
     "warn": false
    }
   },
@@ -12036,8 +11939,12 @@
     "growth": -27.5,
     "target": 19.0,
     "rec": "buy",
-    "earn_days": 88,
+    "earn_days": 87,
     "news": [
+     {
+      "t": "Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy and Hold for 10 Years.",
+      "u": "https://www.fool.com/investing/2026/12/06/not-ionq-not-rigetti-this-is-the-quantum-stock-id-buy-and-hold-for-10-years/"
+     },
      {
       "t": "1 Reason Rigetti Computing Could Be the Best Quantum Computing Stock to Buy Before 2027",
       "u": "https://www.fool.com/investing/2026/12/04/reason-rigetti-computing-best-quantum-computing-stock-buy-before-2027/"
@@ -12045,10 +11952,6 @@
      {
       "t": "1 Reason D-Wave Could Be the Best Quantum Computing Stock to Buy Before 2027",
       "u": "https://www.fool.com/investing/2026/12/04/1-reason-d-wave-could-be-the-best-quantum-computing-stock-to-buy-before-2027/"
-     },
-     {
-      "t": "Quantum Computing Stocks Investors Are Watching As Post Quantum Security Takes Center Stage",
-      "u": "https://finance.yahoo.com/technology/ai/articles/quantum-computing-stocks-investors-watching-201226203.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -12096,9 +11999,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 10.68,
-    "diff_pct": -0.05,
-    "warn": false
+    "close2": 11.1599,
+    "diff_pct": -4.35,
+    "warn": true
    }
   },
   {
@@ -12140,7 +12043,7 @@
     "growth": 4.2,
     "target": 256.9,
     "rec": "buy",
-    "earn_days": 60,
+    "earn_days": 59,
     "news": [
      {
       "t": "Cytokinetics (CYTK) Up 14.3% Since Last Earnings Report: Can It Continue?",
@@ -12200,8 +12103,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 210.76,
-    "diff_pct": -0.0,
+    "close2": 208.95,
+    "diff_pct": 0.86,
     "warn": false
    }
   },
@@ -12243,7 +12146,7 @@
     "growth": 551.3,
     "target": 29.6,
     "rec": "strong_buy",
-    "earn_days": 99,
+    "earn_days": 98,
     "news": [
      {
       "t": "Wall Street Analysts Think Unusual Machines, Inc. (UMAC) Could Surge 124.39%: Read This Before Placing a Bet",
@@ -12303,10 +12206,108 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 11.625,
-    "diff_pct": -0.47,
-    "warn": false
+    "close2": 12.0033,
+    "diff_pct": -3.61,
+    "warn": true
    }
+  },
+  {
+   "symbol": "SI=F",
+   "bar_closed_at": "2026-12-04T23:00:00+00:00",
+   "data_fresh": true,
+   "data_issue": null,
+   "bar_policy": "sessions-v2-2026-09-09",
+   "close": 45.683,
+   "in_buy": false,
+   "buy_low": 37.2923,
+   "buy_high": 39.2908,
+   "buy_src": "dip",
+   "buy_touch": 0,
+   "conf": 2,
+   "conf_flags": {
+    "yesil": true,
+    "yukari": false,
+    "hacim": false,
+    "rsi": true
+   },
+   "in_sell": false,
+   "sell_low": 52.3408,
+   "sell_high": 54.3392,
+   "sell_conf": 1,
+   "atr_pct": 4.37,
+   "rel_vol": 0.24,
+   "dist_atr": 3.2,
+   "score": 1.0,
+   "bars": 580,
+   "status": "BEKLE",
+   "status_text": "İki bölge arasında — net avantaj yok.",
+   "next": "İki bölge arasında — ne alım ne satış avantajı var. Bu hissede bugün yapılacak işlem yok.",
+   "hk_weak": true,
+   "co": {
+    "pe": null,
+    "margin": null,
+    "de": null,
+    "growth": null,
+    "target": null,
+    "rec": null,
+    "earn_days": null,
+    "news": [
+     {
+      "t": "Gold prices retreat as investors weigh Fed tightening outlook",
+      "u": "https://finance.yahoo.com/markets/commodities/articles/gold-rises-fourth-day-traders-011503119.html"
+     },
+     {
+      "t": "Gold and Silver Have Beaten Stocks Over the Past 5 Years. Is It Time to Buy the Dip?",
+      "u": "https://www.fool.com/investing/2026/12/06/gold-and-silver-have-beaten-stocks-over-the-past-5-years-is-it-time-to-buy-the-dip/"
+     },
+     {
+      "t": "Fresnillo And 2 Other Silver Stocks To Watch",
+      "u": "https://finance.yahoo.com/markets/commodities/articles/fresnillo-2-other-silver-stocks-070729339.html"
+     }
+    ],
+    "flabel": "Güncel oranlar",
+    "sector": null,
+    "forward_pe": null,
+    "pe_basis": "trailing",
+    "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
+    "market_context": {
+     "version": "market-v1",
+     "benchmark": null,
+     "state": "unknown",
+     "reason": "Uygun piyasa eşlemesi yok",
+     "closed_at": null,
+     "stock_above_sma200": null,
+     "relative63_pct": null,
+     "role": "context",
+     "sector_state": "unknown"
+    },
+    "financials": {
+     "version": "statements-v1",
+     "state": "missing",
+     "symbol": "SI=F",
+     "quality_eligible": null,
+     "metrics": [],
+     "facts": [],
+     "warnings": [
+      "Finansal belge doğrulaması başarısız; arşivi kontrol edin"
+     ],
+     "summary": "Finansal belge doğrulaması başarısız; arşivi kontrol edin"
+    },
+    "shadow": {
+     "version": "shadow-v1",
+     "mode": "observation",
+     "probability": null,
+     "technical": false,
+     "technical_market": false,
+     "technical_financial": false,
+     "combined": false,
+     "market_available": false,
+     "financial_available": false,
+     "rule": "Pozitif satış, net kâr, işletme nakdi, maddi duran varlık yatırımı sonrası nakit ve özkaynak; doğrulanmış finans dışı rapor ≤200 gün. Maddi olmayan yatırımlar bu nakit ölçüsünde yoktur. Deneysel seçim koşulu."
+    }
+   },
+   "rejim_up": null,
+   "verify": null
   },
   {
    "symbol": "BZ=F",
@@ -12332,7 +12333,7 @@
    "sell_high": 104.0134,
    "sell_conf": 3,
    "atr_pct": 4.37,
-   "rel_vol": 0.81,
+   "rel_vol": 0.66,
    "dist_atr": 0.12,
    "score": 1.0,
    "bars": 580,
@@ -12443,7 +12444,7 @@
     "growth": 6.2,
     "target": 149.8,
     "rec": "strong_buy",
-    "earn_days": 88,
+    "earn_days": 87,
     "news": [
      {
       "t": "Turkcell Iletisim Hizmetleri AS (TKC) (Q3 2026) Earnings Call Highlights: Revenue Up 6. ...",
@@ -12542,7 +12543,7 @@
     "growth": 25.8,
     "target": 17.8,
     "rec": "buy",
-    "earn_days": 60,
+    "earn_days": 59,
     "news": [
      {
       "t": "Turkiye Is Bankasi AS (IST:ISBTR) (Q3 2026) Earnings Call Highlights: Strong NIM Expansion and ...",
@@ -12639,9 +12640,9 @@
     "margin": 8.5,
     "de": 131.2,
     "growth": 21.2,
-    "target": 425.5,
+    "target": 426.5,
     "rec": "none",
-    "earn_days": 72,
+    "earn_days": 71,
     "news": [],
     "flabel": "Güncel oranlar",
     "sector": "Industrials",
@@ -12727,7 +12728,7 @@
     "growth": 35.2,
     "target": 40.5,
     "rec": "none",
-    "earn_days": 64,
+    "earn_days": 63,
     "news": [],
     "flabel": "Güncel oranlar",
     "sector": "Financial Services",
@@ -13217,8 +13218,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 60.015,
-    "diff_pct": 0.02,
+    "close2": 61.03,
+    "diff_pct": -1.64,
     "warn": false
    }
   },
@@ -13320,8 +13321,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 138.62,
-    "diff_pct": -0.03,
+    "close2": 140.75,
+    "diff_pct": -1.54,
     "warn": false
    }
   },
@@ -13361,21 +13362,21 @@
     "margin": 11.0,
     "de": 21.6,
     "growth": 9.6,
-    "target": 157.4,
+    "target": 157.5,
     "rec": "strong_buy",
-    "earn_days": 73,
+    "earn_days": 72,
     "news": [
      {
-      "t": "Alibaba vs. MercadoLibre: Which International Stock Is a Better Buy for 2027?",
-      "u": "https://www.fool.com/coverage/better-buy/2026/12/05/alibaba-vs-mercadolibre-which-international-stock-is-a-better-buy-for-2027/"
+      "t": "Cathie Wood, David Tepper and Another Famous Investor Own Alibaba. Here’s Who Sold Recently",
+      "u": "https://www.tikr.com/blog/cathie-wood-david-tepper-and-another-famous-investor-own-alibaba-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261206-27wpv7m6"
      },
      {
-      "t": "Alibaba (BABA) Stock Sees Fair Value Cut As Analysts Weigh AI Cloud And Export Rules",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/alibaba-baba-stock-sees-fair-031541179.html"
+      "t": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic",
+      "u": "https://www.tikr.com/blog/alibabas-qwen4-matched-claude-sonnet-5-5-on-accounting-at-1-167th-of-the-cost-bad-news-for-anthropic?ref=yahoofinance&tlnk=yf-261206-hrc9qq65"
      },
      {
-      "t": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
-      "u": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-shifts-nvidia-chips-021517894.html"
+      "t": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales",
+      "u": "https://www.tikr.com/blog/gavin-baker-warns-huawei-may-catch-nvidia-in-ai-hardware-thats-a-bigger-threat-than-lost-china-sales?ref=yahoofinance&tlnk=yf-261206-mm9rrw56"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -13423,8 +13424,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 85.36,
-    "diff_pct": 0.02,
+    "close2": 86.46,
+    "diff_pct": -1.25,
     "warn": false
    }
   },
@@ -13466,19 +13467,19 @@
     "growth": 379.3,
     "target": 1499.7,
     "rec": "strong_buy",
-    "earn_days": 11,
+    "earn_days": 10,
     "news": [
      {
-      "t": "Cameron Dawson Says Micron’s Margins “Fall a Lot” in a Downturn. Analysts Already Pencil In a 22-Point Drop",
-      "u": "https://www.tikr.com/blog/cameron-dawson-says-microns-margins-fall-a-lot-in-a-downturn-analysts-already-pencil-in-a-22-point-drop?ref=yahoofinance&tlnk=yf-261205-rrj2hf7v"
+      "t": "AI chip pullback risks: the stocks most exposed to further downside",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/ai-chip-pullback-risks-stocks-053446954.html"
      },
      {
-      "t": "Is Micron Stock a Buy Right Now?",
-      "u": "https://www.fool.com/investing/2026/12/05/is-micron-stock-a-buy-right-now/"
+      "t": "Investors hope Broadcom earnings can right markets",
+      "u": "https://www.thestreet.com/investing/broadcom-faces-a-big-ask-from-investors"
      },
      {
-      "t": "Goldman Sachs breaks from Micron’s CEO with a blunt 2028 verdict",
-      "u": "https://www.thestreet.com/investing/stocks/goldman-sachs-micron-2028-supply-outlook"
+      "t": "Micron Technology (MU) is Amongst the Names That Will Make You Rich in 2027",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-amongst-names-005158197.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -13526,9 +13527,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 727.1065,
-    "diff_pct": -0.0,
-    "warn": false
+    "close2": 706.9,
+    "diff_pct": 2.85,
+    "warn": true
    }
   },
   {
@@ -13569,8 +13570,12 @@
     "growth": 27.7,
     "target": 342.2,
     "rec": "buy",
-    "earn_days": 51,
+    "earn_days": 50,
     "news": [
+     {
+      "t": "This Semiconductor Stock Is a Silent AI Winner That's Crushing the S&P 500",
+      "u": "https://www.fool.com/investing/2026/12/06/this-semiconductor-stock-is-a-silent-ai-winner-that-s-crushing-the-s-and-p-500/"
+     },
      {
       "t": "Texas Instruments vs. Analog Devices: One Chip Stock Has Already Erased the Sell-Off",
       "u": "https://www.barchart.com/story/news/9149866/texas-instruments-vs-analog-devices-one-chip-stock-has-already-erased-the-sell-off"
@@ -13578,10 +13583,6 @@
      {
       "t": "4 Rock-Solid Tech Stocks Paying Safe, Reliable Dividends",
       "u": "https://247wallst.com/investing/2026/12/04/4-rock-solid-tech-stocks-paying-safe-reliable-dividends/"
-     },
-     {
-      "t": "Texas Instruments (TXN) is a Great Momentum Stock: Should You Buy?",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-txn-great-momentum-160005099.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -13629,8 +13630,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 282.09,
-    "diff_pct": 0.04,
+    "close2": 278.04,
+    "diff_pct": 1.49,
     "warn": false
    }
   },
@@ -13752,7 +13753,7 @@
    "status_text": "Alım bölgesine 0.06 ATR kaldı — alarmını kur.",
    "next": "Fiyat 0.06 ATR daha inerse alım bölgesine girer — TradingView'da bölge tabanına alarm kur.",
    "co": {
-    "pe": 7.5,
+    "pe": 7.3,
     "margin": 0.9,
     "de": 11.0,
     "growth": -11.9,
@@ -14446,7 +14447,7 @@
     "growth": 153.7,
     "target": 338.9,
     "rec": "buy",
-    "earn_days": 65,
+    "earn_days": 64,
     "news": [
      {
       "t": "Astera Labs And 2 Other Profitable AI Stocks To Own",
@@ -14506,8 +14507,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 201.35,
-    "diff_pct": 0.04,
+    "close2": 197.5,
+    "diff_pct": 1.99,
     "warn": false
    }
   },
@@ -14549,7 +14550,7 @@
     "growth": 287.1,
     "target": 2.0,
     "rec": "none",
-    "earn_days": 3,
+    "earn_days": 2,
     "news": [
      {
       "t": "Snowflake Inc. (SNOW) Q3 Earnings Miss Estimates",
@@ -14648,7 +14649,7 @@
     "growth": 14.9,
     "target": 109.9,
     "rec": "buy",
-    "earn_days": 74,
+    "earn_days": 73,
     "news": [
      {
       "t": "TTM Technologies Stock Trades at a Discount: Is TTMI a Buy Now?",
@@ -14708,8 +14709,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 80.29,
-    "diff_pct": -0.02,
+    "close2": 80.0,
+    "diff_pct": 0.34,
     "warn": false
    }
   },
@@ -14751,7 +14752,7 @@
     "growth": 11.1,
     "target": 94.8,
     "rec": "buy",
-    "earn_days": 64,
+    "earn_days": 63,
     "news": [
      {
       "t": "3 US AI Infrastructure Stocks for a Cooling Labor Market Watchlist",
@@ -14811,9 +14812,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 66.35,
-    "diff_pct": 0.06,
-    "warn": false
+    "close2": 64.966,
+    "diff_pct": 2.19,
+    "warn": true
    }
   },
   {
@@ -14854,19 +14855,19 @@
     "growth": -8.4,
     "target": 185.4,
     "rec": "hold",
-    "earn_days": 59,
+    "earn_days": 58,
     "news": [
      {
-      "t": "Trump Said $365 Billion. TSMC Says Its Arizona Investment Is Still $265 Billion",
-      "u": "https://247wallst.com/investing/2026/12/05/trump-said-365-billion-tsmc-says-its-arizona-investment-is-still-265-billion/"
+      "t": "A $3.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+      "u": "https://www.tikr.com/blog/a-3-2-billion-fund-bought-these-3-dividend-stocks-last-quarter-2?ref=yahoofinancedividend&tlnk=yf-261206-j26366mm"
      },
      {
-      "t": "Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.",
-      "u": "https://www.barchart.com/story/news/9147319/jensen-huang-got-a-brutal-bipartisan-grilling-this-week-amd-ceo-lisa-su-joined-president-trump-at-taiwan-semiconductor-s-groundbreaking"
+      "t": "Short Seller Says Arm Grew 9% Without SoftBank, Not the 23% It Reported. Here’s the Test",
+      "u": "https://www.tikr.com/blog/short-seller-says-arm-grew-9-without-softbank-not-the-23-it-reported-heres-the-test?ref=yahoofinance&tlnk=yf-261206-9phvff28"
      },
      {
-      "t": "Tesla Has “1.7 Million Paid FSD Customers,” Musk Says. That’s a Problem for Mobileye",
-      "u": "https://www.tikr.com/blog/tesla-has-1-7-million-paid-fsd-customers-musk-says-thats-a-problem-for-mobileye?ref=yahoofinance&tlnk=yf-261204-pvpv66xg"
+      "t": "QUALCOMM: 3 Key Takeaways for Long-Term Investors",
+      "u": "https://www.fool.com/earnings/takeaways/2026/12/06/qualcomm-3-key-takeaways-for-long-term-investors/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -14914,8 +14915,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 161.95,
-    "diff_pct": 0.01,
+    "close2": 160.4157,
+    "diff_pct": 0.97,
     "warn": false
    }
   },
@@ -14957,7 +14958,7 @@
     "growth": 22.3,
     "target": 140.6,
     "rec": "strong_buy",
-    "earn_days": 57,
+    "earn_days": 56,
     "news": [
      {
       "t": "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน",
@@ -15017,8 +15018,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 77.61,
-    "diff_pct": 0.01,
+    "close2": 76.93,
+    "diff_pct": 0.9,
     "warn": false
    }
   },
@@ -15060,7 +15061,7 @@
     "growth": 21.8,
     "target": 222.9,
     "rec": "none",
-    "earn_days": 59,
+    "earn_days": 58,
     "news": [
      {
       "t": "Silicon Laboratories (SLAB) Is Up 0.51% in One Week: What You Should Know",
@@ -15120,8 +15121,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 222.04,
-    "diff_pct": 0.0,
+    "close2": 226.43,
+    "diff_pct": -1.94,
     "warn": false
    }
   },
@@ -15163,7 +15164,7 @@
     "growth": 65.1,
     "target": 105.8,
     "rec": "strong_buy",
-    "earn_days": 52,
+    "earn_days": 51,
     "news": [
      {
       "t": "George Soros and 16 Other Big Funds Bought Celestica Last Quarter, While 6 Sold. Who’s Right?",
@@ -15223,8 +15224,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 79.31,
-    "diff_pct": 0.03,
+    "close2": 78.28,
+    "diff_pct": 1.34,
     "warn": false
    }
   },
@@ -15266,7 +15267,7 @@
     "growth": 12.1,
     "target": 130.1,
     "rec": "hold",
-    "earn_days": 73,
+    "earn_days": 72,
     "news": [
      {
       "t": "Why Is CF (CF) Up 1.4% Since Last Earnings Report?",
@@ -15326,9 +15327,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 120.29,
-    "diff_pct": 0.02,
-    "warn": false
+    "close2": 123.9379,
+    "diff_pct": -2.93,
+    "warn": true
    }
   },
   {
@@ -15369,7 +15370,7 @@
     "growth": 37.0,
     "target": 480.2,
     "rec": "buy",
-    "earn_days": 4,
+    "earn_days": 3,
     "news": [
      {
       "t": "Earnings Calendar Spotlight On SailPoint As Security Software Stocks Shine",
@@ -15429,8 +15430,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 277.94,
-    "diff_pct": 0.03,
+    "close2": 273.55,
+    "diff_pct": 1.63,
     "warn": false
    }
   },
@@ -15472,19 +15473,19 @@
     "growth": 571.3,
     "target": 226.6,
     "rec": "buy",
-    "earn_days": 67,
+    "earn_days": 66,
     "news": [
      {
-      "t": "5 Most Popular AI Infrastructure Stocks Among Hedge Funds",
-      "u": "https://finance.yahoo.com/technology/ai/articles/5-most-popular-ai-infrastructure-130132404.html"
+      "t": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging",
+      "u": "https://stocktwits.com/news-articles/markets/equity/elon-musk-spacex-gpu-rental-offers-eye-wateringly-high-what-crwv-nbis-charging/cN5WbRqR9tB"
      },
      {
-      "t": "Vineland Residents Sued Over “62 Gas Generators.” Nebius Has a $17.4 Billion Microsoft Deal Riding on the Site",
-      "u": "https://www.tikr.com/blog/vineland-residents-sued-over-62-gas-generators-nebius-has-a-17-4-billion-microsoft-deal-riding-on-the-site?ref=yahoofinance&tlnk=yf-261205-7wj456q2"
+      "t": "Inside Wall Street’s Fastest-Growing AI Hedge Fund: Value Aligned Research Advisors’ Top 5 Stock Picks",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/inside-wall-street-fastest-growing-010039137.html"
      },
      {
-      "t": "Nebius Group Outlines Funding Plan for $45 Billion AI Build-Out Amid Capacity Delays",
-      "u": "https://www.marketbeat.com/instant-alerts/event-nebius-group-outlines-funding-plan-for-45-billion-ai-build-out-amid-capacity-delays-2026-12-04/?utm_source=yahoofinance&utm_medium=yahoofinance"
+      "t": "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October",
+      "u": "https://www.tikr.com/blog/nvidia-turned-1000-into-62484-in-10-years-even-after-falling-42-since-october?ref=yahoofinance&tlnk=yf-261206-9wx5hrm6"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -15532,8 +15533,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 101.72,
-    "diff_pct": -0.07,
+    "close2": 100.08,
+    "diff_pct": 1.57,
     "warn": false
    }
   },
@@ -15575,19 +15576,19 @@
     "growth": 46.5,
     "target": 407.6,
     "rec": "hold",
-    "earn_days": 53,
+    "earn_days": 52,
     "news": [
+     {
+      "t": "6 Big Funds Bought Valero Energy Last Quarter, While 10 Sold. Who’s Right?",
+      "u": "https://www.tikr.com/blog/6-big-funds-bought-valero-energy-last-quarter-while-10-sold-whos-right?ref=yahoofinance&tlnk=yf-261206-75c3w438"
+     },
+     {
+      "t": "25% Upside for Chevron? Wells Fargo Thinks So, and Here’s How",
+      "u": "https://www.tikr.com/blog/25-upside-for-chevron-wells-fargo-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261206-348q29q4"
+     },
      {
       "t": "5 Oversold Dividend Stocks To Buy for 2027",
       "u": "https://finance.yahoo.com/markets/stocks/articles/5-oversold-dividend-stocks-buy-132752264.html"
-     },
-     {
-      "t": "Valero Energy (VLO) Closes Houston Refinery Deal As Undervalued Narrative Holds",
-      "u": "https://finance.yahoo.com/energy/articles/valero-energy-vlo-closes-houston-071252581.html"
-     },
-     {
-      "t": "This Is the Year's Top Stock -- and It's Not Even Close",
-      "u": "https://www.fool.com/investing/2026/12/04/this-is-the-year-s-top-stock-and-it-s-not-even-close/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -15635,8 +15636,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 356.455,
-    "diff_pct": -0.02,
+    "close2": 358.1663,
+    "diff_pct": -0.5,
     "warn": false
    }
   },
@@ -15678,19 +15679,19 @@
     "growth": 138.1,
     "target": 278.7,
     "rec": "buy",
-    "earn_days": 60,
+    "earn_days": 59,
     "news": [
      {
-      "t": "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.",
-      "u": "https://www.fool.com/investing/2026/12/05/elon-musk-and-jensen-huang-agree-on-ais-biggest-bottleneck-2-industrial-stocks-that-sell-the-fix/"
+      "t": "Inside Wall Street’s Fastest-Growing AI Hedge Fund: Value Aligned Research Advisors’ Top 5 Stock Picks",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/inside-wall-street-fastest-growing-010039137.html"
      },
      {
-      "t": "Elon Musk's SpaceX Just Gave Bloom Energy Investors 4.3 Billion Reasons to Be Optimistic",
-      "u": "https://www.fool.com/investing/2026/12/05/elon-musk-spacex-just-gave-bloom-energy-investors-4-3-billion-reasons-to-be-optimistic/"
+      "t": "Bloom Energy Makes the Power. Vertiv Protects It. Which Part of the AI Data Center Power Stack Has More to Gain?",
+      "u": "https://www.fool.com/investing/2026/12/06/bloom-energy-makes-the-power-vertiv-protects-it-which-part-of-the-ai-data-center-power-stack-has-more-to-gain/"
      },
      {
-      "t": "10 High-Flying Stocks That Can’t Risk an Earnings Miss",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/10-high-flying-stocks-t-180456363.html"
+      "t": "Why FuelCell Energy Stock Surged 28.6% This Week",
+      "u": "https://www.fool.com/coverage/market-movers/2026/12/06/why-fuelcell-energy-stock-surged-28-6-this-week/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -15738,9 +15739,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 215.58,
-    "diff_pct": -0.03,
-    "warn": false
+    "close2": 209.1482,
+    "diff_pct": 3.04,
+    "warn": true
    }
   },
   {
@@ -15781,19 +15782,19 @@
     "growth": 103.2,
     "target": 239.1,
     "rec": "buy",
-    "earn_days": 80,
+    "earn_days": 79,
     "news": [
      {
-      "t": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
-      "u": "https://finance.yahoo.com/markets/article/a-us-government-stake-in-nvidia-would-cost-more-than-300-billion-chart-of-the-day-162754505.html"
+      "t": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html"
      },
      {
-      "t": "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over T",
-      "u": "https://247wallst.com/investing/2026/12/05/kevin-oleary-says-he-got-slaughtered-before-he-capped-every-stock-at-5-a-66-year-old-with-1-million-in-an-sp-500-index-fund-is-over-that-line-3-times/"
+      "t": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/morning-bid-great-now-watch-053840307.html"
      },
      {
-      "t": "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.",
-      "u": "https://www.fool.com/investing/2026/12/05/elon-musk-and-jensen-huang-agree-on-ais-biggest-bottleneck-2-industrial-stocks-that-sell-the-fix/"
+      "t": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’",
+      "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-troubles-deepen-055505851.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -15841,8 +15842,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 138.63,
-    "diff_pct": 0.13,
+    "close2": 137.01,
+    "diff_pct": 1.31,
     "warn": false
    }
   },
@@ -15884,7 +15885,7 @@
     "growth": 35.7,
     "target": 71.1,
     "rec": "strong_buy",
-    "earn_days": 79,
+    "earn_days": 78,
     "news": [
      {
       "t": "Ondas Integrates AI Into BRO Platform: A Step Toward Smarter Defense?",
@@ -15944,8 +15945,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 30.89,
-    "diff_pct": 0.0,
+    "close2": 30.7,
+    "diff_pct": 0.62,
     "warn": false
    }
   },
@@ -15987,19 +15988,19 @@
     "growth": 20.9,
     "target": 89.2,
     "rec": "hold",
-    "earn_days": 53,
+    "earn_days": 52,
     "news": [
      {
-      "t": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
-      "u": "https://finance.yahoo.com/markets/article/a-us-government-stake-in-nvidia-would-cost-more-than-300-billion-chart-of-the-day-162754505.html"
+      "t": "An AI Hedge Fund Took Profits on Intel (INTC). Is the Comeback Over?",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/ai-hedge-fund-took-profits-010502429.html"
      },
      {
-      "t": "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is “Still Not Enough.” Time to Buy?",
-      "u": "https://www.tikr.com/blog/intel-is-up-45-in-a-year-doubling-its-server-chip-capacity-is-still-not-enough-time-to-buy?ref=yahoofinance&tlnk=yf-261205-m9fv249f"
+      "t": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
+      "u": "https://www.tikr.com/blog/1000-in-amd-10-years-ago-is-worth-52889-today-1000-in-the-sp-500-just-3329?ref=yahoofinance&tlnk=yf-261206-c3x2vcvm"
      },
      {
-      "t": "Intel Lost 39% in Three Months. Its Data Center Sales Just Grew 78%",
-      "u": "https://www.tikr.com/blog/intel-lost-39-in-three-months-its-data-center-sales-just-grew-78?ref=yahoofinance&tlnk=yf-261205-p538jj4h"
+      "t": "5 Stocks That Will Make You Rich in 2027",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-2027-004851597.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -16047,8 +16048,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 58.465,
-    "diff_pct": 0.08,
+    "close2": 57.48,
+    "diff_pct": 1.79,
     "warn": false
    }
   },
@@ -16090,19 +16091,19 @@
     "growth": 28.3,
     "target": 251.3,
     "rec": "buy",
-    "earn_days": 86,
+    "earn_days": 85,
     "news": [
      {
-      "t": "CrowdStrike (CRWD) Lands Federal AI Security Role After Endpoint Leader Recognition",
-      "u": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-crwd-lands-federal-ai-190849835.html"
+      "t": "CRWD Stock Alert: The Cybersecurity Rally Isn’t Over. It’s Just Getting Started.",
+      "u": "https://www.barchart.com/story/news/9162352/crwd-stock-alert-the-cybersecurity-rally-isnt-over-its-just-getting-started"
      },
      {
-      "t": "Priced for Perfection: 5 High-Flying Stocks That Can’t Risk an Earnings Miss",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/priced-perfection-5-high-flying-173736321.html"
+      "t": "Wedbush Just Added CrowdStrike to Its Best Ideas List. What This Means for CRWD Stock.",
+      "u": "https://www.barchart.com/story/news/9162233/wedbush-just-added-crowdstrike-to-its-best-ideas-list-what-this-means-for-crwd-stock"
      },
      {
-      "t": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally.",
-      "u": "https://www.barchart.com/story/news/9157017/palo-alto-jumped-14-as-cybersecurity-stocks-rallied-fundamentals-dont-fully-justify-the-rally"
+      "t": "This Cybersecurity Stock Just Topped Wall Street's Expectations, and It's Still Much Cheaper Than CrowdStrike and Palo Alto Networks",
+      "u": "https://www.fool.com/investing/2026/12/06/this-cybersecurity-stock-topped-wall-street-s-expectations-cheaper-crowdstrike-palo-alto-networks/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -16150,9 +16151,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 267.31,
-    "diff_pct": 0.0,
-    "warn": false
+    "close2": 274.5,
+    "diff_pct": -2.62,
+    "warn": true
    }
   },
   {
@@ -16193,19 +16194,19 @@
     "growth": 44.7,
     "target": 646.8,
     "rec": "strong_buy",
-    "earn_days": 58,
+    "earn_days": 57,
     "news": [
      {
-      "t": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today",
-      "u": "https://www.fool.com/investing/2026/12/05/amd-and-nvidia-are-2-of-the-leading-ai-chip-companies-here-s-the-one-i-d-invest-in-today/"
+      "t": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
+      "u": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-amd-nvidia-its-ai-chip-dominance-jensen-huang-demand/cN5WE0KR9t1"
      },
      {
-      "t": "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is “Still Not Enough.” Time to Buy?",
-      "u": "https://www.tikr.com/blog/intel-is-up-45-in-a-year-doubling-its-server-chip-capacity-is-still-not-enough-time-to-buy?ref=yahoofinance&tlnk=yf-261205-m9fv249f"
+      "t": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
+      "u": "https://www.tikr.com/blog/1000-in-amd-10-years-ago-is-worth-52889-today-1000-in-the-sp-500-just-3329?ref=yahoofinance&tlnk=yf-261206-c3x2vcvm"
      },
      {
-      "t": "Intel Lost 39% in Three Months. Its Data Center Sales Just Grew 78%",
-      "u": "https://www.tikr.com/blog/intel-lost-39-in-three-months-its-data-center-sales-just-grew-78?ref=yahoofinance&tlnk=yf-261205-p538jj4h"
+      "t": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
+      "u": "https://www.tikr.com/blog/musk-says-anthropics-founders-left-openai-because-they-didnt-trust-sam-altman-for-good-reason-microsoft-backs-openai?ref=yahoofinance&tlnk=yf-261206-7vgq9qm8"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -16253,8 +16254,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 450.63,
-    "diff_pct": 0.11,
+    "close2": 442.5,
+    "diff_pct": 1.95,
     "warn": false
    }
   },
@@ -16296,7 +16297,7 @@
     "growth": 259.6,
     "target": 36.0,
     "rec": "buy",
-    "earn_days": 102,
+    "earn_days": 101,
     "news": [
      {
       "t": "Could This Beaten-Down Space Stock Set You Up for Life?",
@@ -16356,8 +16357,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 21.425,
-    "diff_pct": 0.12,
+    "close2": 21.03,
+    "diff_pct": 2.0,
     "warn": false
    }
   },
@@ -16399,7 +16400,7 @@
     "growth": 19.3,
     "target": 456.8,
     "rec": "none",
-    "earn_days": 88,
+    "earn_days": 87,
     "news": [
      {
       "t": "EasyJet exits entire market",
@@ -16498,7 +16499,7 @@
     "growth": -5.3,
     "target": 54.9,
     "rec": "none",
-    "earn_days": 75,
+    "earn_days": 74,
     "news": [],
     "flabel": "Güncel oranlar",
     "sector": "Industrials",
@@ -16642,9 +16643,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 46.81,
-    "diff_pct": -0.06,
-    "warn": false
+    "close2": 45.75,
+    "diff_pct": 2.25,
+    "warn": true
    }
   },
   {
@@ -16685,7 +16686,7 @@
     "growth": -13.5,
     "target": 160.4,
     "rec": "none",
-    "earn_days": 87,
+    "earn_days": 86,
     "news": [],
     "flabel": "Güncel oranlar",
     "sector": "Financial Services",
@@ -16771,7 +16772,7 @@
     "growth": 3.3,
     "target": 880.9,
     "rec": "strong_buy",
-    "earn_days": 87,
+    "earn_days": 86,
     "news": [],
     "flabel": "Güncel oranlar",
     "sector": "Consumer Defensive",
@@ -16943,7 +16944,7 @@
     "growth": 2.3,
     "target": 49.3,
     "rec": "none",
-    "earn_days": 89,
+    "earn_days": 88,
     "news": [],
     "flabel": "Güncel oranlar",
     "sector": "Industrials",
@@ -17199,9 +17200,9 @@
     "margin": 7.0,
     "de": 38.8,
     "growth": -1.2,
-    "target": 117.2,
+    "target": 117.3,
     "rec": "buy",
-    "earn_days": 81,
+    "earn_days": 80,
     "news": [
      {
       "t": "Uber & Motional Launch Las Vegas Autonomous Rides: A New Milestone",
@@ -17261,9 +17262,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 62.46,
-    "diff_pct": 0.02,
-    "warn": false
+    "close2": 64.14,
+    "diff_pct": -2.6,
+    "warn": true
    }
   },
   {
@@ -17304,19 +17305,19 @@
     "growth": 168.2,
     "target": 111.2,
     "rec": "buy",
-    "earn_days": 81,
+    "earn_days": 80,
     "news": [
      {
-      "t": "CoreWeave’s $132.5 Billion Backlog Comes With a Cost Already Showing Up in Earnings",
-      "u": "https://finance.yahoo.com/technology/ai/articles/coreweave-132-5-billion-backlog-130026215.html"
+      "t": "CoreWeave CFO Defends AI Cloud Financing After $4.3B Raise: ‘We’ve Spent Years Developing And Proving This Model’",
+      "u": "https://stocktwits.com/news-articles/markets/equity/core-weave-cfo-defends-ai-cloud-financing-after-4-3-b-raise-we-ve-spent-years-developing-and-proving-this-model/cN5WPfGR9ti"
      },
      {
-      "t": "CoreWeave Sees Under $5 Billion in New Capital Needed for 2027 Backlog as AI Prices Rise",
-      "u": "https://www.marketbeat.com/instant-alerts/event-coreweave-sees-under-5-billion-in-new-capital-needed-for-2027-backlog-as-ai-prices-rise-2026-12-05/?utm_source=yahoofinance&utm_medium=yahoofinance"
+      "t": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging",
+      "u": "https://stocktwits.com/news-articles/markets/equity/elon-musk-spacex-gpu-rental-offers-eye-wateringly-high-what-crwv-nbis-charging/cN5WbRqR9tB"
      },
      {
-      "t": "CoreWeave (CRWV) Lands Meta Backed Loan As Investors Ask If The Stock Is Already Priced In",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-lands-meta-backed-102055197.html"
+      "t": "Inside Wall Street’s Fastest-Growing AI Hedge Fund: Value Aligned Research Advisors’ Top 5 Stock Picks",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/inside-wall-street-fastest-growing-010039137.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -17364,9 +17365,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 47.9,
-    "diff_pct": 0.08,
-    "warn": false
+    "close2": 46.91,
+    "diff_pct": 2.2,
+    "warn": true
    }
   },
   {
@@ -17407,19 +17408,19 @@
     "growth": 52.1,
     "target": 256.0,
     "rec": "strong_buy",
-    "earn_days": 88,
+    "earn_days": 87,
     "news": [
      {
-      "t": "Marvell Technology (MRVL) Drops Native UALink Switches As AI Customers Shift To Ethernet",
-      "u": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-drops-native-020918250.html"
+      "t": "5 Stocks That Will Make You Rich in 2027",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-2027-004851597.html"
      },
      {
-      "t": "Credo Trades at 12x Forward Earnings, Its Lowest Since at Least 2022. Its Average Since 2022 Is 85x",
-      "u": "https://www.tikr.com/blog/credo-trades-at-12x-forward-earnings-its-lowest-since-at-least-2022-its-average-since-2022-is-85x?ref=yahoofinance&tlnk=yf-261205-j99q95fx"
+      "t": "5 Jim Cramer Stock Picks With the Most Upside Heading Into 2027",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/5-jim-cramer-stock-picks-155709971.html"
      },
      {
-      "t": "Broadcom vs. Marvell Technology: Which Is the Better Custom ASIC Stock to Own for the Next 5 Years?",
-      "u": "https://www.fool.com/investing/2026/12/05/broadcom-vs-marvell-technology-which-is-the-better-custom-asic-stock-to-own-for-the-next-5-years/"
+      "t": "Prediction: This Will Be Marvell's Stock Price by the End of 2027",
+      "u": "https://www.fool.com/investing/2026/12/06/prediction-this-will-be-marvells-stock-price-by-the-end-of-2027/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -17467,9 +17468,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 151.84,
-    "diff_pct": 0.05,
-    "warn": false
+    "close2": 147.23,
+    "diff_pct": 3.18,
+    "warn": true
    }
   },
   {
@@ -17510,7 +17511,7 @@
     "growth": 55.5,
     "target": 571.5,
     "rec": "strong_buy",
-    "earn_days": 53,
+    "earn_days": 52,
     "news": [
      {
       "t": "Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?",
@@ -17570,8 +17571,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 315.76,
-    "diff_pct": -0.04,
+    "close2": 309.72,
+    "diff_pct": 1.91,
     "warn": false
    }
   },
@@ -18400,7 +18401,7 @@
     "growth": -2.6,
     "target": 29.2,
     "rec": "none",
-    "earn_days": 65,
+    "earn_days": 64,
     "news": [
      {
       "t": "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน",
@@ -18460,8 +18461,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 25.3,
-    "diff_pct": 0.04,
+    "close2": 25.01,
+    "diff_pct": 1.2,
     "warn": false
    }
   },
@@ -18503,7 +18504,7 @@
     "growth": 2.4,
     "target": 37.1,
     "rec": "none",
-    "earn_days": 72,
+    "earn_days": 71,
     "news": [
      {
       "t": "CEVA: 3 Key Takeaways for Long-Term Investors",
@@ -18563,9 +18564,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 25.205,
-    "diff_pct": -0.06,
-    "warn": false
+    "close2": 26.8,
+    "diff_pct": -6.01,
+    "warn": true
    }
   },
   {
@@ -18606,7 +18607,7 @@
     "growth": 35.8,
     "target": 121.4,
     "rec": "strong_buy",
-    "earn_days": 65,
+    "earn_days": 64,
     "news": [
      {
       "t": "3 Semiconductor Stocks To Own In December 2026",
@@ -18666,8 +18667,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 84.18,
-    "diff_pct": 0.0,
+    "close2": 83.09,
+    "diff_pct": 1.31,
     "warn": false
    }
   },
@@ -18709,7 +18710,7 @@
     "growth": -22.8,
     "target": 250.7,
     "rec": "buy",
-    "earn_days": 79,
+    "earn_days": 78,
     "news": [
      {
       "t": "Tesla’s Megafactory Texas Builds “200 Megapack 3s/Week.” Here’s Why That Matters for Tesla’s Margins",
@@ -18769,8 +18770,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 149.67,
-    "diff_pct": -0.01,
+    "close2": 147.87,
+    "diff_pct": 1.21,
     "warn": false
    }
   },
@@ -18812,8 +18813,12 @@
     "growth": 52.1,
     "target": 8.6,
     "rec": "none",
-    "earn_days": 110,
+    "earn_days": 109,
     "news": [
+     {
+      "t": "3 AI Stocks With Revenue Growth Over 12%",
+      "u": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-031205471.html"
+     },
      {
       "t": "3 AI Penny Stocks To Watch With Up To 92% Earnings Growth",
       "u": "https://finance.yahoo.com/markets/stocks/articles/3-ai-penny-stocks-watch-111024174.html"
@@ -18821,10 +18826,6 @@
      {
       "t": "Kopin Corporation Q3 2026 Earnings Call Summary",
       "u": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-kopin-corporation-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss"
-     },
-     {
-      "t": "Kopin Corp (KOPN) (Q3 2026) Earnings Call Highlights: Revenue Surges 52% on Funded Programs as ...",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/kopin-corp-kopn-q3-2026-090558074.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -18915,7 +18916,7 @@
     "growth": 63.1,
     "target": 1831.4,
     "rec": "none",
-    "earn_days": 60,
+    "earn_days": 59,
     "news": [
      {
       "t": "Intel Sinks 6% as Report That OpenAI Missed Its Revenue Target Hits AI Chip Stocks",
@@ -18975,9 +18976,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 1338.47,
-    "diff_pct": 0.09,
-    "warn": false
+    "close2": 1295.64,
+    "diff_pct": 3.4,
+    "warn": true
    }
   },
   {
@@ -19018,7 +19019,7 @@
     "growth": 62.7,
     "target": 322.6,
     "rec": "strong_buy",
-    "earn_days": 60,
+    "earn_days": 59,
     "news": [
      {
       "t": "How Rare Is MACOM's Record Operating Margin?",
@@ -19078,8 +19079,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 226.34,
-    "diff_pct": 0.0,
+    "close2": 224.81,
+    "diff_pct": 0.69,
     "warn": false
    }
   },
@@ -19181,9 +19182,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 11.58,
-    "diff_pct": 0.0,
-    "warn": false
+    "close2": 11.34,
+    "diff_pct": 2.12,
+    "warn": true
    }
   },
   {
@@ -19224,7 +19225,7 @@
     "growth": -8.1,
     "target": null,
     "rec": "none",
-    "earn_days": 45,
+    "earn_days": 44,
     "news": [
      {
       "t": "The Zacks Analyst Blog Highlights Lilly, Cisco, KLA, Oil-Dri Corp. of America and NVE",
@@ -19284,8 +19285,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 81.345,
-    "diff_pct": 0.03,
+    "close2": 81.37,
+    "diff_pct": 0.0,
     "warn": false
    }
   },
@@ -19327,7 +19328,7 @@
     "growth": 5.5,
     "target": 58.5,
     "rec": "none",
-    "earn_days": 60,
+    "earn_days": 59,
     "news": [
      {
       "t": "Power Integrations (POWI) Stock Looks Overvalued After Its Rebound",
@@ -19387,111 +19388,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 43.02,
-    "diff_pct": -0.14,
-    "warn": false
-   }
-  },
-  {
-   "symbol": "SITM",
-   "bar_closed_at": "2026-12-04T21:00:00+00:00",
-   "data_fresh": true,
-   "data_issue": null,
-   "bar_policy": "sessions-v2-2026-09-09",
-   "close": 424.31,
-   "in_buy": false,
-   "buy_low": 309.7146,
-   "buy_high": 351.8238,
-   "buy_src": "sr",
-   "buy_touch": 3,
-   "conf": 1,
-   "conf_flags": {
-    "yesil": false,
-    "yukari": false,
-    "hacim": true,
-    "rsi": false
-   },
-   "in_sell": true,
-   "sell_low": 423.582,
-   "sell_high": 465.6913,
-   "sell_conf": 3,
-   "atr_pct": 9.92,
-   "rel_vol": 1.02,
-   "dist_atr": 1.72,
-   "score": 0.0,
-   "bars": 704,
-   "status": "AZALT",
-   "status_text": "Satış bölgesinde + zayıflama — pozisyon varsa kâr al / azalt.",
-   "next": "Elinde bu hisse varsa kâr al / pozisyon azalt. Yeni alım için yanlış yer.",
-   "co": {
-    "pe": 1285.8,
-    "margin": 3.9,
-    "de": 38.1,
-    "growth": 257.4,
-    "target": 699.2,
-    "rec": "strong_buy",
-    "earn_days": 59,
-    "news": [
-     {
-      "t": "SiTime (SITM) Up 33.1% Since Last Earnings Report: Can It Continue?",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/sitime-sitm-33-1-since-153013788.html"
-     },
-     {
-      "t": "Unveiling December 2026s Premier AI Infrastructure Stocks",
-      "u": "https://finance.yahoo.com/technology/ai/articles/unveiling-december-2026s-premier-ai-151432984.html"
-     },
-     {
-      "t": "Surging Earnings Estimates Signal Upside for SiTime (SITM) Stock",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/surging-earnings-estimates-signal-upside-162002127.html"
-     }
-    ],
-    "flabel": "Güncel oranlar",
-    "sector": "Technology",
-    "forward_pe": 23.4,
-    "pe_basis": "trailing",
-    "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
-    "market_context": {
-     "version": "market-v1",
-     "benchmark": "SPY",
-     "state": "weak",
-     "reason": "Günlük kapanış SMA200 üzerinde değil",
-     "closed_at": "2026-12-04T21:00:00+00:00",
-     "stock_above_sma200": false,
-     "relative63_pct": -26.6691,
-     "role": "context",
-     "sector_state": "unknown",
-     "close": 728.0800170898438,
-     "sma200": 734.6497494506835
-    },
-    "financials": {
-     "version": "statements-v1",
-     "state": "missing",
-     "symbol": "SITM",
-     "quality_eligible": null,
-     "metrics": [],
-     "facts": [],
-     "warnings": [
-      "Karar anında erişilebilir kaynaklı finansal rapor yok"
-     ],
-     "summary": "Karar anında erişilebilir kaynaklı finansal rapor yok"
-    },
-    "shadow": {
-     "version": "shadow-v1",
-     "mode": "observation",
-     "probability": null,
-     "technical": false,
-     "technical_market": false,
-     "technical_financial": false,
-     "combined": false,
-     "market_available": true,
-     "financial_available": false,
-     "rule": "Pozitif satış, net kâr, işletme nakdi, maddi duran varlık yatırımı sonrası nakit ve özkaynak; doğrulanmış finans dışı rapor ≤200 gün. Maddi olmayan yatırımlar bu nakit ölçüsünde yoktur. Deneysel seçim koşulu."
-    }
-   },
-   "rejim_up": false,
-   "verify": {
-    "close2": 424.25,
-    "diff_pct": 0.01,
+    "close2": 42.37,
+    "diff_pct": 1.39,
     "warn": false
    }
   },
@@ -19533,7 +19431,7 @@
     "growth": -5.0,
     "target": 79.1,
     "rec": "hold",
-    "earn_days": 58,
+    "earn_days": 57,
     "news": [
      {
       "t": "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure",
@@ -19593,8 +19491,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 81.685,
-    "diff_pct": 0.01,
+    "close2": 80.33,
+    "diff_pct": 1.69,
     "warn": false
    }
   },
@@ -19636,7 +19534,7 @@
     "growth": -6.6,
     "target": 6.9,
     "rec": "none",
-    "earn_days": 115,
+    "earn_days": 114,
     "news": [
      {
       "t": "Bipartisan Energy Bill Has Many Winners",
@@ -19696,9 +19594,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 1.3599,
-    "diff_pct": 0.01,
-    "warn": false
+    "close2": 1.33,
+    "diff_pct": 2.26,
+    "warn": true
    }
   },
   {
@@ -19739,19 +19637,19 @@
     "growth": 55.5,
     "target": 462.1,
     "rec": "buy",
-    "earn_days": 66,
+    "earn_days": 65,
     "news": [
+     {
+      "t": "Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third.",
+      "u": "https://www.fool.com/investing/2026/12/06/meta-reddit-or-applovin-why-investors-may-want-to-pounce-on-2-of-these-ad-stocks-right-now-but-wait-on-the-third/"
+     },
+     {
+      "t": "AppLovin Gained More Than 70% in a Single Month. Can the Rally Continue?",
+      "u": "https://www.fool.com/investing/2026/12/06/applovin-gained-more-than-70-in-a-single-month-can-the-rally-continue/"
+     },
      {
       "t": "Our Pick Of The Best Founder Led Stocks In December 2026",
       "u": "https://finance.yahoo.com/markets/stocks/articles/pick-best-founder-led-stocks-111302898.html"
-     },
-     {
-      "t": "Howard Hughes Leadership Moves Are Good for Growth, Says Analyst. Plus, AppLovin and 3 More Stocks.",
-      "u": "https://www.barrons.com/articles/howard-hughes-leadership-moves-are-good-for-growth-plus-applovin-and-3-more-stocks-f2ec8edf?siteid=yhoof2&yptr=yahoo"
-     },
-     {
-      "t": "AppLovin vs. Snap: Which Stock Is a Better Buy for 2027?",
-      "u": "https://www.fool.com/coverage/better-buy/2026/12/04/applovin-vs-snap-which-stock-is-a-better-buy-for-2027/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -19799,8 +19697,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 387.49,
-    "diff_pct": 0.0,
+    "close2": 383.76,
+    "diff_pct": 0.97,
     "warn": false
    }
   },
@@ -19842,8 +19740,12 @@
     "growth": 49.9,
     "target": 367.1,
     "rec": "buy",
-    "earn_days": 59,
+    "earn_days": 58,
     "news": [
+     {
+      "t": "Reddit Discussions Highlight Coherent Corp. (COHR) as a Stock to Watch in 2027",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/reddit-discussions-highlight-coherent-corp-005032804.html"
+     },
      {
       "t": "Applied Optoelectronics Just Dropped 34% in a Month. Is It Time to Sell, or Load Up?",
       "u": "https://www.tikr.com/blog/applied-optoelectronics-just-dropped-34-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261205-p625ffj8"
@@ -19851,10 +19753,6 @@
      {
       "t": "Jim Cramer Calls Marvell’s Lumentum Deal “One of the Worst Deals I’ve Ever Seen.” Marvell’s Own Projections Explain Why",
       "u": "https://www.tikr.com/blog/jim-cramer-calls-marvells-lumentum-deal-one-of-the-worst-deals-ive-ever-seen-marvells-own-projections-explain-why?ref=yahoofinance&tlnk=yf-261205-85g98qjr"
-     },
-     {
-      "t": "Fear of Missing Out Is Building Around POET Technologies",
-      "u": "https://247wallst.com/investing/2026/12/04/fear-of-missing-out-is-building-around-poet-technologies/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -19902,9 +19800,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 244.315,
-    "diff_pct": -0.01,
-    "warn": false
+    "close2": 234.5,
+    "diff_pct": 4.18,
+    "warn": true
    }
   },
   {
@@ -19945,19 +19843,19 @@
     "growth": 103.4,
     "target": 476.2,
     "rec": "buy",
-    "earn_days": 81,
+    "earn_days": 80,
     "news": [
      {
-      "t": "Michael Dell Says Its Infrastructure Business Is “Roughly 4 Times Larger” Than Its Nearest Rival. It Trades at 11x Earnings",
-      "u": "https://www.tikr.com/blog/michael-dell-says-its-infrastructure-business-is-roughly-4-times-larger-than-its-nearest-rival-it-trades-at-11x-earnings?ref=yahoofinance&tlnk=yf-261205-85w2xg6r"
+      "t": "Dell Technologies (DELL) Built Colossus In 122 Days And Put AI Hardware In Focus",
+      "u": "https://finance.yahoo.com/technology/ai/articles/dell-technologies-dell-built-colossus-231457326.html"
      },
      {
-      "t": "Jim Cramer sends strong signal on 3 popular AI stocks",
-      "u": "https://www.thestreet.com/investing/jim-cramer-sends-strong-signal-on-3-popular-ai-stocks"
+      "t": "Dell Technologies (DELL) Stock Fair Value Falls As Analysts Turn More Cautious On AI Valuation",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-stock-fair-220626955.html"
      },
      {
-      "t": "5 Best Fidelity ETFs to Buy Now",
-      "u": "https://www.kiplinger.com/investing/etfs/best-fidelity-etfs"
+      "t": "No Customer Is as Demanding as Elon': Michael Dell on Building Musk's AI Supercomputer in 122 Days",
+      "u": "https://finance.yahoo.com/technology/ai/articles/no-customer-demanding-elon-michael-193006224.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -20005,9 +19903,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 354.71,
-    "diff_pct": 0.13,
-    "warn": false
+    "close2": 346.96,
+    "diff_pct": 2.37,
+    "warn": true
    }
   },
   {
@@ -20048,8 +19946,12 @@
     "growth": 53.7,
     "target": 1738.6,
     "rec": "buy",
-    "earn_days": 74,
+    "earn_days": 73,
     "news": [
+     {
+      "t": "AI Data Centers Need Cooling. Is Comfort Systems (FIX) VARA’s Smartest Bet?",
+      "u": "https://finance.yahoo.com/technology/ai/articles/ai-data-centers-cooling-comfort-010346752.html"
+     },
      {
       "t": "3 Stocks Riding The AI Data Center Buildout In The US",
       "u": "https://finance.yahoo.com/technology/ai/articles/3-stocks-riding-ai-data-160828353.html"
@@ -20057,10 +19959,6 @@
      {
       "t": "Profit-Taking Pressures Comfort Systems USA (FIX) Despite Strong Quarter",
       "u": "https://finance.yahoo.com/markets/stocks/articles/profit-taking-pressures-comfort-systems-170657524.html"
-     },
-     {
-      "t": "Can FIX's Two Core Modular Customers Anchor Its Next Growth Phase?",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/fixs-two-core-modular-customers-151400433.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -20108,8 +20006,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 1182.13,
-    "diff_pct": 0.09,
+    "close2": 1178.99,
+    "diff_pct": 0.35,
     "warn": false
    }
   },
@@ -20151,19 +20049,19 @@
     "growth": 18.4,
     "target": 171.9,
     "rec": "strong_buy",
-    "earn_days": 51,
+    "earn_days": 50,
     "news": [
+     {
+      "t": "Is Corning (GLW) Reasonably Priced After A 310% Run?",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-reasonably-priced-310-171121431.html"
+     },
+     {
+      "t": "Corning’s Next AI Opportunity Goes Beyond the Fiber Jim Cramer Likes",
+      "u": "https://finance.yahoo.com/technology/ai/articles/corning-next-ai-opportunity-goes-155648155.html"
+     },
      {
       "t": "George Soros and 16 Other Big Funds Bought Celestica Last Quarter, While 6 Sold. Who’s Right?",
       "u": "https://www.tikr.com/blog/george-soros-and-16-other-big-funds-bought-celestica-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261206-mcgqg5m4"
-     },
-     {
-      "t": "Owens Corning (OC) Down 1.7% Since Last Earnings Report: Can It Rebound?",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/owens-corning-oc-down-1-153016440.html"
-     },
-     {
-      "t": "How Much Upside is Left in Corning (GLW)? Wall Street Analysts Think 41.92%",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/much-upside-left-corning-glw-135503916.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -20211,9 +20109,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 112.975,
-    "diff_pct": -0.04,
-    "warn": false
+    "close2": 110.21,
+    "diff_pct": 2.47,
+    "warn": true
    }
   },
   {
@@ -20254,8 +20152,12 @@
     "growth": 40.5,
     "target": 391.1,
     "rec": "none",
-    "earn_days": 79,
+    "earn_days": 78,
     "news": [
+     {
+      "t": "Keysight Technologies Sees AI Testing Surge, Targets 20% Growth Despite Supply Constraints",
+      "u": "https://www.marketbeat.com/instant-alerts/event-keysight-technologies-sees-ai-testing-surge-targets-20-growth-despite-supply-constraints-2026-12-06/?utm_source=yahoofinance&utm_medium=yahoofinance"
+     },
      {
       "t": "Keysight Technologies (KEYS) Stock Trades Below Fair Value Following Its 114% Run",
       "u": "https://finance.yahoo.com/markets/stocks/articles/keysight-technologies-keys-stock-trades-181511092.html"
@@ -20263,10 +20165,6 @@
      {
       "t": "Can VIAVI Advance Open RAN Automation Through Samsung's Integration?",
       "u": "https://finance.yahoo.com/technology/articles/viavi-advance-open-ran-automation-152800279.html"
-     },
-     {
-      "t": "SNPS to Report Q4 Earnings: Should You Buy, Sell or Hold the Stock?",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/snps-report-q4-earnings-buy-124000007.html"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -20314,9 +20212,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 291.71,
-    "diff_pct": 0.01,
-    "warn": false
+    "close2": 302.66,
+    "diff_pct": -3.61,
+    "warn": true
    }
   },
   {
@@ -20357,7 +20255,7 @@
     "growth": 69.8,
     "target": 394.0,
     "rec": "buy",
-    "earn_days": 52,
+    "earn_days": 51,
     "news": [
      {
       "t": "Teradyne is Overvalued at 21.34X P/E: Should You Still Buy the Stock?",
@@ -20417,9 +20315,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 235.56,
-    "diff_pct": 0.02,
-    "warn": false
+    "close2": 229.65,
+    "diff_pct": 2.59,
+    "warn": true
    }
   },
   {
@@ -20460,19 +20358,19 @@
     "growth": 297.5,
     "target": 43.6,
     "rec": "hold",
-    "earn_days": 58,
+    "earn_days": 57,
     "news": [
      {
-      "t": "Supermicro Stock Faces Dense Storage Launch And Compliance Questions",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/supermicro-stock-faces-dense-storage-131035232.html"
+      "t": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’",
+      "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-troubles-deepen-055505851.html"
      },
      {
-      "t": "How a Delivery Timing Shift Helped Super Micro Reach Record Sales of $19.9 Billion",
-      "u": "https://finance.yahoo.com/technology/ai/articles/delivery-timing-shift-helped-super-130016600.html"
+      "t": "3 AI Infrastructure Stocks Retail Investors May Watch as Nvidia China Pressure Grows",
+      "u": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-retail-051750684.html"
      },
      {
-      "t": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
-      "u": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/"
+      "t": "Super Micro Just Posted a $19.9 Billion Quarter. Why Is the Stock Down 48% in Six Months?",
+      "u": "https://www.tikr.com/blog/super-micro-just-posted-a-19-9-billion-quarter-why-is-the-stock-down-48-in-six-months?ref=yahoofinance&tlnk=yf-261206-j45vrg72"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -20520,8 +20418,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 24.53,
-    "diff_pct": 0.0,
+    "close2": 24.13,
+    "diff_pct": 1.66,
     "warn": false
    }
   },
@@ -20564,19 +20462,19 @@
     "growth": 72.7,
     "target": 90.3,
     "rec": "buy",
-    "earn_days": 81,
+    "earn_days": 80,
     "news": [
+     {
+      "t": "Rocket Lab’s Neutron Delay Puts Jim Cramer’s Speculative Pick to the Test",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-neutron-delay-puts-155523191.html"
+     },
+     {
+      "t": "Musk Calls SpaceX’s Lead in Mass to Orbit “an SI Curve.” Rocket Lab Is Chasing It",
+      "u": "https://www.tikr.com/blog/musk-calls-spacexs-lead-in-mass-to-orbit-an-si-curve-rocket-lab-is-chasing-it?ref=yahoofinance&tlnk=yf-261206-7cq28m8p"
+     },
      {
       "t": "A New 2X Space ETF Just Launched With Only 3 Stocks. Here's the 1 I'd Own Outright.",
       "u": "https://www.fool.com/investing/2026/12/05/a-new-2x-space-etf-just-launched-with-only-3-stocks-heres-the-1-id-own-outright/"
-     },
-     {
-      "t": "Here's What $10,000 Split Evenly Across SpaceX, Rocket Lab, and AST SpaceMobile Could Be Worth by 2030",
-      "u": "https://www.fool.com/investing/2026/12/05/heres-what-10000-split-evenly-across-spacex-rocket-lab-and-ast-spacemobile-could-be-worth-by-2030/"
-     },
-     {
-      "t": "2 Space Stocks That Could Make You Richer in 2027",
-      "u": "https://www.fool.com/investing/2026/12/05/2-space-stocks-that-could-make-you-richer-in-2027/"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -20624,8 +20522,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 55.92,
-    "diff_pct": 0.02,
+    "close2": 55.73,
+    "diff_pct": 0.36,
     "warn": false
    }
   },
@@ -20754,7 +20652,7 @@
     "growth": 42.2,
     "target": 441.3,
     "rec": "strong_buy",
-    "earn_days": 73,
+    "earn_days": 72,
     "news": [
      {
       "t": "Missed Out On Analog Devices' Run? Here Is What Holders Saw",
@@ -20814,9 +20712,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 350.13,
-    "diff_pct": -0.01,
-    "warn": false
+    "close2": 342.32,
+    "diff_pct": 2.27,
+    "warn": true
    }
   },
   {
@@ -20857,8 +20755,12 @@
     "growth": 61.0,
     "target": 979.0,
     "rec": "strong_buy",
-    "earn_days": 51,
+    "earn_days": 50,
     "news": [
+     {
+      "t": "Goldman Warns of “Not Enough Data Center Shells” by 2028. Micron Has 75% of 2027 Sold",
+      "u": "https://www.tikr.com/blog/goldman-warns-of-not-enough-data-center-shells-by-2028-micron-has-75-of-2027-sold?ref=yahoofinance&tlnk=yf-261206-vgrg594j"
+     },
      {
       "t": "Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?",
       "u": "https://247wallst.com/investing/2026/12/05/micron-is-down-11-in-a-month-goldman-sachs-just-upgraded-it-to-buy-with-a-1100-target-can-mu-get-back-to-800/"
@@ -20866,10 +20768,6 @@
      {
       "t": "Cisco Stock And AI Infrastructure Names Worth Watching Before the Fed Decision",
       "u": "https://finance.yahoo.com/technology/ai/articles/cisco-stock-ai-infrastructure-names-091257898.html"
-     },
-     {
-      "t": "Strategy Sinks 9% as Bitcoin Hits 28-Month Low on Quantum Fears: Saylor Says There’s “No Credible Quantum Computer”",
-      "u": "https://www.tikr.com/blog/strategy-sinks-9-as-bitcoin-hits-28-month-low-on-quantum-fears-saylor-says-theres-no-credible-quantum-computer?ref=yahoofinance&tlnk=yf-261204-9gp2mqp9"
      }
     ],
     "flabel": "Güncel oranlar",
@@ -20917,9 +20815,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 542.78,
-    "diff_pct": 0.06,
-    "warn": false
+    "close2": 531.11,
+    "diff_pct": 2.26,
+    "warn": true
    }
   },
   {
@@ -21132,7 +21030,7 @@
     "growth": 6.2,
     "target": 54.4,
     "rec": "buy",
-    "earn_days": 88,
+    "earn_days": 87,
     "news": [
      {
       "t": "What Investors Overlooked Before Ambarella Fell 53%",
@@ -21149,7 +21047,7 @@
     ],
     "flabel": "Güncel oranlar",
     "sector": "Technology",
-    "forward_pe": 33.6,
+    "forward_pe": 318.2,
     "pe_basis": "trailing",
     "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
     "market_context": {
@@ -21192,8 +21090,8 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 35.38,
-    "diff_pct": 0.25,
+    "close2": 35.29,
+    "diff_pct": 0.51,
     "warn": false
    }
   },
@@ -21235,7 +21133,7 @@
     "growth": 46.9,
     "target": 25.5,
     "rec": "strong_buy",
-    "earn_days": 87,
+    "earn_days": 86,
     "news": [
      {
       "t": "Everspin: 3 Key Takeaways for Long-Term Investors",
@@ -21295,9 +21193,9 @@
    },
    "rejim_up": false,
    "verify": {
-    "close2": 11.92,
-    "diff_pct": 0.0,
-    "warn": false
+    "close2": 11.62,
+    "diff_pct": 2.58,
+    "warn": true
    }
   }
  ],
@@ -21309,6 +21207,7 @@
   "MCARD.IS",
   "NETCD.IS",
   "QRVO",
+  "SITM",
   "SKHY",
   "SMSN",
   "SPCX",
@@ -21320,6 +21219,7 @@
   "ZSIL": "yok",
   "SMSN": "yok",
   "VADELI.IS": "yok",
+  "SITM": "yok",
   "SPCX": "kisa",
   "SKHY": "kisa",
   "EMPAE.IS": "kisa",

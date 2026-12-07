@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07 10:05",
+ "generated_at": "2026-12-07 16:57",
  "tf": "4h",
  "rows": [
   {
@@ -70,8 +70,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 11.94,
-    "diff_pct": 0.17,
+    "close2": 11.9319,
+    "diff_pct": 0.24,
     "warn": false
    }
   },
@@ -143,9 +143,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 96.91,
-    "diff_pct": 0.57,
-    "warn": false
+    "close2": 94.719,
+    "diff_pct": 2.89,
+    "warn": true
    }
   },
   {
@@ -216,8 +216,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 383.6,
-    "diff_pct": 1.01,
+    "close2": 382.244,
+    "diff_pct": 1.37,
     "warn": false
    }
   },
@@ -289,8 +289,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 114.57,
-    "diff_pct": -0.13,
+    "close2": 113.3536,
+    "diff_pct": 0.94,
     "warn": false
    }
   },
@@ -362,8 +362,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 131.52,
-    "diff_pct": 0.38,
+    "close2": 132.97,
+    "diff_pct": -0.71,
     "warn": false
    }
   },
@@ -436,79 +436,10 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 31.72,
-    "diff_pct": -0.19,
+    "close2": 31.8836,
+    "diff_pct": -0.7,
     "warn": false
    }
-  },
-  {
-   "symbol": "BZ=F",
-   "bar_closed_at": "2026-12-04T21:00:00+00:00",
-   "data_fresh": false,
-   "data_issue": "Beklenen son kapalı mum eksik",
-   "bar_policy": "sessions-v2-2026-09-09",
-   "close": 91.69,
-   "in_buy": false,
-   "buy_low": 88.2863,
-   "buy_high": 90.0137,
-   "buy_src": "sr",
-   "buy_touch": 1,
-   "conf": 4,
-   "conf_flags": {
-    "yesil": true,
-    "yukari": true,
-    "hacim": true,
-    "rsi": true
-   },
-   "in_sell": true,
-   "sell_low": 91.5263,
-   "sell_high": 93.2537,
-   "sell_conf": 0,
-   "atr_pct": 1.88,
-   "rel_vol": 1.12,
-   "dist_atr": 0.97,
-   "score": 5.0,
-   "bars": 1100,
-   "status": "BEKLE",
-   "status_text": "Güncel kapalı mum doğrulanamadı.",
-   "next": "Veri yenilenene kadar teknik karar bekler.",
-   "co": {
-    "pe": null,
-    "margin": null,
-    "de": null,
-    "growth": null,
-    "target": null,
-    "rec": null,
-    "earn_days": null,
-    "news": [
-     {
-      "t": "Gas prices likely to drop below $4 a gallon in the next week if oil prices keep declining, analyst says",
-      "u": "https://finance.yahoo.com/markets/article/gasoline-could-fall-below-4-in-the-next-week-as-oil-prices-drop-says-analyst-171201913.html"
-     },
-     {
-      "t": "Stocks rebound as oil prices sink, Anthropic releases Q3 financials: AlphaCheck",
-      "u": "https://finance.yahoo.com/markets/article/stocks-rebound-as-oil-prices-ease-anthropic-releases-3rd-quarter-financials-alphacheck-150044554.html"
-     },
-     {
-      "t": "Stock market today: Dow, S&P 500, Nasdaq rise as Fed holds rates steady, Big Tech earnings loom",
-      "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-fed-holds-rates-steady-in-split-vote-185837696.html"
-     }
-    ],
-    "flabel": "Güncel oranlar",
-    "sector": null,
-    "forward_pe": null,
-    "pe_basis": "trailing",
-    "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
-    "market_context": {
-     "version": "market-v1",
-     "benchmark": null,
-     "state": "unknown",
-     "reason": "Birleşik değerlendirme günlük taramada üretilir",
-     "role": "context"
-    }
-   },
-   "rejim_up": null,
-   "verify": null
   },
   {
    "symbol": "BNO",
@@ -578,8 +509,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 60.9485,
-    "diff_pct": -1.52,
+    "close2": 60.45,
+    "diff_pct": -0.71,
     "warn": false
    }
   },
@@ -651,8 +582,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 22.7012,
-    "diff_pct": -1.02,
+    "close2": 22.49,
+    "diff_pct": -0.09,
     "warn": false
    }
   },
@@ -711,8 +642,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 45.45,
-    "diff_pct": -0.12,
+    "close2": 45.7,
+    "diff_pct": -0.67,
     "warn": false
    }
   },
@@ -784,8 +715,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 140.0,
-    "diff_pct": -0.99,
+    "close2": 139.19,
+    "diff_pct": -0.41,
     "warn": false
    }
   },
@@ -857,8 +788,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 182.61,
-    "diff_pct": -0.18,
+    "close2": 182.37,
+    "diff_pct": -0.04,
     "warn": false
    }
   },
@@ -931,8 +862,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 202.5,
-    "diff_pct": 0.03,
+    "close2": 202.46,
+    "diff_pct": 0.05,
     "warn": false
    }
   },
@@ -1004,9 +935,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 595.35,
-    "diff_pct": -1.45,
-    "warn": false
+    "close2": 574.0,
+    "diff_pct": 2.22,
+    "warn": true
    }
   },
   {
@@ -1077,8 +1008,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 485.0,
-    "diff_pct": 0.05,
+    "close2": 487.98,
+    "diff_pct": -0.56,
     "warn": false
    }
   },
@@ -1150,8 +1081,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 180.5,
-    "diff_pct": -0.26,
+    "close2": 183.2687,
+    "diff_pct": -1.77,
     "warn": false
    }
   },
@@ -1223,9 +1154,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 142.86,
-    "diff_pct": 1.97,
-    "warn": false
+    "close2": 140.9095,
+    "diff_pct": 3.38,
+    "warn": true
    }
   },
   {
@@ -1296,9 +1227,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 30.05,
-    "diff_pct": 2.0,
-    "warn": false
+    "close2": 29.5,
+    "diff_pct": 3.9,
+    "warn": true
    }
   },
   {
@@ -1369,9 +1300,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 260.26,
-    "diff_pct": 3.15,
-    "warn": true
+    "close2": 264.55,
+    "diff_pct": 1.48,
+    "warn": false
    }
   },
   {
@@ -1442,8 +1373,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 64.966,
-    "diff_pct": 2.13,
+    "close2": 64.7204,
+    "diff_pct": 2.52,
     "warn": true
    }
   },
@@ -1515,8 +1446,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 542.3,
-    "diff_pct": 0.92,
+    "close2": 554.8488,
+    "diff_pct": -1.37,
     "warn": false
    }
   },
@@ -1588,8 +1519,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 285.7478,
-    "diff_pct": -0.16,
+    "close2": 288.4725,
+    "diff_pct": -1.1,
     "warn": false
    }
   },
@@ -1661,8 +1592,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 1424.0,
-    "diff_pct": -0.04,
+    "close2": 1440.29,
+    "diff_pct": -1.17,
     "warn": false
    }
   },
@@ -1734,8 +1665,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 253.4142,
-    "diff_pct": 0.38,
+    "close2": 255.25,
+    "diff_pct": -0.34,
     "warn": false
    }
   },
@@ -1876,8 +1807,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 430.99,
-    "diff_pct": -0.03,
+    "close2": 434.63,
+    "diff_pct": -0.87,
     "warn": false
    }
   },
@@ -1949,8 +1880,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 623.0,
-    "diff_pct": 0.69,
+    "close2": 627.75,
+    "diff_pct": -0.07,
     "warn": false
    }
   },
@@ -2022,8 +1953,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 441.21,
-    "diff_pct": 2.14,
+    "close2": 424.6356,
+    "diff_pct": 6.12,
     "warn": true
    }
   },
@@ -2095,8 +2026,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 127.02,
-    "diff_pct": -0.23,
+    "close2": 128.0,
+    "diff_pct": -0.99,
     "warn": false
    }
   },
@@ -2168,21 +2099,21 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 726.188,
-    "diff_pct": 0.27,
+    "close2": 724.6843,
+    "diff_pct": 0.48,
     "warn": false
    }
   },
   {
-   "symbol": "USDTRY=X",
-   "bar_closed_at": "2026-12-07T04:00:00+00:00",
+   "symbol": "GC=F",
+   "bar_closed_at": "2026-12-07T11:00:00+00:00",
    "data_fresh": true,
    "data_issue": null,
    "bar_policy": "sessions-v2-2026-09-09",
-   "close": 51.0166,
+   "close": 3797.0,
    "in_buy": false,
-   "buy_low": 50.4984,
-   "buy_high": 50.6306,
+   "buy_low": 3568.9793,
+   "buy_high": 3620.6208,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 3,
@@ -2193,14 +2124,14 @@
     "rsi": true
    },
    "in_sell": true,
-   "sell_low": 50.9646,
-   "sell_high": 51.0968,
-   "sell_conf": 0,
-   "atr_pct": 0.26,
-   "rel_vol": null,
-   "dist_atr": 2.92,
+   "sell_low": 3777.7793,
+   "sell_high": 3829.4209,
+   "sell_conf": 1,
+   "atr_pct": 1.36,
+   "rel_vol": 0.65,
+   "dist_atr": 3.42,
    "score": 3.0,
-   "bars": 1556,
+   "bars": 1111,
    "status": "TEPEDE",
    "status_text": "Satış bölgesinde — zayıflama teyidi henüz yok.",
    "next": "Tepe bölgesinde ama düşüş kanıtı yok — elindeyse kâr koruma planla, yoksa uzak dur.",
@@ -2212,7 +2143,20 @@
     "target": null,
     "rec": null,
     "earn_days": null,
-    "news": [],
+    "news": [
+     {
+      "t": "Gold Prices Retreat After 3 Days Of Gains On Fed Rate Hike Fears: Peter Schiff Says ‘Buy’ Before Prices Climb Higher",
+      "u": "https://stocktwits.com/news-articles/markets/equity/gold-prices-retreat-after-3-days-of-gains-on-fed-rate-hike-fears-peter-schiff-says-buy-before-prices-climb-higher/cN5Wey4R9t8"
+     },
+     {
+      "t": "NovaGold Resources (TSX:NG) Moved, What Is Behind The Fresh Attention?",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/novagold-resources-tsx-ng-moved-042228045.html"
+     },
+     {
+      "t": "Small Caps Snapshot: Resolution Minerals, Dalaroo Metals, D3 Energy and Noble Helium",
+      "u": "https://finance.yahoo.com/video/small-caps-snapshot-resolution-minerals-034516314.html"
+     }
+    ],
     "flabel": "Güncel oranlar",
     "sector": null,
     "forward_pe": null,
@@ -2357,8 +2301,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 342.32,
-    "diff_pct": 2.28,
+    "close2": 341.27,
+    "diff_pct": 2.6,
     "warn": true
    }
   },
@@ -2430,9 +2374,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 315.5,
-    "diff_pct": 1.87,
-    "warn": false
+    "close2": 311.5,
+    "diff_pct": 3.18,
+    "warn": true
    }
   },
   {
@@ -2503,8 +2447,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 85.01,
-    "diff_pct": -0.65,
+    "close2": 85.4338,
+    "diff_pct": -1.14,
     "warn": false
    }
   },
@@ -2576,8 +2520,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 99.5,
-    "diff_pct": 3.02,
+    "close2": 94.3409,
+    "diff_pct": 8.65,
     "warn": true
    }
   },
@@ -2649,8 +2593,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 1295.64,
-    "diff_pct": 3.31,
+    "close2": 1295.26,
+    "diff_pct": 3.34,
     "warn": true
    }
   },
@@ -2722,8 +2666,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 42.37,
-    "diff_pct": 1.53,
+    "close2": 42.96,
+    "diff_pct": 0.14,
     "warn": false
    }
   },
@@ -2795,8 +2739,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 160.836,
-    "diff_pct": 0.69,
+    "close2": 159.0858,
+    "diff_pct": 1.8,
     "warn": false
    }
   },
@@ -2941,8 +2885,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 121.24,
-    "diff_pct": -0.77,
+    "close2": 120.31,
+    "diff_pct": 0.0,
     "warn": false
    }
   },
@@ -3014,8 +2958,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 47.13,
-    "diff_pct": 0.17,
+    "close2": 47.12,
+    "diff_pct": 0.19,
     "warn": false
    }
   },
@@ -3087,8 +3031,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 186.29,
-    "diff_pct": 2.81,
+    "close2": 181.33,
+    "diff_pct": 5.63,
     "warn": true
    }
   },
@@ -3160,8 +3104,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 291.26,
-    "diff_pct": 0.6,
+    "close2": 290.512,
+    "diff_pct": 0.86,
     "warn": false
    }
   },
@@ -3233,8 +3177,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 62.1,
-    "diff_pct": 1.63,
+    "close2": 62.0758,
+    "diff_pct": 1.67,
     "warn": false
    }
   },
@@ -3306,8 +3250,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 449.4,
-    "diff_pct": 0.14,
+    "close2": 452.483,
+    "diff_pct": -0.54,
     "warn": false
    }
   },
@@ -3379,8 +3323,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 344.9433,
-    "diff_pct": 0.22,
+    "close2": 347.55,
+    "diff_pct": -0.54,
     "warn": false
    }
   },
@@ -3452,8 +3396,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 162.7954,
-    "diff_pct": -0.32,
+    "close2": 163.496,
+    "diff_pct": -0.75,
     "warn": false
    }
   },
@@ -3525,9 +3469,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 485.6,
-    "diff_pct": -3.91,
-    "warn": true
+    "close2": 473.58,
+    "diff_pct": -1.47,
+    "warn": false
    }
   },
   {
@@ -3598,9 +3542,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 274.98,
-    "diff_pct": -2.79,
-    "warn": true
+    "close2": 268.87,
+    "diff_pct": -0.58,
+    "warn": false
    }
   },
   {
@@ -3672,8 +3616,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 208.95,
-    "diff_pct": 0.87,
+    "close2": 208.25,
+    "diff_pct": 1.21,
     "warn": false
    }
   },
@@ -3745,42 +3689,42 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 21.03,
-    "diff_pct": 1.85,
+    "close2": 21.25,
+    "diff_pct": 0.8,
     "warn": false
    }
   },
   {
-   "symbol": "GC=F",
-   "bar_closed_at": "2026-12-07T03:00:00+00:00",
+   "symbol": "USDTRY=X",
+   "bar_closed_at": "2026-12-07T12:00:00+00:00",
    "data_fresh": true,
    "data_issue": null,
    "bar_policy": "sessions-v2-2026-09-09",
-   "close": 3798.6001,
+   "close": 51.0196,
    "in_buy": false,
-   "buy_low": 3567.3792,
-   "buy_high": 3622.2209,
+   "buy_low": 50.4985,
+   "buy_high": 50.6305,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 2,
    "conf_flags": {
-    "yesil": false,
-    "yukari": true,
+    "yesil": true,
+    "yukari": false,
     "hacim": false,
     "rsi": true
    },
    "in_sell": true,
-   "sell_low": 3776.1792,
-   "sell_high": 3831.0209,
-   "sell_conf": 2,
-   "atr_pct": 1.44,
-   "rel_vol": 0.81,
-   "dist_atr": 3.22,
+   "sell_low": 50.9908,
+   "sell_high": 51.1229,
+   "sell_conf": 0,
+   "atr_pct": 0.26,
+   "rel_vol": null,
+   "dist_atr": 2.95,
    "score": 2.0,
-   "bars": 1109,
-   "status": "AZALT",
-   "status_text": "Satış bölgesinde + zayıflama — pozisyon varsa kâr al / azalt.",
-   "next": "Elinde bu hisse varsa kâr al / pozisyon azalt. Yeni alım için yanlış yer.",
+   "bars": 1558,
+   "status": "TEPEDE",
+   "status_text": "Satış bölgesinde — zayıflama teyidi henüz yok.",
+   "next": "Tepe bölgesinde ama düşüş kanıtı yok — elindeyse kâr koruma planla, yoksa uzak dur.",
    "co": {
     "pe": null,
     "margin": null,
@@ -3789,20 +3733,7 @@
     "target": null,
     "rec": null,
     "earn_days": null,
-    "news": [
-     {
-      "t": "Gold Prices Retreat After 3 Days Of Gains On Fed Rate Hike Fears: Peter Schiff Says ‘Buy’ Before Prices Climb Higher",
-      "u": "https://stocktwits.com/news-articles/markets/equity/gold-prices-retreat-after-3-days-of-gains-on-fed-rate-hike-fears-peter-schiff-says-buy-before-prices-climb-higher/cN5Wey4R9t8"
-     },
-     {
-      "t": "NovaGold Resources (TSX:NG) Moved, What Is Behind The Fresh Attention?",
-      "u": "https://finance.yahoo.com/markets/stocks/articles/novagold-resources-tsx-ng-moved-042228045.html"
-     },
-     {
-      "t": "Small Caps Snapshot: Resolution Minerals, Dalaroo Metals, D3 Energy and Noble Helium",
-      "u": "https://finance.yahoo.com/video/small-caps-snapshot-resolution-minerals-034516314.html"
-     }
-    ],
+    "news": [],
     "flabel": "Güncel oranlar",
     "sector": null,
     "forward_pe": null,
@@ -3887,8 +3818,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 49.0178,
-    "diff_pct": -1.59,
+    "close2": 49.0,
+    "diff_pct": -1.55,
     "warn": false
    }
   },
@@ -3960,8 +3891,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 86.58,
-    "diff_pct": -1.41,
+    "close2": 85.8,
+    "diff_pct": -0.51,
     "warn": false
    }
   },
@@ -4033,9 +3964,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 25.01,
-    "diff_pct": 1.16,
-    "warn": false
+    "close2": 24.4904,
+    "diff_pct": 3.31,
+    "warn": true
    }
   },
   {
@@ -4175,8 +4106,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 143.45,
-    "diff_pct": 0.32,
+    "close2": 143.69,
+    "diff_pct": 0.15,
     "warn": false
    }
   },
@@ -4248,9 +4179,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 224.81,
-    "diff_pct": 0.68,
-    "warn": false
+    "close2": 218.1427,
+    "diff_pct": 3.76,
+    "warn": true
    }
   },
   {
@@ -4321,8 +4252,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 80.0,
-    "diff_pct": 0.36,
+    "close2": 79.6203,
+    "diff_pct": 0.84,
     "warn": false
    }
   },
@@ -4394,8 +4325,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 42.55,
-    "diff_pct": 2.94,
+    "close2": 41.5,
+    "diff_pct": 5.54,
     "warn": true
    }
   },
@@ -4467,8 +4398,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 102.0,
-    "diff_pct": 3.31,
+    "close2": 100.69,
+    "diff_pct": 4.66,
     "warn": true
    }
   },
@@ -4540,9 +4471,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 20.1821,
-    "diff_pct": 1.38,
-    "warn": false
+    "close2": 19.45,
+    "diff_pct": 5.19,
+    "warn": true
    }
   },
   {
@@ -4613,9 +4544,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 43.532,
-    "diff_pct": 0.8,
-    "warn": false
+    "close2": 42.7874,
+    "diff_pct": 2.55,
+    "warn": true
    }
   },
   {
@@ -4686,9 +4617,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 41.32,
-    "diff_pct": 0.94,
-    "warn": false
+    "close2": 40.6578,
+    "diff_pct": 2.59,
+    "warn": true
    }
   },
   {
@@ -4759,8 +4690,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 45.36,
-    "diff_pct": -0.04,
+    "close2": 45.5796,
+    "diff_pct": -0.53,
     "warn": false
    }
   },
@@ -4832,8 +4763,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 358.1663,
-    "diff_pct": -0.5,
+    "close2": 356.353,
+    "diff_pct": 0.01,
     "warn": false
    }
   },
@@ -4905,8 +4836,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 349.71,
-    "diff_pct": 2.52,
+    "close2": 345.3,
+    "diff_pct": 3.83,
     "warn": true
    }
   },
@@ -4978,8 +4909,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 58.0,
-    "diff_pct": -0.03,
+    "close2": 58.128,
+    "diff_pct": -0.25,
     "warn": false
    }
   },
@@ -5051,8 +4982,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 1104.33,
-    "diff_pct": 0.07,
+    "close2": 1115.0138,
+    "diff_pct": -0.89,
     "warn": false
    }
   },
@@ -5124,8 +5055,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 205.93,
-    "diff_pct": 0.16,
+    "close2": 206.2612,
+    "diff_pct": -0.0,
     "warn": false
    }
   },
@@ -5197,8 +5128,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 60.17,
-    "diff_pct": 0.65,
+    "close2": 60.5,
+    "diff_pct": 0.1,
     "warn": false
    }
   },
@@ -5270,10 +5201,79 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 45.75,
-    "diff_pct": 2.19,
+    "close2": 45.55,
+    "diff_pct": 2.63,
     "warn": true
    }
+  },
+  {
+   "symbol": "BZ=F",
+   "bar_closed_at": "2026-12-07T13:00:00+00:00",
+   "data_fresh": true,
+   "data_issue": null,
+   "bar_policy": "sessions-v2-2026-09-09",
+   "close": 91.76,
+   "in_buy": false,
+   "buy_low": 88.325,
+   "buy_high": 89.975,
+   "buy_src": "sr",
+   "buy_touch": 1,
+   "conf": 1,
+   "conf_flags": {
+    "yesil": false,
+    "yukari": false,
+    "hacim": true,
+    "rsi": false
+   },
+   "in_sell": true,
+   "sell_low": 91.565,
+   "sell_high": 93.215,
+   "sell_conf": 3,
+   "atr_pct": 1.8,
+   "rel_vol": 1.02,
+   "dist_atr": 1.08,
+   "score": 1.0,
+   "bars": 1103,
+   "status": "AZALT",
+   "status_text": "Satış bölgesinde + zayıflama — pozisyon varsa kâr al / azalt.",
+   "next": "Elinde bu hisse varsa kâr al / pozisyon azalt. Yeni alım için yanlış yer.",
+   "co": {
+    "pe": null,
+    "margin": null,
+    "de": null,
+    "growth": null,
+    "target": null,
+    "rec": null,
+    "earn_days": null,
+    "news": [
+     {
+      "t": "Gas prices likely to drop below $4 a gallon in the next week if oil prices keep declining, analyst says",
+      "u": "https://finance.yahoo.com/markets/article/gasoline-could-fall-below-4-in-the-next-week-as-oil-prices-drop-says-analyst-171201913.html"
+     },
+     {
+      "t": "Stocks rebound as oil prices sink, Anthropic releases Q3 financials: AlphaCheck",
+      "u": "https://finance.yahoo.com/markets/article/stocks-rebound-as-oil-prices-ease-anthropic-releases-3rd-quarter-financials-alphacheck-150044554.html"
+     },
+     {
+      "t": "Stock market today: Dow, S&P 500, Nasdaq rise as Fed holds rates steady, Big Tech earnings loom",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-fed-holds-rates-steady-in-split-vote-185837696.html"
+     }
+    ],
+    "flabel": "Güncel oranlar",
+    "sector": null,
+    "forward_pe": null,
+    "pe_basis": "trailing",
+    "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
+    "market_context": {
+     "version": "market-v1",
+     "benchmark": null,
+     "state": "unknown",
+     "reason": "Birleşik değerlendirme günlük taramada üretilir",
+     "role": "context"
+    }
+   },
+   "rejim_up": null,
+   "verify": null
   },
   {
    "symbol": "DBE",
@@ -5330,8 +5330,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 33.99,
-    "diff_pct": 0.0,
+    "close2": 34.01,
+    "diff_pct": -0.06,
     "warn": false
    }
   },
@@ -5403,9 +5403,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 64.47,
-    "diff_pct": -3.12,
-    "warn": true
+    "close2": 63.6,
+    "diff_pct": -1.79,
+    "warn": false
    }
   },
   {
@@ -5476,8 +5476,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 192.49,
-    "diff_pct": 2.03,
+    "close2": 189.8242,
+    "diff_pct": 3.47,
     "warn": true
    }
   },
@@ -5549,9 +5549,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 277.4,
-    "diff_pct": 1.69,
-    "warn": false
+    "close2": 275.9875,
+    "diff_pct": 2.21,
+    "warn": true
    }
   },
   {
@@ -5622,8 +5622,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 112.11,
-    "diff_pct": -0.09,
+    "close2": 110.0,
+    "diff_pct": 1.83,
     "warn": false
    }
   },
@@ -5695,9 +5695,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 83.09,
-    "diff_pct": 1.31,
-    "warn": false
+    "close2": 81.0,
+    "diff_pct": 3.93,
+    "warn": true
    }
   },
   {
@@ -5768,8 +5768,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 147.87,
-    "diff_pct": 1.22,
+    "close2": 147.5592,
+    "diff_pct": 1.43,
     "warn": false
    }
   },
@@ -5841,9 +5841,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 184.3,
-    "diff_pct": -0.06,
-    "warn": false
+    "close2": 179.51,
+    "diff_pct": 2.61,
+    "warn": true
    }
   },
   {
@@ -5914,7 +5914,7 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 226.43,
+    "close2": 226.42,
     "diff_pct": -1.94,
     "warn": false
    }
@@ -5987,39 +5987,39 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 80.33,
-    "diff_pct": 1.69,
-    "warn": false
+    "close2": 79.974,
+    "diff_pct": 2.14,
+    "warn": true
    }
   },
   {
    "symbol": "SVUSA.SW",
-   "bar_closed_at": "2026-12-04T16:30:00+00:00",
+   "bar_closed_at": "2026-12-07T12:00:00+00:00",
    "data_fresh": true,
    "data_issue": null,
    "bar_policy": "sessions-v2-2026-09-09",
-   "close": 424.3,
+   "close": 423.8,
    "in_buy": false,
-   "buy_low": 352.5992,
-   "buy_high": 366.2008,
+   "buy_low": 352.9278,
+   "buy_high": 365.8721,
    "buy_src": "sr",
    "buy_touch": 1,
    "conf": 1,
    "conf_flags": {
     "yesil": false,
-    "yukari": true,
+    "yukari": false,
     "hacim": false,
-    "rsi": false
+    "rsi": true
    },
    "in_sell": false,
-   "sell_low": 484.6992,
-   "sell_high": 498.3008,
-   "sell_conf": 1,
-   "atr_pct": 3.21,
-   "rel_vol": 0.14,
-   "dist_atr": 4.27,
+   "sell_low": 485.0279,
+   "sell_high": 497.9721,
+   "sell_conf": 2,
+   "atr_pct": 3.05,
+   "rel_vol": 0.91,
+   "dist_atr": 4.48,
    "score": 1.0,
-   "bars": 442,
+   "bars": 443,
    "status": "BEKLE",
    "status_text": "İki bölge arasında — net avantaj yok.",
    "next": "İki bölge arasında — ne alım ne satış avantajı var. Bu hissede bugün yapılacak işlem yok.",
@@ -6116,9 +6116,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 78.28,
-    "diff_pct": 1.32,
-    "warn": false
+    "close2": 77.45,
+    "diff_pct": 2.4,
+    "warn": true
    }
   },
   {
@@ -6189,8 +6189,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 176.76,
-    "diff_pct": 0.6,
+    "close2": 175.795,
+    "diff_pct": 1.15,
     "warn": false
    }
   },
@@ -6262,8 +6262,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 244.59,
-    "diff_pct": 1.4,
+    "close2": 243.88,
+    "diff_pct": 1.7,
     "warn": false
    }
   },
@@ -6335,8 +6335,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 272.24,
-    "diff_pct": -0.62,
+    "close2": 274.05,
+    "diff_pct": -1.28,
     "warn": false
    }
   },
@@ -6408,9 +6408,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 24.0977,
-    "diff_pct": 1.79,
-    "warn": false
+    "close2": 23.5447,
+    "diff_pct": 4.18,
+    "warn": true
    }
   },
   {
@@ -6481,9 +6481,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 313.53,
-    "diff_pct": 1.08,
-    "warn": false
+    "close2": 308.3651,
+    "diff_pct": 2.77,
+    "warn": true
    }
   },
   {
@@ -6554,9 +6554,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 136.5,
-    "diff_pct": 1.56,
-    "warn": false
+    "close2": 131.1795,
+    "diff_pct": 5.68,
+    "warn": true
    }
   },
   {
@@ -6627,9 +6627,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 578.73,
-    "diff_pct": 1.35,
-    "warn": false
+    "close2": 572.6032,
+    "diff_pct": 2.43,
+    "warn": true
    }
   },
   {
@@ -6700,8 +6700,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 30.7,
-    "diff_pct": 0.62,
+    "close2": 30.75,
+    "diff_pct": 0.46,
     "warn": false
    }
   },
@@ -6773,8 +6773,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 623.5,
-    "diff_pct": 0.34,
+    "close2": 631.92,
+    "diff_pct": -1.0,
     "warn": false
    }
   },
@@ -6846,8 +6846,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 316.52,
-    "diff_pct": 0.38,
+    "close2": 317.5661,
+    "diff_pct": 0.05,
     "warn": false
    }
   },
@@ -6919,9 +6919,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 409.38,
-    "diff_pct": 0.27,
-    "warn": false
+    "close2": 373.2,
+    "diff_pct": 9.99,
+    "warn": true
    }
   },
   {
@@ -6992,9 +6992,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 11.1399,
-    "diff_pct": -4.17,
-    "warn": true
+    "close2": 10.79,
+    "diff_pct": -1.07,
+    "warn": false
    }
   },
   {
@@ -7065,9 +7065,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 57.37,
-    "diff_pct": 1.91,
-    "warn": false
+    "close2": 56.07,
+    "diff_pct": 4.27,
+    "warn": true
    }
   },
   {
@@ -7138,80 +7138,10 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 11.9973,
-    "diff_pct": -3.1,
-    "warn": true
+    "close2": 11.45,
+    "diff_pct": 1.53,
+    "warn": false
    }
-  },
-  {
-   "symbol": "SI=F",
-   "bar_closed_at": "2026-12-07T03:00:00+00:00",
-   "data_fresh": true,
-   "data_issue": null,
-   "bar_policy": "sessions-v2-2026-09-09",
-   "close": 46.225,
-   "in_buy": false,
-   "buy_low": 41.7941,
-   "buy_high": 43.0359,
-   "buy_src": "sr",
-   "buy_touch": 1,
-   "conf": 1,
-   "conf_flags": {
-    "yesil": false,
-    "yukari": false,
-    "hacim": false,
-    "rsi": true
-   },
-   "in_sell": false,
-   "sell_low": 50.7191,
-   "sell_high": 51.9609,
-   "sell_conf": 3,
-   "atr_pct": 2.69,
-   "rel_vol": 0.82,
-   "dist_atr": 2.57,
-   "score": 0.0,
-   "bars": 1106,
-   "status": "BEKLE",
-   "status_text": "İki bölge arasında — net avantaj yok.",
-   "next": "İki bölge arasında — ne alım ne satış avantajı var. Bu hissede bugün yapılacak işlem yok.",
-   "hk_weak": true,
-   "co": {
-    "pe": null,
-    "margin": null,
-    "de": null,
-    "growth": null,
-    "target": null,
-    "rec": null,
-    "earn_days": null,
-    "news": [
-     {
-      "t": "Gold prices retreat as investors weigh Fed tightening outlook",
-      "u": "https://finance.yahoo.com/markets/commodities/articles/gold-rises-fourth-day-traders-011503119.html"
-     },
-     {
-      "t": "Gold and Silver Have Beaten Stocks Over the Past 5 Years. Is It Time to Buy the Dip?",
-      "u": "https://www.fool.com/investing/2026/12/06/gold-and-silver-have-beaten-stocks-over-the-past-5-years-is-it-time-to-buy-the-dip/"
-     },
-     {
-      "t": "Fresnillo And 2 Other Silver Stocks To Watch",
-      "u": "https://finance.yahoo.com/markets/commodities/articles/fresnillo-2-other-silver-stocks-070729339.html"
-     }
-    ],
-    "flabel": "Güncel oranlar",
-    "sector": null,
-    "forward_pe": null,
-    "pe_basis": "trailing",
-    "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
-    "market_context": {
-     "version": "market-v1",
-     "benchmark": null,
-     "state": "unknown",
-     "reason": "Birleşik değerlendirme günlük taramada üretilir",
-     "role": "context"
-    }
-   },
-   "rejim_up": null,
-   "verify": null
   },
   {
    "symbol": "ASML",
@@ -7281,8 +7211,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 1310.1,
-    "diff_pct": 0.98,
+    "close2": 1316.6113,
+    "diff_pct": 0.48,
     "warn": false
    }
   },
@@ -7354,8 +7284,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 146.82,
-    "diff_pct": 3.42,
+    "close2": 144.24,
+    "diff_pct": 5.27,
     "warn": true
    }
   },
@@ -7427,8 +7357,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 706.03,
-    "diff_pct": 2.99,
+    "close2": 684.31,
+    "diff_pct": 6.25,
     "warn": true
    }
   },
@@ -7500,8 +7430,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 525.325,
-    "diff_pct": 3.32,
+    "close2": 514.84,
+    "diff_pct": 5.43,
     "warn": true
    }
   },
@@ -7573,8 +7503,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 308.12,
-    "diff_pct": 2.48,
+    "close2": 299.51,
+    "diff_pct": 5.43,
     "warn": true
    }
   },
@@ -7646,8 +7576,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 197.0,
-    "diff_pct": 2.21,
+    "close2": 191.63,
+    "diff_pct": 5.07,
     "warn": true
    }
   },
@@ -7719,9 +7649,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 26.8,
-    "diff_pct": -5.95,
-    "warn": true
+    "close2": 24.8536,
+    "diff_pct": 1.41,
+    "warn": false
    }
   },
   {
@@ -7792,9 +7722,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 100.87,
-    "diff_pct": 1.01,
-    "warn": false
+    "close2": 97.35,
+    "diff_pct": 4.66,
+    "warn": true
    }
   },
   {
@@ -7865,9 +7795,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 1.7433,
-    "diff_pct": -6.79,
-    "warn": true
+    "close2": 1.6004,
+    "diff_pct": 1.54,
+    "warn": false
    }
   },
   {
@@ -7938,8 +7868,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 32.72,
-    "diff_pct": -5.38,
+    "close2": 31.77,
+    "diff_pct": -2.55,
     "warn": true
    }
   },
@@ -8011,8 +7941,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 3.14,
-    "diff_pct": 0.0,
+    "close2": 3.08,
+    "diff_pct": 1.95,
     "warn": false
    }
   },
@@ -8084,9 +8014,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 61.5,
-    "diff_pct": 1.5,
-    "warn": false
+    "close2": 61.02,
+    "diff_pct": 2.29,
+    "warn": true
    }
   },
   {
@@ -8157,8 +8087,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 11.62,
-    "diff_pct": 2.58,
+    "close2": 11.4,
+    "diff_pct": 4.56,
     "warn": true
    }
   },
@@ -8230,9 +8160,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 45.99,
-    "diff_pct": 0.83,
-    "warn": false
+    "close2": 43.61,
+    "diff_pct": 6.33,
+    "warn": true
    }
   },
   {
@@ -8303,8 +8233,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 11.31,
-    "diff_pct": 2.39,
+    "close2": 10.2396,
+    "diff_pct": 13.09,
     "warn": true
    }
   },
@@ -8449,8 +8379,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 7.87,
-    "diff_pct": 2.92,
+    "close2": 7.6695,
+    "diff_pct": 5.61,
     "warn": true
    }
   },
@@ -8522,8 +8452,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 76.93,
-    "diff_pct": 0.88,
+    "close2": 77.65,
+    "diff_pct": -0.05,
     "warn": false
    }
   },
@@ -8595,8 +8525,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 415.0,
-    "diff_pct": 2.23,
+    "close2": 136.21,
+    "diff_pct": 211.47,
     "warn": true
    }
   },
@@ -8668,8 +8598,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 84.8,
-    "diff_pct": -0.06,
+    "close2": 83.24,
+    "diff_pct": 1.81,
     "warn": false
    }
   },
@@ -8741,8 +8671,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 176.0,
-    "diff_pct": 0.39,
+    "close2": 176.1896,
+    "diff_pct": 0.28,
     "warn": false
    }
   },
@@ -8814,9 +8744,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 273.24,
-    "diff_pct": 1.78,
-    "warn": false
+    "close2": 265.8575,
+    "diff_pct": 4.6,
+    "warn": true
    }
   },
   {
@@ -8887,8 +8817,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 346.952,
-    "diff_pct": 2.31,
+    "close2": 335.03,
+    "diff_pct": 5.95,
     "warn": true
    }
   },
@@ -8960,8 +8890,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 53.44,
-    "diff_pct": 1.2,
+    "close2": 53.12,
+    "diff_pct": 1.81,
     "warn": false
    }
   },
@@ -9033,9 +8963,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 1178.99,
-    "diff_pct": 0.27,
-    "warn": false
+    "close2": 1140.01,
+    "diff_pct": 3.69,
+    "warn": true
    }
   },
   {
@@ -9106,8 +9036,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 110.315,
-    "diff_pct": 2.38,
+    "close2": 108.07,
+    "diff_pct": 4.51,
     "warn": true
    }
   },
@@ -9179,8 +9109,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 302.66,
-    "diff_pct": -3.62,
+    "close2": 284.04,
+    "diff_pct": 2.7,
     "warn": true
    }
   },
@@ -9252,8 +9182,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 229.65,
-    "diff_pct": 2.57,
+    "close2": 225.31,
+    "diff_pct": 4.55,
     "warn": true
    }
   },
@@ -9325,8 +9255,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 208.3,
-    "diff_pct": 3.49,
+    "close2": 200.81,
+    "diff_pct": 7.36,
     "warn": true
    }
   },
@@ -9399,10 +9329,80 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 55.68,
-    "diff_pct": 0.43,
+    "close2": 55.35,
+    "diff_pct": 1.03,
     "warn": false
    }
+  },
+  {
+   "symbol": "SI=F",
+   "bar_closed_at": "2026-12-07T11:00:00+00:00",
+   "data_fresh": true,
+   "data_issue": null,
+   "bar_policy": "sessions-v2-2026-09-09",
+   "close": 45.84,
+   "in_buy": false,
+   "buy_low": 41.8341,
+   "buy_high": 42.9959,
+   "buy_src": "sr",
+   "buy_touch": 1,
+   "conf": 0,
+   "conf_flags": {
+    "yesil": false,
+    "yukari": false,
+    "hacim": false,
+    "rsi": false
+   },
+   "in_sell": false,
+   "sell_low": 50.7591,
+   "sell_high": 51.9209,
+   "sell_conf": 4,
+   "atr_pct": 2.53,
+   "rel_vol": 0.37,
+   "dist_atr": 2.45,
+   "score": -1.0,
+   "bars": 1108,
+   "status": "BEKLE",
+   "status_text": "İki bölge arasında — net avantaj yok.",
+   "next": "İki bölge arasında — ne alım ne satış avantajı var. Bu hissede bugün yapılacak işlem yok.",
+   "hk_weak": true,
+   "co": {
+    "pe": null,
+    "margin": null,
+    "de": null,
+    "growth": null,
+    "target": null,
+    "rec": null,
+    "earn_days": null,
+    "news": [
+     {
+      "t": "Gold prices retreat as investors weigh Fed tightening outlook",
+      "u": "https://finance.yahoo.com/markets/commodities/articles/gold-rises-fourth-day-traders-011503119.html"
+     },
+     {
+      "t": "Gold and Silver Have Beaten Stocks Over the Past 5 Years. Is It Time to Buy the Dip?",
+      "u": "https://www.fool.com/investing/2026/12/06/gold-and-silver-have-beaten-stocks-over-the-past-5-years-is-it-time-to-buy-the-dip/"
+     },
+     {
+      "t": "Fresnillo And 2 Other Silver Stocks To Watch",
+      "u": "https://finance.yahoo.com/markets/commodities/articles/fresnillo-2-other-silver-stocks-070729339.html"
+     }
+    ],
+    "flabel": "Güncel oranlar",
+    "sector": null,
+    "forward_pe": null,
+    "pe_basis": "trailing",
+    "source": "Yahoo güncel oranları; yayın tarihli finansal rapor değildir",
+    "market_context": {
+     "version": "market-v1",
+     "benchmark": null,
+     "state": "unknown",
+     "reason": "Birleşik değerlendirme günlük taramada üretilir",
+     "role": "context"
+    }
+   },
+   "rejim_up": null,
+   "verify": null
   },
   {
    "symbol": "CRWV",
@@ -9472,8 +9472,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 46.89,
-    "diff_pct": 2.15,
+    "close2": 46.77,
+    "diff_pct": 2.42,
     "warn": true
    }
   },
@@ -9545,9 +9545,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 35.29,
-    "diff_pct": 0.26,
-    "warn": false
+    "close2": 34.53,
+    "diff_pct": 2.46,
+    "warn": true
    }
   },
   {
@@ -9618,9 +9618,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 104.7151,
-    "diff_pct": 0.45,
-    "warn": false
+    "close2": 101.38,
+    "diff_pct": 3.76,
+    "warn": true
    }
   },
   {
@@ -9691,9 +9691,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 1.34,
-    "diff_pct": 1.49,
-    "warn": false
+    "close2": 1.31,
+    "diff_pct": 3.82,
+    "warn": true
    }
   },
   {
@@ -9764,8 +9764,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 234.98,
-    "diff_pct": 3.95,
+    "close2": 228.0001,
+    "diff_pct": 7.13,
     "warn": true
    }
   },
@@ -9837,8 +9837,8 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 562.5,
-    "diff_pct": 2.72,
+    "close2": 546.11,
+    "diff_pct": 5.8,
     "warn": true
    }
   },
@@ -9910,9 +9910,9 @@
    },
    "rejim_up": null,
    "verify": {
-    "close2": 99.85,
-    "diff_pct": 1.87,
-    "warn": false
+    "close2": 96.37,
+    "diff_pct": 5.55,
+    "warn": true
    }
   }
  ],
